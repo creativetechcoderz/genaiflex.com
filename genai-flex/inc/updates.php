@@ -111,6 +111,8 @@ function genai_flex_run_theme_updates() {
                 }
                 if ( isset( $item['type'] ) && 'author_profile' === $item['type'] ) {
                     $log[] = genai_flex_update_author_profile( $item );
+                } elseif ( isset( $item['type'] ) && 'page' === $item['type'] ) {
+                    $log[] = genai_flex_update_page( $item );
                 } elseif ( isset( $item['type'] ) && 'featured_image' === $item['type'] ) {
                     $log[] = genai_flex_update_featured_image( $item );
                 } elseif ( isset( $item['type'] ) && 'elementor_page_fix' === $item['type'] ) {
@@ -215,4 +217,38 @@ function genai_flex_update_elementor_page( array $entry ) {
         \Elementor\Plugin::$instance->files_manager->clear_cache();
     }
     return sprintf( 'elementor_page_fix: page %d, removed %d, headings %d, accordions %d.', $page_id, $count['removed'], $count['headings'], $count['accordions'] );
+}
+
+/**
+ * "page" entry: { "type": "page", "slug", "title", "content_html", "seo_title", "seo_description" }.
+ * Creates and publishes the page, or updates it (the old text is kept as a revision and in _gaf_page_backup).
+ */
+function genai_flex_update_page( array $entry ) {
+    $slug = sanitize_title( $entry['slug'] ?? '' );
+    if ( ! $slug || empty( $entry['title'] ) || empty( $entry['content_html'] ) ) {
+        return 'page: missing slug, title or text; skipped.';
+    }
+    $postarr = [
+        'post_type'    => 'page',
+        'post_title'   => sanitize_text_field( $entry['title'] ),
+        'post_content' => wp_kses_post( $entry['content_html'] ),
+    ];
+    $existing = get_page_by_path( $slug, OBJECT, 'page' );
+    if ( $existing ) {
+        if ( get_post_meta( $existing->ID, '_elementor_edit_mode', true ) ) {
+            return 'page: ' . $slug . ' is built with Elementor; skipped.';
+        }
+        add_post_meta( $existing->ID, '_gaf_page_backup', wp_slash( wp_json_encode( [ 'title' => $existing->post_title, 'content' => $existing->post_content ] ) ) );
+        $postarr['ID'] = $existing->ID;
+        $result        = wp_update_post( wp_slash( $postarr ), true );
+    } else {
+        $postarr += [ 'post_status' => 'publish', 'post_name' => $slug, 'post_author' => get_current_user_id() ];
+        $result   = wp_insert_post( wp_slash( $postarr ), true );
+    }
+    if ( is_wp_error( $result ) ) {
+        return 'page: ' . $slug . ' failed (' . $result->get_error_message() . ').';
+    }
+    update_post_meta( $result, 'gaf_seo_title', sanitize_text_field( $entry['seo_title'] ?? '' ) );
+    update_post_meta( $result, 'gaf_seo_description', sanitize_text_field( $entry['seo_description'] ?? '' ) );
+    return 'page: ' . $slug . ( $existing ? ' updated.' : ' published.' );
 }
