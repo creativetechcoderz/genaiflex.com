@@ -41,3 +41,43 @@ add_filter( 'determine_current_user', function ( $user_id ) {
     genai_flex_forward_basic_auth();
     return $user_id;
 }, 1 );
+
+/**
+ * Some plugins ask who the current user is before WordPress has marked the request as
+ * an API request. WordPress then skips Application Passwords and remembers "logged out"
+ * for the rest of the request. Treat /wp-json/ and ?rest_route= requests as API requests
+ * from the start, and if the user was still worked out too early, check the Application
+ * Password again once the REST API is handling the request.
+ */
+function genai_flex_is_rest_path() {
+    if ( isset( $_GET['rest_route'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+        return true;
+    }
+    $path   = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_PATH ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+    $prefix = '/' . trim( rest_get_url_prefix(), '/' ) . '/';
+    return false !== strpos( $path, $prefix );
+}
+
+add_filter( 'application_password_is_api_request', function ( $is_api ) {
+    return $is_api || genai_flex_is_rest_path();
+} );
+
+add_filter( 'rest_authentication_errors', function ( $result ) {
+    if ( ! empty( $result ) || is_user_logged_in() ) {
+        return $result;
+    }
+    genai_flex_forward_basic_auth();
+    if ( empty( $_SERVER['PHP_AUTH_USER'] ) || ! isset( $_SERVER['PHP_AUTH_PW'] ) ) {
+        return $result;
+    }
+    $user = wp_authenticate_application_password( null, (string) $_SERVER['PHP_AUTH_USER'], (string) $_SERVER['PHP_AUTH_PW'] ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- checked by WordPress.
+    if ( $user instanceof WP_User ) {
+        wp_set_current_user( $user->ID );
+        return true;
+    }
+    if ( is_wp_error( $user ) ) {
+        $user->add_data( [ 'status' => 401 ] );
+        return $user;
+    }
+    return $result;
+}, 5 );
