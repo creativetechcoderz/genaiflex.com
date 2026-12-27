@@ -64,6 +64,9 @@ function genai_flex_import_page() {
 
 /** Import one tool; returns a one-line HTML report. */
 function genai_flex_import_one( array $tool, $dry ) {
+    if ( ! empty( $tool['pricing_only'] ) ) {
+        return genai_flex_import_pricing( $tool, $dry );
+    }
     $slug = sanitize_title( $tool['slug'] ?? '' );
     if ( ! $slug || empty( $tool['title'] ) ) {
         return 'Skipped an entry without slug or title.';
@@ -141,6 +144,41 @@ function genai_flex_import_one( array $tool, $dry ) {
     update_post_meta( $result, 'gaf_seo_description', sanitize_text_field( $tool['seo_description'] ?? '' ) );
 
     return esc_html( $slug ) . ': ' . $action . ' — <a href="' . esc_url( get_permalink( $result ) ) . '">view</a>.';
+}
+
+/**
+ * Price-only entry ("pricing_only": true): changes just the price fields of an existing
+ * tool and leaves its title, text and other fields alone. Old values are backed up first.
+ */
+function genai_flex_import_pricing( array $tool, $dry ) {
+    $slug  = sanitize_title( $tool['slug'] ?? '' );
+    $found = $slug ? get_posts( [ 'post_type' => 'ai_tool', 'name' => $slug, 'post_status' => [ 'publish', 'draft', 'pending', 'private' ], 'posts_per_page' => 2 ] ) : [];
+    if ( 1 !== count( $found ) ) {
+        return esc_html( $slug ?: '(no slug)' ) . ': tool not found; prices skipped.';
+    }
+    $post   = $found[0];
+    $fields = [ 'pricing_plans', 'pricing_detail', 'pricing_source', 'pricing_checked' ];
+    $new    = [];
+    foreach ( $fields as $key ) {
+        if ( isset( $tool[ $key ] ) && '' !== trim( (string) $tool[ $key ] ) ) {
+            $value       = sanitize_textarea_field( (string) $tool[ $key ] );
+            $new[ $key ] = 'pricing_source' === $key ? esc_url_raw( $value ) : $value;
+        }
+    }
+    $link = '<a href="' . esc_url( get_permalink( $post ) ) . '">' . esc_html( get_the_title( $post ) ) . '</a>';
+    if ( $dry ) {
+        return esc_html( $slug ) . ': would update prices on ' . $link . '.';
+    }
+    $backup = [ 'saved' => current_time( 'mysql' ), 'pricing_only' => true, 'meta' => [] ];
+    foreach ( $fields as $key ) {
+        $backup['meta'][ $key ] = get_post_meta( $post->ID, $key, true );
+    }
+    add_post_meta( $post->ID, '_gaf_import_backup', wp_slash( wp_json_encode( $backup ) ) );
+    foreach ( $new as $key => $value ) {
+        update_post_meta( $post->ID, $key, wp_slash( $value ) );
+    }
+    clean_post_cache( $post->ID );
+    return esc_html( $slug ) . ': prices updated on ' . $link . '.';
 }
 
 /* ---------------------------------------------------------------------------

@@ -1,0 +1,133 @@
+{
+ "generated": "2026-12-28",
+ "tools": [
+  {
+   "slug": "github-copilot",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://github.com/features/copilot/plans",
+   "pricing_plans": "Free | Free | 2,000 code completions a month and entry-level models\nPro | $10/month | Unlimited completions, cloud agent, code review, Claude Code and Codex agents, $15 of AI credits a month\nPro+ | $39/month | Everything in Pro plus premium models including Opus, about 4x Pro's usage, $70 of AI credits a month\nMax | $100/month | Everything in Pro+ with priority access to new models and $200 of AI credits a month\nBusiness and Enterprise | Contact sales | Plans for organisations",
+   "pricing_detail": "Prices are per user per month; GitHub shows no annual prices. Extra AI credits can be bought (1 credit = $0.01), and verified students can get the Student plan."
+  },
+  {
+   "slug": "elevenlabs",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://elevenlabs.io/pricing",
+   "pricing_plans": "Free | Free | 10,000 credits a month for text to speech, speech to text, music and more\nStarter | $6/month; $5/month billed yearly | 30,000 credits a month, commercial licence, instant voice cloning, dubbing\nCreator | $22/month; $18.33/month billed yearly | 121,000 credits a month, professional voice cloning\nPro | $99/month; $82.50/month billed yearly | 600,000 credits a month, 44.1kHz PCM audio through the API\nScale | $299/month; $249.17/month billed yearly | 1.8M credits a month, 660 custom voice slots\nBusiness | $990/month; $825/month billed yearly | 6M credits a month, low-latency text to speech, 10 professional voice clones\nEnterprise | Contact sales | Custom credits and seats, SSO, custom terms",
+   "pricing_detail": "Yearly billing gives two months free and prices exclude tax. Unused credits roll over for up to two months, capped at twice the monthly amount."
+  },
+  {
+   "slug": "suno",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://suno.com/pricing",
+   "pricing_plans": "Free | Free | 50 credits a day; no commercial rights and no song downloads\nPro | $10/month; $8/month billed yearly ($96/year) | 2,500 credits a month, 20 downloads a month, commercial use rights\nPremier | $30/month; $24/month billed yearly ($288/year) | 10,000 credits a month, 60 downloads a month, Suno Studio, commercial use rights\nPlatinum | $120/month; $100/month billed yearly ($1,200/year) | 15,000 song credits and 20,000 visual credits a month, 120 downloads a month",
+   "pricing_detail": "Yearly billing saves up to 20%. Monthly credits do not carry over, and only paid plans include commercial rights."
+  },
+  {
+   "slug": "descript",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.descript.com/pricing",
+   "pricing_plans": "Free | Free | 60 media minutes a month and 100 one-time AI credits\nHobbyist | $16/person/month billed yearly; $24 billed monthly | 10 media hours and 400 AI credits a month, 1080p export without a watermark\nCreator | $24/person/month billed yearly; $35 billed monthly | 30 media hours and 800 AI credits a month, 4K export, Underlord and 20+ AI tools\nBusiness | $50/person/month billed yearly; $65 billed monthly | 40 media hours and 1,500 AI credits a month, Brand Studio, translation and dubbing\nEnterprise | Contact sales | Custom limits, SSO and SCIM",
+   "pricing_detail": "Yearly billing saves up to 35% compared with paying monthly."
+  },
+  {
+   "slug": "runway-ml",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://runway.com/pricing",
+   "pricing_plans": "Free | Free | 125 one-time credits, 5GB storage, selected models\nStandard | $15/month; $12/month billed yearly | 625 credits a month, all video and image models, no watermarks\nPro | $35/month; $28/month billed yearly | 2,250 credits a month, a custom voice clone, Runway MCP, 100GB storage\nMax | $95/month; $76/month billed yearly | 9,500 credits a month; unused credits roll over one month\nTeam | $69/seat/month; $55/seat/month billed yearly | 2 to 9 seats, 6,900 credits per seat a month\nEnterprise | Contact sales | Custom credit packages, SSO/SAML",
+   "pricing_detail": "Prices are in US dollars. Extra credits can be bought (minimum 1,000) and do not expire; plan credits do not roll over except on Max."
+  },
+  {
+   "slug": "heygen",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.heygen.com/pricing",
+   "pricing_plans": "Free | Free | 3 watermarked videos a month, up to 1 minute each\nCreator | $29/month; $24/month billed yearly | 600 credits, 1080p export, no HeyGen branding\nPro | $49/month | 1,000 credits, 4K export, videos up to 30 minutes\nBusiness | $149/month plus $20/seat/month | 1,500 credits, videos up to 60 minutes, SSO, shared workspace\nEnterprise | Contact sales | No video length limit, custom credits, invoice billing",
+   "pricing_detail": "Yearly billing is advertised as two months free; HeyGen shows the yearly price only for Creator. Credits carry forward one month."
+  },
+  {
+   "slug": "replit",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://replit.com/pricing",
+   "pricing_plans": "Core | $20/month; $18/month billed yearly | $20 of credits for stronger models, unlimited workspaces\nPro | $100/month; $90/month billed yearly | $100 of credits, premium support, up to 15 collaborators, 28-day database rollback\nEnterprise | Contact sales | SSO, SCIM, audit logs, private networking options",
+   "pricing_detail": "Prices are subject to tax. Usage beyond the included credits is charged separately."
+  },
+  {
+   "slug": "ideogram",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://ideogram.ai/pricing",
+   "pricing_plans": "Pay as you go | From $10 in credits | No subscription; 1 cent per credit; credits last 365 days\nPlus | $20/month; $16/month billed yearly | $24 in credits a month, private generations, unlimited relaxed queue\nPro | $60/month; $48/month billed yearly | $75 in credits a month\nMax | $125/month; $99/month billed yearly | $160 in credits a month\nTeam | $30/user/month; $24/user/month billed yearly | $36 in credits per user a month, shared team features\nEnterprise | Contact sales | Custom models, on-premises hosting, SSO",
+   "pricing_detail": "Prices are in US dollars and exclude tax. Subscriptions have no free trial, and Ideogram says generated images can be used commercially."
+  },
+  {
+   "slug": "pika",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://pika.art/pricing",
+   "pricing_plans": "Free | Free | Try Pika and buy credit packs as needed\nStarter | $10/month; $8/month billed yearly | 600 credits a month, commercial licence\nCreator | $35/month; $28/month billed yearly | 2,600 credits a month, commercial licence\nFancy | From $95/month; from $76/month billed yearly | 8,550+ credits a month, commercial licence\nEnterprise | Contact sales | Custom pricing and terms",
+   "pricing_detail": "Prices are in USD and yearly plans are paid upfront. Top-up credits cost $1 per 60 credits (from $25) and last 365 days."
+  },
+  {
+   "slug": "jasper-ai",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.jasper.ai/pricing",
+   "pricing_plans": "Pro | $69/month; $59/month billed yearly | One seat, Canvas, marketing agents, 2 Brand Voices, 5 knowledge assets\nBusiness | Contact sales | Custom AI agents, API access, SSO, admin controls; 12-month minimum",
+   "pricing_detail": "Prices are in USD. Pro has a 7-day free trial; teams with more than one user need the Business plan."
+  },
+  {
+   "slug": "grammarly",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost",
+   "pricing_plans": "Free | Free | Basic writing suggestions, limited AI chat, 100 AI prompts a month\nPro | $12/member/month billed yearly ($144/year); $30 billed monthly | Grammarly's paid plan for individuals and teams of up to 149 seats\nEnterprise | Contact sales | SSO, SCIM, data loss prevention, custom roles",
+   "pricing_detail": "Pro can also be billed quarterly at $60 per member. US dollars are the default currency; some regions see local prices at checkout."
+  },
+  {
+   "slug": "notion-ai",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.notion.com/pricing",
+   "pricing_plans": "Free | Free | Basic workspace; Notion AI as a limited trial only\nPlus | From $10/seat/month | More storage and page history; Notion AI as a limited trial only\nBusiness | From $20/seat/month | Notion AI included: 1,500 Standard and 500 Select AI credits per seat a month, Notion Agent, SAML SSO\nEnterprise | Contact sales | Notion AI plus Enterprise Search, SCIM, zero data retention with AI providers",
+   "pricing_detail": "Notion AI is not sold on its own: it comes with the Business and Enterprise plans. Paying yearly saves up to 20%."
+  },
+  {
+   "slug": "midjourney",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+   "pricing_plans": "Basic | $10/month; $8/month billed yearly | 3.3 Fast GPU hours a month; no Relax mode\nStandard | $30/month; $24/month billed yearly | 15 Fast hours a month, unlimited Relax image generation\nPro | $60/month; $48/month billed yearly | 30 Fast hours a month, unlimited Relax image generation\nMega | $120/month; $96/month billed yearly | 60 Fast hours a month, unlimited Relax image generation",
+   "pricing_detail": "Midjourney has no free plan. Yearly billing saves 20%."
+  },
+  {
+   "slug": "canva-ai",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.canva.com/pricing/",
+   "pricing_plans": "Free | Free | Canva's free plan for one person\nPro | $18/month; $144/year ($12/month) | Canva's paid plan for one person",
+   "pricing_detail": "Canva also sells Business and Enterprise plans for teams; see Canva's pricing page for current team prices. Pro has a 30-day free trial."
+  },
+  {
+   "slug": "adobe-firefly",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.adobe.com/products/firefly/plans.html",
+   "pricing_plans": "Free | Free | Limited daily image and video generations\nFirefly Standard | $9.99/month | 2,000 generative credits a month (up to 400 images or 20 five-second videos)\nFirefly Pro | $19.99/month | 4,000 generative credits a month, Photoshop on web and mobile",
+   "pricing_detail": "US prices. Adobe also sells Firefly Pro Plus and team plans, priced on its plans page. New purchases can be cancelled within 14 days for a full refund."
+  },
+  {
+   "slug": "deepl-write",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.deepl.com/en/pro",
+   "pricing_plans": "Free | Free | DeepL Write and Translator with free-plan limits\nDeepL Pro Individual | $8.74/month billed yearly | 300,000 translation characters a month; Write Pro available as an add-on",
+   "pricing_detail": "DeepL Write Pro is an add-on to DeepL Pro plans. Team and Business plans are priced by region on DeepL's page, and Individual and Team plans include a 30-day free trial."
+  }
+ ]
+}

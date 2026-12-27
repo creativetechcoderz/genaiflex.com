@@ -12,9 +12,9 @@ import pathlib
 import sys
 import urllib.error
 
-from import_tools import Api, env
-
 ROOT = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))  # python -I leaves the script folder off the path
+from import_tools import Api, env  # noqa: E402
 FIELDS = ["pricing_plans", "pricing_detail", "pricing_source", "pricing_checked"]
 
 
