@@ -1,0 +1,37 @@
+{
+ "slug": "runway-ml",
+ "title": "Runway",
+ "excerpt": "Runway is an AI video platform for generating and editing video with its Gen-4.5 and Aleph models. Free to try, paid plans from $12 a month billed yearly.",
+ "content_html": "<p>Runway is one of the best-known AI video companies, used by filmmakers, agencies and social media creators to generate and change video with AI. Its web app brings together Runway's own models and many models from other companies, all paid for with one credit balance, so you can compare results from different models on the same project. Runway's website has moved from runwayml.com to runway.com.</p>\n<h3>Runway's own models</h3>\n<ul><li>Gen-4.5 generates video and is Runway's flagship model. It costs 12 credits per second of video.</li>\n<li>Gen-4 Video and Gen-4 Video Turbo are earlier generation models; Turbo is cheaper at 5 credits per second.</li>\n<li>Aleph and Aleph 2.0 change existing video, for example altering objects, angles or style in a clip you already have.</li>\n<li>Act-Two transfers a performance, such as facial expressions and movement, onto a character.</li>\n<li>Gen-4 Image creates still images at 8 credits each.</li></ul>\n<p>The same app also offers third-party models, including Google's Veo 3.1 with audio, Kling and Seedance, plus audio tools for voice dubbing and sound effects. Runway's research team is also working on world models and real-time video, such as its General World Model (GWM-1) and Runway Characters for live video conversations.</p>\n<h3>Plans and credits</h3><p>The free plan gives 125 credits once, enough for about ten seconds of Gen-4.5 video. Paid plans give a monthly credit allowance: 625 on Standard, 2,250 on Pro and 9,500 on Max. Paid plans remove watermarks and add 4K upscaling, and higher tiers add more storage, more projects and more generations at the same time. Credits on Standard and Pro do not roll over, while Max carries unused credits forward for one month. You can buy extra credits that never expire.</p>\n<h3>Apps and integrations</h3><p>Runway works in the browser and has apps for iPhone and Android. Developers can use its models through an API, and there are plugins for Adobe After Effects, Premiere Pro and DaVinci Resolve.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/pika/\">Pika</a> is a simpler, cheaper option for short social clips. <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> gives access to Google's Veo video models inside a general assistant. For presenter-style videos with an avatar, <a href=\"/ai-tools/heygen/\">HeyGen</a> or <a href=\"/ai-tools/synthesia/\">Synthesia</a> fit better.</p>",
+ "price_type": "freemium",
+ "official_url": "https://runway.com/",
+ "company": "Runway AI",
+ "platforms": "Web, iOS, Android, API",
+ "verdict": "Runway is a strong all-round choice for creative AI video, combining its own Gen-4.5 and Aleph models with third-party models in one app. Video generation uses credits quickly, so Standard suits light use and serious projects need Pro or Max. Its video editing tools, such as Aleph, set it apart from simple text-to-video apps.",
+ "best_for": "Filmmakers and agencies creating AI video and visual effects\nCreators who want several video models in one app\nEditors who want to change existing footage with AI\nDevelopers who want video generation through an API",
+ "not_for": "People who need presenter or avatar videos\nBeginners who want unlimited generation for a flat fee\nAnyone who needs long videos in a single generation",
+ "hands_on": "",
+ "key_features": "Gen-4.5: Runway's flagship text and image to video model\nAleph 2.0: edits existing video, such as objects, angles and style\nAct-Two: transfers facial performance and movement to a character\nThird-party models: Veo 3.1, Kling, Seedance and more in one app\n4K upscaling and watermark-free export on paid plans\nAPI and plugins for After Effects, Premiere Pro and DaVinci Resolve",
+ "use_cases_text": "Creating short films, music videos and ads\nAdding effects or changing scenes in existing footage\nTurning storyboards and images into moving shots\nProducing social media video at scale\nBuilding video generation into apps through the API",
+ "pros": "Own models plus third-party models in one place\nVideo editing tools, not just generation\nApps for web, iPhone and Android\nExtra credits you buy never expire",
+ "cons": "Credits run out fast with Gen-4.5 at 12 credits a second\nStandard and Pro credits do not roll over\nFree plan credits are one-time only\nMaximum clip length is not clearly stated on the pricing page",
+ "tool_faq": "Is Runway free? | Runway has a free plan with 125 one-time credits, about ten seconds of Gen-4.5 video, and 5GB of storage. Monthly credits start with the Standard plan.\nHow much does Runway cost? | Standard costs $15 a month or $12 a month billed yearly, Pro $35 or $28, and Max $95 or $76. Team plans cost $69 per seat a month.\nWhat is Runway Gen-4.5? | Gen-4.5 is Runway's main video generation model. It creates video from text or images and costs 12 credits per second of video.\nWhat is Runway Aleph? | Aleph is Runway's model for changing existing video, for example adding or removing objects or changing the style of a clip. Aleph 2.0 costs 28 credits per second.\nDoes Runway have an API? | Yes. Developers can use Runway's models through its API, priced separately per second of video or per image.",
+ "seo_title": "Runway Review 2026: Gen-4.5, Aleph, Pricing & Credits",
+ "seo_description": "Runway generates and edits video with Gen-4.5, Aleph and third-party models. See plans from free to $95 a month, credit costs, pros, cons and rivals.",
+ "pricing_plans": "Free | Free | 125 one-time credits, 5GB storage, selected models\nStandard | $15/month; $12/month billed yearly | 625 credits a month, all video and image models, no watermarks\nPro | $35/month; $28/month billed yearly | 2,250 credits a month, a custom voice clone, Runway MCP, 100GB storage\nMax | $95/month; $76/month billed yearly | 9,500 credits a month; unused credits roll over one month\nTeam | $69/seat/month; $55/seat/month billed yearly | 2 to 9 seats, 6,900 credits per seat a month\nEnterprise | Contact sales | Custom credit packages, SSO/SAML",
+ "pricing_detail": "Prices are in US dollars. Extra credits can be bought (minimum 1,000) and do not expire; plan credits do not roll over except on Max.",
+ "pricing_source": "https://runway.com/pricing",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://runway.com/pricing"
+  },
+  {
+   "url": "https://runway.com/"
+  },
+  {
+   "url": "https://runway.com/research"
+  }
+ ],
+ "notes_for_owner": "help.runwayml.com blocked the page reader, so maximum clip length and release dates are not stated. Runway's main site is now runway.com (runwayml.com redirects); official_url updated to runway.com."
+}

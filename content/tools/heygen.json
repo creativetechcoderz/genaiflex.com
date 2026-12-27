@@ -1,0 +1,40 @@
+{
+ "slug": "heygen",
+ "title": "HeyGen",
+ "excerpt": "HeyGen creates presenter videos with AI avatars and translates videos into 175+ languages with lip-sync. Free to try, paid plans from $29 a month.",
+ "content_html": "<p>HeyGen is an AI video platform best known for avatars: realistic digital presenters that read your script on camera. You can pick from hundreds of ready-made presenters or create a custom avatar of yourself, then produce training videos, sales messages, explainers and social clips without filming. HeyGen says more than 100,000 businesses use it.</p>\n<h3>Avatars</h3><p>HeyGen's newest avatar model, Avatar 6, launched in November 2026. It renders every frame in native 2K, adds gestures that fit the script, and can put two avatars in one conversation. A custom video avatar of you can be made from a short recording, and HeyGen's Identity Vault lets you verify yourself so that no one else can create an avatar of you on the platform. The free plan includes one custom video avatar and more than 500 stock presenters.</p>\n<h3>Translation and voice</h3><p>Video Translation dubs an existing video into another language and matches the speaker's lip movements to the new audio. Paid plans cover more than 175 languages and dialects; the free plan covers 30+. HeyGen Voice can learn your voice from a 60-second recording, and the Pro plan adds a professional voice clone.</p>\n<h3>More than avatars</h3><p>HeyGen has broadened into a general AI video tool. Video Agent turns a single prompt into a finished video, and paid plans include other companies' models, such as Google's Veo 3.1, for generated footage. Developers can build on HeyGen through its API and an MCP server, and the Business plan adds SCORM export for learning platforms plus integrations with Zapier, Make and HubSpot.</p>\n<h3>Plans</h3><p>The free plan allows three watermarked videos a month of up to one minute each. Creator ($29 a month) removes the branding and allows videos of up to 30 minutes in 1080p; Pro ($49) adds 4K export and more credits; Business ($149, plus $20 per extra seat) allows 60-minute videos, five custom avatars and single sign-on. Paid plans use credits, and the number a video needs depends on the model and its length.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/synthesia/\">Synthesia</a> is HeyGen's closest rival and is popular for corporate training. For creative footage rather than presenters, <a href=\"/ai-tools/runway-ml/\">Runway</a> is a better fit, and <a href=\"/ai-tools/elevenlabs/\">ElevenLabs</a> is the stronger choice if you need audio-only dubbing or voiceovers.</p>",
+ "price_type": "freemium",
+ "official_url": "https://www.heygen.com/",
+ "company": "HeyGen",
+ "platforms": "Web, API",
+ "verdict": "HeyGen is one of the best tools for presenter-led video without a camera, with realistic avatars, strong lip-synced translation and a usable free plan. Serious use starts at $29 a month, and credit costs vary by model and length, so heavy users should check usage. Teams producing training or sales video at scale will want Business for longer videos and SSO.",
+ "best_for": "Businesses producing training, onboarding and sales videos\nCreators who want to appear on camera without filming\nTeams translating videos into many languages with lip-sync\nLearning teams that need SCORM export",
+ "not_for": "Filmmakers who want cinematic, generated footage\nAnyone who needs videos longer than one minute for free\nPeople uncomfortable creating a digital copy of themselves",
+ "hands_on": "",
+ "key_features": "Avatar 6: native 2K avatars with gestures that fit the script\nCustom video avatars: a digital presenter made from your recording\nVideo Translation: 175+ languages and dialects with lip-sync\nHeyGen Voice: voice cloning from a 60-second recording\nVideo Agent: a finished video from a single prompt\nAPI and MCP: build avatar video into your own tools",
+ "use_cases_text": "Training and onboarding videos\nPersonalised sales and marketing messages\nTranslating existing videos for global audiences\nExplainer and product videos without filming\nCourse content exported to learning platforms",
+ "pros": "Realistic avatars with native 2K output\nLip-synced translation into 175+ languages\nFree plan with a custom avatar\nIdentity Vault protects your likeness",
+ "cons": "Free videos are watermarked and limited to one minute\nCredit use varies by model and length\nYearly prices are only shown for the Creator plan\nNo mobile app was confirmed on its official pages",
+ "tool_faq": "Is HeyGen free? | Yes. The free plan allows three watermarked videos a month, up to one minute each, with Avatar 6, one custom video avatar and 500+ stock presenters.\nHow much does HeyGen cost? | Creator costs $29 a month ($24 a month billed yearly), Pro $49 a month and Business $149 a month plus $20 per extra seat. Enterprise is priced on request.\nHow many languages can HeyGen translate into? | Paid plans translate videos into 175+ languages and dialects with lip-sync. The free plan supports 30+ languages.\nCan I make an avatar of myself in HeyGen? | Yes. You can create a custom video avatar from a recording of yourself, and Identity Vault can stop others from making an avatar of you on HeyGen.\nWhat is HeyGen Avatar 6? | HeyGen's newest avatar model, launched in November 2026. It renders every frame in native 2K and adds gestures matched to the script.",
+ "seo_title": "HeyGen Review 2026: AI Avatars, Translation & Pricing",
+ "seo_description": "HeyGen makes AI avatar videos and lip-synced translations in 175+ languages. See Avatar 6, plans from free to $149 a month, credits, pros, cons and rivals.",
+ "pricing_plans": "Free | Free | 3 watermarked videos a month, up to 1 minute each\nCreator | $29/month; $24/month billed yearly | 600 credits, 1080p export, no HeyGen branding\nPro | $49/month | 1,000 credits, 4K export, videos up to 30 minutes\nBusiness | $149/month plus $20/seat/month | 1,500 credits, videos up to 60 minutes, SSO, shared workspace\nEnterprise | Contact sales | No video length limit, custom credits, invoice billing",
+ "pricing_detail": "Yearly billing is advertised as two months free; HeyGen shows the yearly price only for Creator. Credits carry forward one month.",
+ "pricing_source": "https://www.heygen.com/pricing",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://www.heygen.com/pricing"
+  },
+  {
+   "url": "https://www.heygen.com/"
+  },
+  {
+   "url": "https://www.heygen.com/models/heygen-avatar-6"
+  },
+  {
+   "url": "https://help.heygen.com/"
+  }
+ ],
+ "notes_for_owner": "HeyGen's pricing page was served in the India locale with $ prices; it is assumed these are USD. iOS/Android apps were not confirmed, so platforms list only web and API."
+}

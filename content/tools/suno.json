@@ -1,0 +1,43 @@
+{
+ "slug": "suno",
+ "title": "Suno",
+ "excerpt": "Suno turns a text prompt or your own lyrics into full songs with vocals. Free to try, with commercial rights on paid plans from $10 a month.",
+ "content_html": "<p>Suno is an AI music generator that writes and produces complete songs, with vocals, lyrics and instruments, from a short description or from lyrics you supply. It runs on the web and has apps for iPhone and Android, and it has become one of the most widely used AI music tools.</p>\n<h3>Models</h3><p>Suno's current models are the v6 family. v6 arrived in September 2026 and v6.1, with clearer vocals and more control, began rolling out to subscribers in December 2026. Free users get v6-mini, a faster and lighter version, while Pro and higher plans get the full v6 and v6.1 models, including \"wild\" versions meant for experimenting. Suno says v6 was developed with music industry partners including Warner Music Group, BMG and Believe.</p>\n<h3>What you can do</h3>\n<ul><li>Write lyrics with Suno's help, or edit a single line without regenerating the whole song.</li>\n<li>Remix songs: extend them, make covers or change the speed.</li>\n<li>Save a consistent vocalist as a Voice, or record a few seconds of your own voice and have it sing (Pro and up).</li>\n<li>Split songs into stems such as vocals and instruments (Pro and up).</li>\n<li>Arrange, edit and mix in Suno Studio, a music editor that runs in the browser with MIDI, effects and automation (Premier and Platinum).</li></ul>\n<h3>Rights and downloads</h3><p>The most important difference between plans is what you may do with the music. Songs made on the free plan are for personal, non-commercial use only, and upgrading later does not make them commercial. Songs downloaded while you have a paid plan come with commercial use rights, so you can release them on streaming services. Paid plans also set a monthly download limit: 20 on Pro, 60 on Premier and 120 on Platinum.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/udio/\">Udio</a> is the closest rival for full songs from a prompt. <a href=\"/ai-tools/elevenlabs/\">ElevenLabs</a> also makes music and sound effects but is mainly a voice platform. If you need background music for videos rather than songs to release, an editor with a stock library, such as <a href=\"/ai-tools/descript/\">Descript</a> or <a href=\"/ai-tools/capcut/\">CapCut</a>, may be simpler. Suno is the better pick when the song itself is the goal.</p>",
+ "price_type": "freemium",
+ "official_url": "https://suno.com/",
+ "company": "Suno",
+ "platforms": "Web, iOS, Android, macOS (Bridge, beta)",
+ "verdict": "Suno is the easiest way to get a finished-sounding song from a prompt, and the v6 models made it more controllable. The free plan is fine for fun, but anything you want to publish or earn from needs a paid plan from the start, because free songs never gain commercial rights. Producers who want to edit in depth should look at Premier for Suno Studio.",
+ "best_for": "Creators who want original songs for videos and social media\nMusicians sketching ideas and demos quickly\nHobbyists who want to turn their own lyrics into songs\nProducers who want stems and a browser-based editor",
+ "not_for": "Anyone who wants to release free-plan songs commercially\nUsers who need unlimited downloads\nProfessionals who need full control of every instrument from the start",
+ "hands_on": "",
+ "key_features": "Song generation: full songs with vocals from a prompt or your lyrics\nv6 and v6.1 models: clearer vocals and more control on paid plans\nVoices: keep a consistent singer or use your own recorded voice\nRemix: extend, cover and change speed\nStem separation: split vocals and instruments (Pro and up)\nSuno Studio: browser music editor with MIDI and effects (Premier and up)",
+ "use_cases_text": "Making original music for YouTube, TikTok and Reels\nTurning your own lyrics into finished songs\nSketching song ideas and demos\nCreating covers and remixes of your own tracks\nExporting stems to finish a song in another editor",
+ "pros": "Produces complete songs with vocals in minutes\nFree plan with 50 credits a day\nApps for web, iPhone and Android\nCommercial rights on all paid plans",
+ "cons": "Free-plan songs can never be used commercially\nMonthly download limits on every paid plan\nSuno Studio needs Premier at $30 a month\nCredits do not carry over to the next month",
+ "tool_faq": "Is Suno free? | Yes. The free plan gives 50 credits a day and the v6-mini model, but songs made on it are for personal, non-commercial use only.\nCan I use Suno songs commercially? | Yes, if you make and download them while on a paid plan. Songs made on the free plan stay non-commercial even if you upgrade later.\nWhat is the latest Suno model? | v6.1, which began rolling out to subscribers in December 2026. It builds on v6, released in September 2026. Free users get v6-mini.\nHow much does Suno Pro cost? | Pro costs $10 a month, or $8 a month billed yearly ($96 a year), and includes 2,500 credits and 20 downloads a month.\nWhat is Suno Studio? | A music editor that runs in the browser, with MIDI, effects and automation, for arranging and mixing songs. It comes with the Premier and Platinum plans.",
+ "seo_title": "Suno Review 2026: AI Song Maker, Pricing & Rights",
+ "seo_description": "Suno makes full songs with vocals from a prompt. See the v6 models, plans from free to $120 a month, download limits, rights, pros and cons.",
+ "pricing_plans": "Free | Free | 50 credits a day; no commercial rights and no song downloads\nPro | $10/month; $8/month billed yearly ($96/year) | 2,500 credits a month, 20 downloads a month, commercial use rights\nPremier | $30/month; $24/month billed yearly ($288/year) | 10,000 credits a month, 60 downloads a month, Suno Studio, commercial use rights\nPlatinum | $120/month; $100/month billed yearly ($1,200/year) | 15,000 song credits and 20,000 visual credits a month, 120 downloads a month",
+ "pricing_detail": "Yearly billing saves up to 20%. Monthly credits do not carry over, and only paid plans include commercial rights.",
+ "pricing_source": "https://suno.com/pricing",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://suno.com/pricing"
+  },
+  {
+   "url": "https://suno.com/"
+  },
+  {
+   "url": "https://suno.com/blog/introducing-v6"
+  },
+  {
+   "url": "https://suno.com/blog/suno-updates-tos"
+  },
+  {
+   "url": "https://help.suno.com/en/categories/550145-rights-ownership"
+  }
+ ],
+ "notes_for_owner": "Suno's homepage FAQ gives different numbers (for example 'up to 10 songs a day' free, '500 songs a month' Pro) from the pricing page's credits; the pricing page figures are used."
+}

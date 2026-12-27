@@ -1,0 +1,43 @@
+{
+ "slug": "elevenlabs",
+ "title": "ElevenLabs",
+ "excerpt": "ElevenLabs makes AI voices for narration, dubbing, music, transcription and voice agents, with a free plan and paid plans from $6 a month.",
+ "content_html": "<p>ElevenLabs is an AI audio company best known for lifelike text to speech. It has grown into a full audio platform used by creators, publishers and developers, and it now sells its products in three groups: ElevenCreative, a web app for making voiceovers, music and dubs without code; ElevenAgents, for building voice agents that answer calls and chats; and ElevenAPI, which gives developers the same models through an API and SDKs.</p>\n<h3>What you can make</h3>\n<ul><li>Narration and voiceovers in a large library of voices, or in a cloned copy of your own voice.</li>\n<li>Dubbing that translates a video's speech into another language while keeping the speaker's voice.</li>\n<li>Music and sound effects from a text prompt.</li>\n<li>Transcripts with Scribe, its speech-to-text model, which can label up to 32 speakers.</li>\n<li>Voice agents for phone lines and websites, with a knowledge base and phone integration.</li></ul>\n<h3>Models</h3><p>Eleven v4, released in September 2026, is the company's most expressive speech model and covers 90+ languages. Eleven v4 Turbo and Flash v2.5 trade some expression for speed, with a median delay of around 100 milliseconds, which matters for live agents. Older models such as Multilingual v2 remain available. In December 2026 ElevenLabs also launched ElevenAI, a desktop app for meeting notes and dictation.</p>\n<h3>How pricing works</h3><p>Every plan comes with monthly credits that are shared across products. On the web, text to speech costs one credit per character, so the free plan's 10,000 credits a month cover roughly 10,000 characters of speech. The Starter plan ($6 a month) adds a commercial licence and instant voice cloning; Creator ($22) adds professional voice cloning, which builds a closer copy of a voice from longer recordings. Unused credits roll over for up to two months.</p>\n<h3>How it compares</h3><p>For dubbing and translating videos with an on-screen presenter, <a href=\"/ai-tools/heygen/\">HeyGen</a> handles both the face and the voice. <a href=\"/ai-tools/descript/\">Descript</a> is the better choice if you mainly need to edit recordings and only occasionally fix a word with an AI voice. For music alone, <a href=\"/ai-tools/suno/\">Suno</a> is built around full songs. ElevenLabs stands out when the voice itself is the product: audiobooks, narration, localisation and voice agents.</p>",
+ "price_type": "freemium",
+ "official_url": "https://elevenlabs.io/",
+ "company": "ElevenLabs",
+ "platforms": "Web, API (Python, TypeScript and other SDKs)",
+ "verdict": "ElevenLabs is the leading choice when voice quality matters, from narration and dubbing to real-time voice agents. The free plan is enough to try it, but commercial use and voice cloning start at $6 a month, and heavy users should watch credit costs. Developers get the same models through a well-documented API.",
+ "best_for": "Creators who need natural narration and voiceovers\nPublishers and studios dubbing content into other languages\nDevelopers building voice agents and phone assistants\nTeams that want transcription and speech in one place",
+ "not_for": "People who need full video editing rather than audio\nAnyone who only needs occasional, basic text to speech\nUsers who want unlimited generation for a flat fee",
+ "hands_on": "",
+ "key_features": "Text to speech: expressive voices in 90+ languages with Eleven v4\nVoice cloning: instant clones from Starter, professional clones from Creator\nDubbing: translate speech in videos while keeping the speaker's voice\nScribe speech to text: transcripts with labels for up to 32 speakers\nMusic and sound effects: generated from text prompts\nElevenAgents: voice agents for phone and web with a knowledge base\nAPI and SDKs: Python, TypeScript and other languages",
+ "use_cases_text": "Narrating videos, courses and audiobooks\nDubbing YouTube videos and films into other languages\nBuilding customer service voice agents\nTranscribing interviews and meetings\nCreating sound effects and background music for content",
+ "pros": "Some of the most natural-sounding AI voices available\nOne credit balance covers speech, music, dubbing and transcription\nFree plan with 10,000 credits a month\nStrong API and developer tools",
+ "cons": "Commercial use needs a paid plan\nCredits can run out quickly on long projects\nThe product range is large and can be confusing at first\nNo mobile app was confirmed on its official pages",
+ "tool_faq": "Is ElevenLabs free? | Yes. The free plan gives 10,000 credits a month, roughly 10,000 characters of text to speech, but it does not include a commercial licence.\nHow much does ElevenLabs cost? | Paid plans start at $6 a month for Starter and go up to $990 a month for Business, with Enterprise priced on request. Yearly billing gives two months free.\nCan I use ElevenLabs voices commercially? | Yes, on any paid plan from Starter upwards, which includes a commercial licence. The free plan does not.\nHow many languages does ElevenLabs support? | Its newest speech model, Eleven v4, supports 90+ languages. Older models support fewer, for example 29 for Multilingual v2.\nCan ElevenLabs clone my voice? | Yes. Instant voice cloning comes with Starter, and professional voice cloning, made from longer recordings, comes with Creator and above.",
+ "seo_title": "ElevenLabs Review 2026: Pricing, Voices & Features",
+ "seo_description": "ElevenLabs offers AI voices, cloning, dubbing, music and voice agents. See plans from free to $990 a month, credits, Eleven v4, pros, cons and rivals.",
+ "pricing_plans": "Free | Free | 10,000 credits a month for text to speech, speech to text, music and more\nStarter | $6/month; $5/month billed yearly | 30,000 credits a month, commercial licence, instant voice cloning, dubbing\nCreator | $22/month; $18.33/month billed yearly | 121,000 credits a month, professional voice cloning\nPro | $99/month; $82.50/month billed yearly | 600,000 credits a month, 44.1kHz PCM audio through the API\nScale | $299/month; $249.17/month billed yearly | 1.8M credits a month, 660 custom voice slots\nBusiness | $990/month; $825/month billed yearly | 6M credits a month, low-latency text to speech, 10 professional voice clones\nEnterprise | Contact sales | Custom credits and seats, SSO, custom terms",
+ "pricing_detail": "Yearly billing gives two months free and prices exclude tax. Unused credits roll over for up to two months, capped at twice the monthly amount.",
+ "pricing_source": "https://elevenlabs.io/pricing",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://elevenlabs.io/pricing"
+  },
+  {
+   "url": "https://elevenlabs.io/"
+  },
+  {
+   "url": "https://elevenlabs.io/docs/overview"
+  },
+  {
+   "url": "https://elevenlabs.io/blog/eleven-v4"
+  },
+  {
+   "url": "https://elevenlabs.io/blog/elevenai"
+  }
+ ],
+ "notes_for_owner": "iOS/Android apps and ElevenReader were not mentioned on the pages read, so platforms list only web and API. The homepage and docs give different voice library sizes (17,500+ vs 10,000+), so no number is used."
+}
