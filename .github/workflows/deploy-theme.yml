@@ -55,6 +55,7 @@ jobs:
           user=$(printf '%s' "$FTP_USER" | tr -d '[:space:]')
           dir=$(printf '%s' "${FTP_REMOTE_DIR:-/}" | tr -d '\r\n' | sed -E 's/^[[:space:]]+|[[:space:]]+$//g')
           export LFTP_PASSWORD=$(printf '%s' "$FTP_PASSWORD" | tr -d '\r\n')
+          alt="${dir#/}"; alt="${alt#public_html/}"
           echo "host length ${#host}, user length ${#user}, target ${dir}"
           lftp -c "
             set ftp:ssl-allow yes;
@@ -63,7 +64,7 @@ jobs:
             set net:timeout 20;
             set net:max-retries 2;
             open -u '$user' --env-password 'ftp://$host';
-            cd '$dir' || exit 1;
+            cd '$dir' || cd '/$alt' || exit 1;
             mirror --reverse --only-newer --no-perms --verbose=1 genai-flex/ ./;
           "
 
