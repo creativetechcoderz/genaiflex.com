@@ -31,3 +31,6 @@ desktop.ini
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Theme upload archives (source lives in genai-flex/)
+*.zip

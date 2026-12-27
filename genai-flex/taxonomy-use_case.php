@@ -1,0 +1,49 @@
+<?php
+/**
+ * Taxonomy archive for Use Case
+ */
+get_header();
+?>
+
+<section class="section taxonomy-archive">
+  <div class="container">
+    <header class="section-header">
+      <h1><?php single_term_title(); ?></h1>
+      <?php
+      $term_description = term_description();
+      if ( $term_description ) :
+        echo wp_kses_post( $term_description );
+      endif;
+      ?>
+    </header>
+
+    <div class="tool-grid">
+      <?php
+      if ( have_posts() ) :
+        while ( have_posts() ) :
+          the_post();
+          get_template_part( 'template-parts/content', 'tool-card' );
+        endwhile;
+      else :
+        echo '<p>No tools found for this use case.</p>';
+      endif;
+      ?>
+    </div>
+
+    <?php if ( $GLOBALS['wp_query']->max_num_pages > 1 ) : ?>
+      <nav class="pagination" aria-label="Use case pages">
+        <?php
+        echo paginate_links( [
+          'total'     => (int) $GLOBALS['wp_query']->max_num_pages,
+          'current'   => max( 1, (int) get_query_var( 'paged' ) ),
+          'prev_text' => '← Previous',
+          'next_text' => 'Next →',
+        ] );
+        ?>
+      </nav>
+    <?php endif; ?>
+  </div>
+</section>
+
+<?php
+get_footer();

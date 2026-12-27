@@ -1,0 +1,17 @@
+/*
+Theme Name: GenAI Flex
+Theme URI: https://example.com/genai-flex
+Author: Your Name
+Author URI: https://example.com
+Description: Modern SEO-optimized AI tools directory theme for GenAI Flex.
+Version: 1.0.1
+Text Domain: genai-flex
+*/
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Most layout/styles are in assets/css/main.css */
+
