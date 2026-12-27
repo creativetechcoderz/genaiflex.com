@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "type": "elementor_page_fix",
+   "page_id": 4864,
+   "remove": [
+    "55b072a"
+   ],
+   "insert_first": {
+    "7b4a1fc": [
+     {
+      "id": "gaf41h1",
+      "elType": "widget",
+      "widgetType": "heading",
+      "isInner": false,
+      "settings": {
+       "title": "AI Tools FAQs",
+       "header_size": "h1",
+       "align": "center",
+       "title_color": "#FFFFFF",
+       "typography_typography": "custom",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 40,
+        "sizes": []
+       },
+       "typography_font_size_mobile": {
+        "unit": "px",
+        "size": 30,
+        "sizes": []
+       },
+       "typography_font_weight": "700",
+       "_margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "16",
+        "left": "0",
+        "isLinked": false
+       }
+      },
+      "elements": []
+     }
+    ]
+   }
+  }
+ ]
+}

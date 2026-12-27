@@ -171,7 +171,8 @@ function genai_flex_update_elementor_page( array $entry ) {
     $acc_tag  = sanitize_key( $entry['accordion_tag'] ?? '' );
     $count    = [ 'removed' => 0, 'headings' => 0, 'accordions' => 0 ];
 
-    $walk = function ( array $elements ) use ( &$walk, $remove, $headings, $acc_tag, &$count ) {
+    $insert = (array) ( $entry['insert_first'] ?? [] );
+    $walk = function ( array $elements ) use ( &$walk, $remove, $headings, $acc_tag, $insert, &$count ) {
         $out = [];
         foreach ( $elements as $el ) {
             $id = (string) ( $el['id'] ?? '' );
@@ -195,6 +196,11 @@ function genai_flex_update_elementor_page( array $entry ) {
             }
             if ( ! empty( $el['elements'] ) && is_array( $el['elements'] ) ) {
                 $el['elements'] = $walk( $el['elements'] );
+            }
+            // "insert_first": { container id: [ elements ] } adds new elements at the top of a container.
+            if ( isset( $insert[ $id ] ) && is_array( $insert[ $id ] ) ) {
+                $el['elements'] = array_merge( $insert[ $id ], (array) ( $el['elements'] ?? [] ) );
+                $count['headings']++;
             }
             $out[] = $el;
         }
