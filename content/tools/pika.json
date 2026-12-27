@@ -1,0 +1,43 @@
+{
+ "slug": "pika",
+ "title": "Pika",
+ "excerpt": "Pika is an AI video, image and sound platform with its own models plus Veo, Kling and Seedance. Free to try, paid plans from $8 a month billed yearly.",
+ "content_html": "<p>Pika is an AI creative platform for video, images and sound. It relaunched in September 2026 as \"the new Pika\", which brings Pika's own models and many models from other companies into one app. You pick an app for the job you want, such as adding an object to a video, and Pika runs the model behind it.</p>\n<h3>Models</h3><p>Pika's own models are Pika 2.5 for video, Pika H3 Flex, a newer open-weight video model that makes 5 to 15 second clips with built-in audio, and Pika Audio. The platform also offers models from other companies, including Google's Veo 3.1, Kling, Seedance, Wan, MiniMax and Gemini Omni. Every model and app is available on every plan; what changes is how many credits you get.</p>\n<h3>Apps</h3>\n<ul><li>Pikaffects turns a photo into an effect video, for example melting or squishing an object.</li>\n<li>Pikadditions adds a person, object or element into an existing video.</li>\n<li>Pikaframes turns two to five still images into a video with transitions between them.</li>\n<li>Swap Anything changes subjects, outfits or settings in a clip.</li>\n<li>Video Studio builds multi-shot videos of up to 30 seconds with consistent characters and products.</li>\n<li>Music, speech and sound effect studios add audio.</li></ul>\n<h3>Plans, credits and rights</h3><p>All downloads on current plans, including the free plan, come without a watermark. The free plan has no monthly credits, but you can buy credit packs. Commercial use needs a paid plan: Starter, Creator or Fancy. Costs depend on the model; Pika gives the example of a five-second 720p Seedance clip using about 116 credits, around $1.93 on Starter. Monthly credits do not carry over, while top-up credits last 365 days.</p>\n<h3>Where it works</h3><p>Pika runs on the web and has an iPhone app. Android users download the app directly from Pika's site, as it is not on Google Play. Pika also works inside ChatGPT, Claude and Codex through plugins, and offers a separate developer API.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/runway-ml/\">Runway</a> offers more professional editing tools and its own Gen-4.5 model. <a href=\"/ai-tools/capcut/\">CapCut</a> is better for full editing of social videos. For presenter videos, <a href=\"/ai-tools/heygen/\">HeyGen</a> is the better fit. Pika stands out for quick, playful effects and access to many models on one bill.</p>",
+ "price_type": "freemium",
+ "official_url": "https://pika.art/",
+ "company": "Pika (Mellis, Inc.)",
+ "platforms": "Web, iOS, Android (direct download), API",
+ "verdict": "Pika is a fun and flexible AI video platform, with quick effect apps and many top models under one credit balance. The free plan has no watermark but no monthly credits or commercial rights, so anyone posting for a business needs Starter or above. Watch credit costs, as premium third-party models use credits fast.",
+ "best_for": "Social media creators who want eye-catching effects quickly\nCreators who want to try several video models in one app\nMarketers making short product and promo clips\nPeople who want playful edits to their own photos and videos",
+ "not_for": "Free users who need commercial rights\nEditors who need a full timeline editor\nAndroid users who only install apps from Google Play",
+ "hands_on": "",
+ "key_features": "Pika 2.5 and Pika H3 Flex: Pika's own video models, H3 Flex with built-in audio\nThird-party models: Veo 3.1, Kling, Seedance, Wan, MiniMax and more\nPikaffects: effect videos from a single photo\nPikadditions: add objects or people to an existing video\nPikaframes: videos from two to five keyframes\nVideo Studio: multi-shot videos up to 30 seconds\nMusic, speech and sound effect studios",
+ "use_cases_text": "Creating short social videos and effects\nAdding products or characters into existing clips\nTurning images into animated sequences\nMaking promo clips with sound\nTesting different video models on the same idea",
+ "pros": "No watermark, even on the free plan\nMany video models under one credit balance\nQuick, easy effect apps\nWorks inside ChatGPT, Claude and Codex",
+ "cons": "Commercial use needs a paid plan\nFree plan has no monthly credits\nCredits run out fast with premium models\nAndroid app is not on Google Play",
+ "pricing_plans": "Free | Free | Buy credit packs as needed; no monthly credits; no commercial licence\nStarter | $10/month; $8/month billed yearly | 600 credits a month, commercial licence\nCreator | $35/month; $28/month billed yearly | 2,600 credits a month, commercial licence\nFancy | From $95/month; from $76/month billed yearly | 8,550+ credits a month, commercial licence\nEnterprise | Contact sales | Custom pricing and terms",
+ "pricing_detail": "Prices are in USD. Top-up credits cost $1 per 60 credits (minimum $25) and last 365 days; monthly plan credits do not carry over. Payments are non-refundable.",
+ "pricing_source": "https://pika.art/pricing",
+ "tool_faq": "Is Pika free? | Yes. The free plan lets you use every app and model and download without a watermark, but it has no monthly credits, so you buy credit packs, and it has no commercial licence.\nCan I use Pika videos commercially? | Yes, on a paid plan: Starter, Creator or Fancy. The free plan does not include commercial use, even if you buy credit packs.\nDoes Pika add a watermark? | No. Downloads on current plans, including the free plan, are watermark-free.\nWhat models does Pika use? | Pika's own Pika 2.5 and Pika H3 Flex, plus models from other companies such as Veo 3.1, Kling, Seedance, Wan and MiniMax.\nIs Pika on Android? | Yes, but Pika does not publish on Google Play. Android users download the app from Pika's own website.",
+ "seo_title": "Pika Review 2026: AI Video Apps, Models & Pricing",
+ "seo_description": "Pika offers AI video effects and models like Veo 3.1 and Kling in one app. See plans from free to $95 a month, credits, commercial rights, pros and cons.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://pika.art/pricing"
+  },
+  {
+   "url": "https://pika.art/"
+  },
+  {
+   "url": "https://pika.art/faq"
+  },
+  {
+   "url": "https://pika.art/blog/welcome-to-the-new-pika"
+  },
+  {
+   "url": "https://pika.art/download"
+  }
+ ],
+ "notes_for_owner": "The Pikaframes page mentions Starter with 900 credits, the pricing page says 600; the pricing page is used."
+}

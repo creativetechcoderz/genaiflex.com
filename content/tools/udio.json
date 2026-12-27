@@ -1,0 +1,40 @@
+{
+ "slug": "udio",
+ "title": "Udio",
+ "excerpt": "Udio is an AI music generator that makes songs from prompts and lyrics. Free daily credits, Standard from $8 a month billed yearly. Downloads are disabled.",
+ "content_html": "<p>Udio is an AI music generator that creates songs with vocals and instruments from a text prompt or your own lyrics. Each generation produces a pair of songs, which you can extend, remix, edit or use as the starting point for new tracks. It runs on the web and has an iPhone app.</p>\n<h3>A platform in transition</h3><p>Udio is changing how it works. In October 2025 it announced a partnership with Universal Music Group, and in November 2025 a licensing agreement with Warner Music Group that also settled their copyright lawsuit. Udio says these agreements let it train new models on the labels' music and work with their artists, and that it is building a new music service around them. As part of the change, downloading audio, video and stems was switched off, and Udio's help centre still lists downloads as disabled. Songs can still be shared through udio.com links that anyone can open.</p>\n<h3>Features</h3>\n<ul><li>Song creation from prompts or lyrics, in 32-second or 130-second generations.</li>\n<li>Extend, remix and inpaint, which regenerates one section of a song.</li>\n<li>Voices, to create songs with Udio's voice library or save and reuse your own voices.</li>\n<li>Sessions, a timeline view for editing songs.</li>\n<li>Styles, which use an existing song as a style reference.</li>\n<li>Editing of music and lyrics, songs from uploaded audio, and custom cover art on paid plans.</li></ul>\n<h3>Plans</h3><p>The free plan gives 10 credits a day, up to 100 a month, and three full-length songs a day. Standard ($10 a month, or $8 billed yearly) gives 2,400 credits a month and unlocks editing, audio uploads and voice control, with a free trial. Pro ($30, or $24 billed yearly) gives 6,000 credits and the highest limits. Monthly credits do not roll over, but extra credits you buy never expire, and students can get a discount.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/suno/\">Suno</a> is Udio's closest rival and, unlike Udio at present, lets paid users download songs and use them commercially. <a href=\"/ai-tools/elevenlabs/\">ElevenLabs</a> also makes music alongside its voice tools. Until Udio's new service launches, it suits experimenting and sharing on its own platform more than producing tracks to release.</p>",
+ "price_type": "freemium",
+ "official_url": "https://www.udio.com/",
+ "company": "Udio",
+ "platforms": "Web, iOS",
+ "verdict": "Udio still makes high-quality songs and has useful editing tools, but downloads are disabled while it moves to a new licensed service with Universal and Warner. That makes it hard to recommend for anyone who needs to release or reuse their music today. Keep an eye on it for its next launch, and use Suno if you need downloads now.",
+ "best_for": "Hobbyists who want to create and share songs online\nMusic fans curious about AI music made with major-label partnerships\nCreators experimenting with lyrics and song ideas",
+ "not_for": "Anyone who needs to download songs or stems\nCreators who want to release AI songs commercially today\nProducers who need to finish tracks in other software",
+ "hands_on": "",
+ "key_features": "Song generation from prompts or lyrics, two songs per generation\nExtend, remix and inpaint sections of a song\nVoices: Udio's voice library or your own saved voices\nSessions: timeline editing view\nStyles: use a song as a style reference\nSharing through public udio.com links",
+ "use_cases_text": "Sketching song ideas from lyrics\nExperimenting with genres and styles\nRemixing and extending your own creations\nSharing songs with friends through links",
+ "pros": "High-quality vocals and production\nFree daily credits with no card needed\nUseful editing tools such as inpainting and Sessions\nLicensing agreements with Universal and Warner",
+ "cons": "Downloads of audio, video and stems are disabled\nCommercial use of songs is unclear during the transition\nNo Android app confirmed\nMonthly credits do not roll over",
+ "pricing_plans": "Free | Free | 10 credits a day and 100 a month, up to 3 full-length songs a day\nStandard | $10/month; $8/month billed yearly ($96/year) | 2,400 credits a month, editing, audio uploads, voice control, free trial\nPro | $30/month; $24/month billed yearly ($288/year) | 6,000 credits a month, highest generation limits, all features",
+ "pricing_detail": "Prices in USD; tax may apply. Monthly credits do not roll over; extra credits cost $3 for 100 or $25 for 1,000 and never expire. Students can get a discount.",
+ "pricing_source": "https://www.udio.com/pricing",
+ "tool_faq": "Can I download songs from Udio? | Not at the moment. Udio disabled downloads of audio, video and stems in October 2025 as part of its partnership with Universal Music Group, and its help centre still lists them as disabled.\nIs Udio free? | Yes. The free plan gives 10 credits a day, up to 100 a month, and up to three full-length songs a day.\nHow much does Udio cost? | Standard costs $10 a month ($8 billed yearly) and Pro $30 a month ($24 billed yearly).\nDid Udio settle with record labels? | Yes. Udio announced a partnership with Universal Music Group in October 2025 and a licensing agreement with Warner Music Group in November 2025 that settled their copyright case.\nWhat is the difference between Udio and Suno? | Both make full songs from prompts. Suno currently lets paid users download songs and use them commercially, while Udio's downloads are disabled during its transition.",
+ "seo_title": "Udio Review 2026: Pricing, Downloads & Label Deals",
+ "seo_description": "Udio makes AI songs from prompts and lyrics. See plans from $8 a month, why downloads are disabled, the Universal and Warner deals and more.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://www.udio.com/pricing"
+  },
+  {
+   "url": "https://help.udio.com/en/articles/10739134-credits-and-credit-limits"
+  },
+  {
+   "url": "https://www.udio.com/blog/a-new-era"
+  },
+  {
+   "url": "https://www.udio.com/blog/udio-warner"
+  }
+ ],
+ "notes_for_owner": "Prices read through Chrome. Udio's blog shows no 2026 posts; the help centre still says downloads are disabled. Commercial-use rules during the transition were not found, so the page says they are unclear."
+}

@@ -1,0 +1,40 @@
+{
+ "slug": "deepl-write",
+ "title": "DeepL Write",
+ "excerpt": "DeepL Write corrects and improves your writing with style and tone options. Free to try, with Write Pro as an add-on or included in DeepL Business.",
+ "content_html": "<p>DeepL Write is the writing assistant from DeepL, the company best known for its AI translator. It fixes spelling, grammar and punctuation, suggests alternative words and sentences, and rewrites text in a chosen style and tone. It is aimed at people writing in English or another European language who want clear, natural text, including non-native speakers.</p>\n<h3>What it does</h3>\n<ul><li>Corrects errors as you type and explains improvements.</li>\n<li>Suggests alternative words and phrasing so you can choose your own wording.</li>\n<li>Rewrites text in styles such as business, academic and casual, and tones such as friendly, diplomatic and enthusiastic.</li>\n<li>Applies shared style rules, so a team's writing follows the same conventions.</li></ul>\n<p>DeepL's product page lists English, German, French, Spanish, Italian and Portuguese, with more languages coming.</p>\n<h3>Free and Write Pro</h3><p>You can use DeepL Write for free in the browser. Write Pro adds the full feature set and works wherever you write, including Google Workspace and Microsoft 365, through the desktop apps, browser extensions for Chrome, Firefox and Edge, and add-ins for Word and Outlook. Write Pro is sold as an add-on to the DeepL Individual and Team plans and is included in the Business plan.</p>\n<h3>Privacy</h3><p>For paying subscribers, DeepL says texts are stored only temporarily, as needed to provide the service, then deleted, and are never used to train its AI models. DeepL describes its processes and infrastructure as certified to ISO 27001 and SOC 2 Type II, which matters for companies with strict data rules, and Write Pro adds admin controls such as audit logs and custom encryption keys.</p>\n<h3>Recent changes</h3><p>DeepL has been expanding beyond its own apps: in September 2026 it became available inside Microsoft Copilot, ChatGPT and Claude through MCP, and its Voice product now keeps your own voice when translating speech in real time.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/grammarly/\">Grammarly</a> covers more apps and adds AI agents and plagiarism checks, but DeepL Write is a strong choice if you also translate or write in several European languages. General assistants such as <a href=\"/ai-tools/chatgpt/\">ChatGPT</a> and <a href=\"/ai-tools/claude/\">Claude</a> can rewrite text too, but without DeepL's focused editing interface and data controls. If you only need quick fixes, the free version is enough to judge whether the suggestions suit your writing.</p>",
+ "price_type": "freemium",
+ "official_url": "https://www.deepl.com/en/write",
+ "company": "DeepL",
+ "platforms": "Web, Windows, macOS, iOS, Android, Chrome, Firefox and Edge extensions, Word and Outlook add-ins",
+ "verdict": "DeepL Write is a clean, accurate writing assistant, especially useful for people who write in more than one European language or already use DeepL Translator. The free version is good for occasional checks, while Write Pro is best value for teams on DeepL's Business plan, where it is included. Grammarly offers broader features if you write mainly in English.",
+ "best_for": "Non-native speakers writing in English or European languages\nTeams already using DeepL Translator\nBusinesses that need strict data handling for written text\nWriters who want style and tone suggestions without heavy AI rewriting",
+ "not_for": "People who need plagiarism checks or AI detection\nWriters working mainly in Asian languages\nUsers who want long drafts written from scratch",
+ "hands_on": "",
+ "key_features": "Error correction: spelling, grammar and punctuation as you type\nWord and sentence alternatives\nStyles and tones: business, academic, casual, friendly, diplomatic and more\nShared style rules for teams\nWorks in Google Workspace and Microsoft 365 with Write Pro\nPrivacy: Pro texts are not used for training and are deleted after processing",
+ "use_cases_text": "Polishing emails and business documents\nImproving texts written in a second language\nKeeping team writing consistent with style rules\nAdjusting the tone of messages to clients\nChecking academic writing",
+ "pros": "Natural, accurate suggestions in several European languages\nFree version for occasional use\nStrong privacy for paying customers\nWorks with DeepL Translator in the same apps",
+ "cons": "Fewer supported languages than DeepL Translator\nWrite Pro is a paid add-on on Individual and Team plans\nNo plagiarism checker or AI detector\nFull features need a subscription",
+ "pricing_plans": "Free | Free | DeepL Write in the browser with free-plan limits\nDeepL Individual + Write Pro | $8.74/month plus $7.49/month for Write Pro, billed yearly | Write Pro as an add-on to DeepL Pro Individual\nDeepL Team + Write Pro | $28.74/user/month plus $7.49/user/month for Write Pro, billed yearly | Write Pro as an add-on for teams\nDeepL Business | $57.49/user/month billed yearly | Write Pro included, with admin and security features\nEnterprise | Contact sales | Custom pricing",
+ "pricing_detail": "US prices. Monthly billing costs more: Individual $10.49, Team $34.49 and Business $68.99 per user, with Write Pro at $9.49 as an add-on. Yearly billing saves 16%, and Individual and Team have a 30-day free trial.",
+ "pricing_source": "https://www.deepl.com/en/pro",
+ "tool_faq": "Is DeepL Write free? | Yes. You can use DeepL Write for free in the browser. Write Pro adds the full feature set, integrations and stronger data protection.\nHow much does DeepL Write Pro cost? | In the US, Write Pro is a $7.49 per user per month add-on (billed yearly) to DeepL Individual or Team, and it is included in DeepL Business at $57.49 per user per month billed yearly.\nWhich languages does DeepL Write support? | DeepL's product page lists English, German, French, Spanish, Italian and Portuguese, with more languages coming.\nDoes DeepL store my texts? | For paying subscribers, DeepL stores texts only temporarily as needed to provide the service, then deletes them, and never uses them to train its AI.\nDoes DeepL Write work in Word and Google Docs? | Yes, with Write Pro. It works in Microsoft 365 and Google Workspace through DeepL's add-ins and browser extensions.",
+ "seo_title": "DeepL Write Review 2026: Write Pro Pricing & Features",
+ "seo_description": "DeepL Write fixes grammar and improves style and tone. See free vs Write Pro, US prices from $7.49 a month as an add-on, languages, privacy, pros and cons.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://www.deepl.com/en/write"
+  },
+  {
+   "url": "https://www.deepl.com/en/pro"
+  },
+  {
+   "url": "https://www.deepl.com/en/products/write"
+  },
+  {
+   "url": "https://www.deepl.com/en/blog"
+  }
+ ],
+ "notes_for_owner": "US prices read through Chrome by choosing United States (USD) on the pricing page. The language list on the product page (6 languages) differs from a 2024 blog post listing more; the current product page is used."
+}

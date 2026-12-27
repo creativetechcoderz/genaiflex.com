@@ -1,0 +1,40 @@
+{
+ "slug": "leonardo-ai",
+ "title": "Leonardo.Ai",
+ "excerpt": "Leonardo.Ai is an AI platform for images, video, editing and upscaling with 80+ models. Free with 150 daily tokens, paid plans from $10 a month billed yearly.",
+ "content_html": "<p>Leonardo.Ai is a generative AI platform for creators and businesses that covers images, video, editing and upscaling. It gives access to more than 80 models on paid plans and lets you train your own models on your style. Leonardo connects with Canva, and its help centre explains how to take Leonardo images into Canva for further editing.</p>\n<h3>What you can do</h3>\n<ul><li>Create images from prompts or from your own trained models, tailored to a style or brand.</li>\n<li>Turn still images into video and animation for social posts, stories and product content.</li>\n<li>Edit images and video while keeping characters, composition and style, with tools such as Character Reference for consistent people.</li>\n<li>Upscale images for print and high-resolution screens.</li>\n<li>Generate 3D content and use real-time canvas tools.</li>\n<li>Build Leonardo into your own products with its API.</li></ul>\n<h3>Ownership and privacy</h3><p>Leonardo allows commercial use on every plan, including Free. Ownership depends on how an image was made: anything made with paid tokens or while subscribed belongs to you, while images made only with free daily tokens belong to Leonardo, which gives you a permanent, royalty-free licence to use them, including commercially. Anyone can generate privately, including free users, and Leonardo says it does not use private content to train AI models without your consent. Public content can be used by Leonardo, including for training.</p>\n<h3>Plans</h3><p>The free plan gives 150 fast tokens a day with automatic model choice and public creations. Essential ($12 a month, or $10 billed yearly) gives 8,500 tokens a month, access to 80+ models and private creations. Premium ($30, or $24 yearly) gives 25,000 tokens and unlimited relaxed image generation on selected models, and Ultimate ($60, or $48 yearly) gives 60,000 tokens. Team plans start at $24 per seat a month. Unused tokens go into a token bank up to three times your monthly amount.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/midjourney/\">Midjourney</a> is a favourite for artistic images but has no free plan. <a href=\"/ai-tools/ideogram/\">Ideogram</a> is stronger for text in images, and <a href=\"/ai-tools/adobe-firefly/\">Adobe Firefly</a> fits teams working in Adobe apps. Leonardo stands out for its free daily tokens, custom models and production tools.</p>",
+ "price_type": "freemium",
+ "official_url": "https://leonardo.ai/",
+ "company": "Leonardo.Ai",
+ "platforms": "Web, mobile and desktop apps, API",
+ "verdict": "Leonardo.Ai is a versatile, good-value platform for images and video, with a usable free plan, custom models and many models on paid plans. Pay attention to ownership: images made only with free tokens belong to Leonardo, even though you may use them commercially. Regular creators will get the most from Premium's unlimited relaxed generation.",
+ "best_for": "Creators who want a free daily allowance to experiment\nGame artists and designers who train custom models on their style\nSocial media creators who need images and short videos\nTeams that want shared tokens and private team generation",
+ "not_for": "Anyone who needs to own free-plan images outright\nUsers who want a single simple model rather than many choices\nPeople who need perfect text inside images",
+ "hands_on": "",
+ "key_features": "80+ models on paid plans, with automatic model choice on Free\nCustom models trained on your own images\nImage to video and motion tools\nEditing that keeps characters, composition and style\nUpscaling for print and high-resolution delivery\nPrivate generation for all users\nAPI for developers",
+ "use_cases_text": "Creating concept art and game assets\nProducing social media images and short videos\nEditing product images\nTraining a model on a brand or art style\nUpscaling images for print",
+ "pros": "Free plan with 150 tokens a day\nCommercial use allowed on every plan\nPrivate generation available to everyone\nUnused tokens build up in a token bank",
+ "cons": "Free-plan images belong to Leonardo, not to you\nModel choice is automatic only on Free\nToken costs vary by model and setting\nMany options can overwhelm beginners",
+ "pricing_plans": "Free | Free | 150 fast tokens a day, automatic model choice, public creations\nEssential | $12/month; $10/month billed yearly | 8,500 fast tokens a month, 80+ models, private creations, 10 custom models\nPremium | $30/month; $24/month billed yearly | 25,000 fast tokens a month, unlimited relaxed image generation on selected models, 20 custom models\nUltimate | $60/month; $48/month billed yearly | 60,000 fast tokens a month, unlimited relaxed image generation, 50 custom models\nTeam | From $24/seat/month | Shared tokens, private team generations, unlimited relaxed image and video generation on selected models",
+ "pricing_detail": "Prices exclude tax; yearly billing saves up to 20%. Unused paid tokens roll into a token bank up to three times the monthly amount, and top-up tokens can be bought on paid plans.",
+ "pricing_source": "https://leonardo.ai/pricing/",
+ "tool_faq": "Is Leonardo.Ai free? | Yes. The free plan gives 150 fast tokens a day, with automatic model choice and public creations by default.\nCan I use Leonardo.Ai images commercially? | Yes, on every plan including Free. Images made with paid tokens or while subscribed belong to you; images made only with free tokens belong to Leonardo but come with a royalty-free licence for commercial use.\nHow much does Leonardo.Ai cost? | Essential costs $12 a month ($10 billed yearly), Premium $30 ($24) and Ultimate $60 ($48). Team plans start at $24 per seat a month.\nAre my Leonardo.Ai images private? | You can generate privately on any plan, including Free. Leonardo says it does not use private content to train AI without consent, while public content may be used for training.\nCan I train my own model on Leonardo.Ai? | Yes. Paid plans let you train personal AI models on your own images: 10 on Essential, 20 on Premium and 50 on Ultimate.",
+ "seo_title": "Leonardo.Ai Review 2026: Pricing, Tokens & Ownership",
+ "seo_description": "Leonardo.Ai makes AI images and video with 80+ models. See the free plan's 150 daily tokens, paid plans from $10 a month, ownership rules, pros and cons.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://leonardo.ai/pricing/"
+  },
+  {
+   "url": "https://leonardo.ai/"
+  },
+  {
+   "url": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-use-and-ownership"
+  },
+  {
+   "url": "https://intercom.help/leonardo-ai/en/articles/8044029-private-public-images"
+  }
+ ],
+ "notes_for_owner": "Prices read through Chrome (leonardo.ai blocks automated fetching). Canva ownership of Leonardo was not stated on the pages read, so the page only mentions the Canva editing link. Platform icons on the pricing page show web, Apple, Windows and Android, so platforms are given generally."
+}

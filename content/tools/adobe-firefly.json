@@ -1,0 +1,37 @@
+{
+ "slug": "adobe-firefly",
+ "title": "Adobe Firefly",
+ "excerpt": "Adobe Firefly creates and edits images, video, audio and vectors with Adobe's commercially safe models plus Google, OpenAI and other partner models.",
+ "content_html": "<p>Adobe Firefly is Adobe's AI creative studio. It creates and edits images, video, audio and vector graphics from text prompts, and it connects to Photoshop, Illustrator, Premiere, Lightroom and Adobe Express so you can carry results into the rest of your work. It runs on the web and has apps for iPhone and Android.</p>\n<h3>Models</h3><p>Firefly offers Adobe's own models, including Firefly Image 5 and the Firefly Video Model, alongside partner models from other companies: Google's Gemini and Nano Banana, OpenAI's GPT Image, FLUX, Runway, Kling, Luma AI and ElevenLabs for audio. Adobe says its own models are trained on licensed and public domain content, never on what you create or upload, and that their output is safe for commercial use. For partner models, Adobe says you are responsible for checking whether the output suits your project. Generated files carry Content Credentials that show AI was used.</p>\n<h3>What you can make</h3>\n<ul><li>Images from text, sketches or other images, plus Generative Fill, Generative Expand, object removal, background removal and upscaling.</li>\n<li>Video from text or images, a multitrack video editor, upscaling and video translation.</li>\n<li>Audio: text to speech, music, sound effects and dubbing in 20+ languages.</li>\n<li>Firefly Boards, an infinite canvas for mood boards and storyboards with an AI assistant and Adobe's Creative Agent.</li>\n<li>Vector graphics and designs for print and motion.</li></ul>\n<h3>Credits and plans</h3><p>Paid plans include unlimited standard image and vector generation; premium features such as video, audio and partner models use generative credits, which reset each month and do not roll over. Firefly Standard ($9.99 a month) includes 2,000 credits, Firefly Pro ($19.99) 4,000 credits plus Photoshop on web and mobile, and Firefly Pro Plus ($49.99) 10,000 credits. The free plan has limited daily generations. New purchases can be cancelled within 14 days for a full refund.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/midjourney/\">Midjourney</a> is often preferred for artistic images, and <a href=\"/ai-tools/runway-ml/\">Runway</a> for creative video. <a href=\"/ai-tools/canva-ai/\">Canva AI</a> is simpler for quick social designs. Firefly's advantages are its commercial-safety approach, many models in one place and close links to Adobe's apps. For a designer who already pays for Creative Cloud, it is often the easiest way to add AI to existing work.</p>",
+ "price_type": "freemium",
+ "official_url": "https://www.adobe.com/products/firefly.html",
+ "company": "Adobe",
+ "platforms": "Web, iOS, Android, inside Photoshop, Illustrator, Premiere, Lightroom and Adobe Express",
+ "verdict": "Adobe Firefly is the natural choice for creatives already using Adobe apps, with commercially safe Adobe models and leading partner models in one place. Unlimited standard images on paid plans are good value, but video, audio and partner models use credits quickly. Check partner model outputs yourself, as Adobe's commercial-safety promise covers its own models.",
+ "best_for": "Designers and photographers working in Photoshop and Adobe apps\nBrands that want commercially safe AI images\nCreative teams that want many AI models under one subscription\nVideo and audio creators who need translation and dubbing",
+ "not_for": "People who only need occasional free images\nUsers who want unlimited video generation\nCreators who never use Adobe's other apps",
+ "hands_on": "",
+ "key_features": "Firefly Image 5 and Firefly Video Model: Adobe's own commercially safe models\nPartner models from Google, OpenAI, FLUX, Runway, Kling, Luma AI and ElevenLabs\nGenerative Fill and Expand, object and background removal, upscaling\nVideo generation, editing and translation\nAudio: text to speech, music, sound effects and dubbing\nFirefly Boards: mood boards and storyboards with an AI assistant",
+ "use_cases_text": "Creating and editing marketing images\nExtending and fixing photos with Generative Fill\nProducing short videos and storyboards\nDubbing and translating video into other languages\nCreating vector graphics and print designs",
+ "pros": "Adobe's own models are trained on licensed content and marked safe for commercial use\nMany leading partner models in one app\nUnlimited standard image generation on paid plans\nWorks closely with Photoshop, Premiere and Express",
+ "cons": "Video, audio and partner models use limited credits\nCredits do not roll over\nCommercial safety does not cover partner model outputs\nIP indemnity is only for eligible enterprise customers",
+ "pricing_plans": "Free | Free | Limited daily image and video generations\nFirefly Standard | $9.99/month | 2,000 generative credits a month (up to 400 images or 20 five-second videos)\nFirefly Pro | $19.99/month | 4,000 generative credits a month, Photoshop on web and mobile, Adobe Express Premium\nFirefly Pro Plus | $49.99/month | 10,000 generative credits a month (up to 2,000 images or 100 five-second videos)",
+ "pricing_detail": "US prices. Paid plans include unlimited standard image and vector generation; video, audio and partner models use credits, which reset monthly. Team plans are also sold, and new purchases can be cancelled within 14 days for a full refund.",
+ "pricing_source": "https://www.adobe.com/products/firefly/plans.html",
+ "tool_faq": "Is Adobe Firefly free? | Yes, with limits. The free plan gives limited daily image and video generations and limited access to partner models.\nHow much does Adobe Firefly cost? | In the US, Firefly Standard costs $9.99 a month, Pro $19.99 and Pro Plus $49.99. Team plans are also available.\nIs Adobe Firefly safe for commercial use? | Adobe says output from its own Firefly models is safe for commercial use. For partner models, such as Google or OpenAI models, you must check the output suits your project.\nWhich AI models are in Firefly? | Adobe's Firefly Image 5 and Firefly Video Model, plus partner models from Google, OpenAI, FLUX, Runway, Kling, Luma AI and ElevenLabs.\nWhat are generative credits? | Credits pay for premium features such as video, audio and partner models. They reset each month and do not roll over, while standard image generation is unlimited on paid plans.",
+ "seo_title": "Adobe Firefly Review 2026: Models, Credits & Pricing",
+ "seo_description": "Adobe Firefly makes images, video and audio with Adobe and partner AI models. See plans from free to $49.99 a month, credits, commercial safety and more.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://www.adobe.com/products/firefly/plans.html"
+  },
+  {
+   "url": "https://www.adobe.com/products/firefly.html"
+  },
+  {
+   "url": "https://blog.adobe.com/en/publish/2026/11/10/adobe-firefly-premiere-mobile-ways-create-videos-edit-content-perfect-soundtrack-stories"
+  }
+ ],
+ "notes_for_owner": "US prices read through Chrome with country=US. Billing term for individual prices (monthly vs annual) is not stated on the plans page."
+}

@@ -1,0 +1,40 @@
+{
+ "slug": "replit",
+ "title": "Replit",
+ "excerpt": "Replit builds and hosts apps from a plain-English description with its AI Agent, with database, login and hosting included. Core from $20 a month.",
+ "content_html": "<p>Replit is a browser-based platform for building software with AI. You describe the app, website or tool you want in plain English, and Replit Agent plans it, writes the code, sets up a database and login, and publishes it. Everything runs on Replit's own cloud, so there is nothing to install. It is aimed as much at founders, product managers and small businesses as at professional developers.</p>\n<h3>What the Agent can do</h3><p>Agent breaks work into tasks that run in the background and can work on several at once. It offers a free mode for everyday requests and paid Power and Max modes for harder builds, with Replit asking for confirmation before a paid action starts. Recent additions include:</p>\n<ul><li>Cloud Agents (October 2026), which turn an idea into a tested pull request on GitHub or GitLab and can review pull requests.</li>\n<li>Replit Missions (November 2026), groups of agents that work toward a goal within a budget you set.</li>\n<li>A Monitoring Agent that investigates production alerts, then makes and deploys fixes.</li>\n<li>Native iPhone and Android app building, with testing through Expo Go.</li></ul>\n<h3>Built-in infrastructure</h3><p>Apps built on Replit come with hosting, a database, authentication and monitoring, and you can publish them in one click. Pro plans can roll a database back up to 28 days. Enterprise customers can run Replit in their own Azure, Google Cloud or AWS account and connect it to private networks.</p>\n<h3>How pricing works</h3><p>Core ($20 a month) and Pro ($100 a month) each include monthly credits that pay for the more powerful AI modes and for cloud services such as published apps, storage and databases. Work in the paid modes uses effort-based pricing, so a simple request costs less than a large build. Third-party models such as Claude, GPT and Gemini are charged at their public API rates from your credits. You can set budget limits and usage alerts, and Pro credits roll over for two months.</p>\n<h3>Where it works</h3><p>Replit runs in the browser and has desktop apps for Windows and macOS and mobile apps for iPhone and Android.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/lovable/\">Lovable</a> is a close rival for building web apps from a prompt. Developers who want AI help in their own editor and repository may prefer <a href=\"/ai-tools/github-copilot/\">GitHub Copilot</a> or <a href=\"/ai-tools/cursor/\">Grok Build (formerly Cursor)</a>. Replit's advantage is that building, hosting and running the app all happen in one place.</p>",
+ "price_type": "paid",
+ "official_url": "https://replit.com/",
+ "company": "Replit",
+ "platforms": "Web, Windows, macOS, iOS, Android",
+ "verdict": "Replit is one of the fastest ways to go from an idea to a working, hosted app without setting anything up, and its agents now reach into code review and production monitoring. Costs depend on how much you build, so set a budget limit early. Professional teams with their own stack may prefer an AI coding tool inside their existing editor.",
+ "best_for": "Founders and small businesses building internal tools or first products\nProduct managers prototyping ideas without engineering help\nDevelopers who want hosting, database and login handled for them\nTeams that want agents to fix production issues and review pull requests",
+ "not_for": "Developers who want to keep working in their own editor and hosting\nAnyone who needs a fixed, predictable monthly cost for heavy AI use\nLarge codebases that cannot be moved to Replit's cloud",
+ "hands_on": "",
+ "key_features": "Replit Agent: builds apps from a description, with tasks running in parallel\nFree, Power and Max modes: pay more only for harder requests\nBuilt-in hosting, database, authentication and monitoring\nCloud Agents: pull requests and code review on GitHub and GitLab\nMissions: groups of agents working to a goal within a budget\nMobile app building for iPhone and Android",
+ "use_cases_text": "Building internal tools, dashboards and simple SaaS products\nPrototyping product ideas to test with users\nPublishing websites and web apps with one click\nAutomating code review and bug fixes\nBuilding native mobile apps",
+ "pros": "Build, host and run an app in one place\nNo local setup needed\nBudget limits and confirmation before paid actions\nApps for desktop and mobile",
+ "cons": "Costs vary with effort, which makes heavy use hard to predict\nThird-party models are charged at API rates from your credits\nThe Starter plan is no longer offered to new users\nApps are tied to Replit's hosting unless you move them",
+ "pricing_plans": "Core | $20/month; $18/month billed yearly | Monthly credits for powerful models and cloud services, unlimited workspaces, one-click publishing\nPro | $100/month; $90/month billed yearly | $100 of monthly credits, premium support, up to 15 collaborators, 28-day database rollback\nEnterprise | Contact sales | SSO, SCIM, audit logs, private networking, bring your own cloud",
+ "pricing_detail": "Prices exclude tax. Credits pay for paid AI modes and cloud services; extra usage is pay-as-you-go, with budget limits and alerts. Pro credits roll over for two months.",
+ "pricing_source": "https://replit.com/pricing",
+ "tool_faq": "How much does Replit cost? | Replit Core costs $20 a month ($18 billed yearly) and Pro costs $100 a month ($90 billed yearly). Enterprise is priced on request. Extra usage beyond the included credits is pay-as-you-go.\nWhat is Replit Agent? | Replit Agent builds apps from a plain-English description. It writes the code, sets up the database and login, and publishes the app on Replit's hosting.\nCan Replit build mobile apps? | Yes. Replit Agent can build native iPhone and Android apps, which you can test with Expo Go and submit to the app stores.\nHow does Replit charge for AI? | Each plan includes monthly credits. Free mode covers everyday requests, while Power and Max modes use effort-based pricing, and Replit asks before a paid action starts.\nDoes Replit host my app? | Yes. Apps are hosted on Replit with a built-in database, authentication and monitoring, and you can publish them in one click.",
+ "seo_title": "Replit Review 2026: Agent, Pricing & App Hosting",
+ "seo_description": "Replit Agent builds and hosts apps from a description. See Core and Pro pricing, how credits and effort-based pricing work, Cloud Agents, pros and cons.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://replit.com/pricing"
+  },
+  {
+   "url": "https://replit.com/"
+  },
+  {
+   "url": "https://docs.replit.com/billing/ai-billing.md"
+  },
+  {
+   "url": "https://replit.com/blog/"
+  }
+ ],
+ "notes_for_owner": "Agent version number (Agent 4) appears only in testimonials, so no version number is used."
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "capcut",
+ "title": "CapCut",
+ "excerpt": "CapCut is a free video and photo editor with AI captions, AI video generation, background removal and text to speech, on desktop, web and mobile.",
+ "content_html": "<p>CapCut is a video and photo editor for social media creators and businesses, available on Windows, macOS, the web, iPhone and Android. It combines a full editing timeline with a large set of AI tools, and it is free to start with no credit card. Paid plans, mainly CapCut Pro, unlock more features.</p>\n<h3>AI tools</h3>\n<ul><li>Auto captions that generate, translate and style subtitles.</li>\n<li>An AI video generator that turns a script or image into a video you can then edit, plus Script to Video and Auto Reframe on desktop.</li>\n<li>Background removal for images and video in one click.</li>\n<li>Text to speech in 40+ languages, custom voices and voice enhancement.</li>\n<li>Lip sync and AI dialogue scenes.</li>\n<li>Auto Cut, which trims clips to music beats, speech pauses or a text prompt, and EditPilot, an AI editing assistant.</li></ul>\n<p>CapCut also gives access to video and image models from other companies, including Seedance, Sora 2, Veo 3.1, Kling, Nano Banana Pro and GPT Image 2, for generating footage and images inside the editor.</p>\n<h3>Plans and pricing</h3><p>CapCut does not publish one global price list. Its help centre says the price of CapCut Pro depends on your region, device and current promotions, and that Pro is usually offered with monthly and yearly billing. Check the price shown in the app or on CapCut's site for your country. CapCut Pro unlocks its benefits across mobile, desktop and web, while a cheaper Standard plan, offered only in some regions, works in the mobile app only. CapCut Teams is available for businesses.</p>\n<h3>Watermarks</h3><p>CapCut's help centre says a watermark usually comes from a default ending clip or a template element rather than from the export itself, and these can generally be removed before exporting. If a watermark still appears, check the template and the clip at the end of your timeline first.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/descript/\">Descript</a> is better for editing talking-head videos and podcasts by transcript. <a href=\"/ai-tools/runway-ml/\">Runway</a> and <a href=\"/ai-tools/pika/\">Pika</a> focus on AI-generated footage rather than editing. CapCut is the most complete all-round free editor for short-form social video, and because projects sync across phone, desktop and web, you can start an edit on one device and finish it on another with Pro.</p>",
+ "price_type": "freemium",
+ "official_url": "https://www.capcut.com/",
+ "company": "CapCut",
+ "platforms": "Windows, macOS, Web, iOS, Android",
+ "verdict": "CapCut is one of the best free editors for short social videos, with strong AI captions, background removal and access to leading video models. Pricing for Pro varies by country and promotion, so check the price in the app before subscribing. Long-form and podcast editors may prefer Descript.",
+ "best_for": "TikTok, Reels and Shorts creators\nSmall businesses making social video ads\nBeginners who want a free editor with AI help\nCreators who edit on both phone and computer",
+ "not_for": "Professional editors who need advanced colour and audio tools\nPodcasters who prefer editing by transcript\nBuyers who need a fixed, published global price",
+ "hands_on": "",
+ "key_features": "Auto captions: generate, translate and style subtitles\nAI video generator: video from a script or image\nBackground remover for images and video\nText to speech in 40+ languages and custom voices\nAuto Cut and EditPilot AI editing assistants\nThird-party models such as Seedance, Sora 2, Veo 3.1 and Kling",
+ "use_cases_text": "Editing TikTok, Reels and YouTube Shorts\nAdding captions and translations to videos\nCreating social video ads\nTurning scripts into videos\nRemoving backgrounds from product videos",
+ "pros": "Free to start with no credit card\nApps for desktop, web and mobile\nWide range of AI tools in a full editor\nAccess to leading third-party video models",
+ "cons": "No published global price for Pro\nStandard plan works on mobile only and only in some regions\nSome features need Pro\nPrices can change with regional promotions",
+ "pricing_plans": "Free | Free | Editor and many AI tools; no credit card required\nStandard | Varies by region | Available only in some regions; benefits in the mobile app only\nPro | Varies by region | Monthly and yearly options; benefits across mobile, desktop and web\nTeams | Varies by region | Shared workspace for businesses",
+ "pricing_detail": "CapCut does not publish a fixed global price: it says Pro pricing depends on region, device and promotions. Check the price shown in the app for your country. Subscriptions renew automatically.",
+ "pricing_source": "https://www.capcut.com/help/how-much-does-capcut-pro-cost",
+ "tool_faq": "Is CapCut free? | Yes. You can use CapCut's editor and many AI tools for free without a credit card. CapCut Pro unlocks more features.\nHow much does CapCut Pro cost? | CapCut does not publish one global price. It says the price depends on your region, device and current promotions, so check the price shown in the app or on its site.\nDoes CapCut add a watermark? | CapCut says a watermark usually comes from a default ending clip or template element rather than from the export itself, and these can generally be removed before exporting.\nDoes CapCut Pro work on desktop and mobile? | Yes. CapCut Pro benefits apply across the mobile app, desktop apps and web editor. The Standard plan works in the mobile app only.\nWhat AI features does CapCut have? | Auto captions, an AI video generator, background removal, text to speech in 40+ languages, lip sync, Auto Cut and access to models such as Veo 3.1 and Sora 2.",
+ "seo_title": "CapCut Review 2026: AI Features, Plans & Pricing",
+ "seo_description": "CapCut is a free video editor with AI captions, video generation and background removal. See its AI tools, Pro and Standard plans, pricing, pros and cons.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://www.capcut.com/"
+  },
+  {
+   "url": "https://www.capcut.com/tools/"
+  },
+  {
+   "url": "https://www.capcut.com/help/how-much-does-capcut-pro-cost"
+  },
+  {
+   "url": "https://www.capcut.com/help/capcut-subscription-multi-platform"
+  },
+  {
+   "url": "https://www.capcut.com/help/remove-watermark-when-exporting-video"
+  }
+ ],
+ "notes_for_owner": "CapCut publishes no fixed USD price, so the page explains that pricing varies by region. ByteDance ownership was not stated on the pages read, so company is given as CapCut."
+}

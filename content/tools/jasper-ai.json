@@ -1,0 +1,37 @@
+{
+ "slug": "jasper-ai",
+ "title": "Jasper",
+ "excerpt": "Jasper is an AI marketing platform with brand-aware agents for content, SEO and campaigns. Pro costs $59 a month billed yearly, with a 7-day trial.",
+ "content_html": "<p>Jasper began as an AI copywriting tool and has become an AI platform for marketing teams. Its focus is content that stays on brand: you give Jasper your brand voice, style guide, audiences and product facts once, and its agents use them in everything they write. Jasper says it serves more than 100,000 customers and was named a Leader in the Forrester Wave for content creation in late 2026.</p>\n<h3>How it works</h3><p>Jasper IQ stores your brand voice, style rules, audience profiles and product knowledge, and applies them to every output. On top of it sit more than 100 ready-made marketing agents for tasks such as SEO and generative engine optimisation (GEO) content, campaigns, email, social posts, personalisation and research. Canvas is the workspace where you create and edit content, and the Business plan adds a no-code builder for your own agents and Jasper Grid for working at scale.</p>\n<h3>Recent additions</h3>\n<ul><li>A GEO Agent and GEO Hub (June 2026) for content that performs in AI search.</li>\n<li>Product IQ (August 2026), which keeps product facts accurate across content.</li>\n<li>Multiple Audiences (October 2026), writing for up to four audiences in one go.</li>\n<li>Newer models in its Agent Studio, including GPT-6 and Claude Opus 5.5.</li>\n<li>Integrations with Asana, monday.com, Jira, Webflow, Semrush, Google Search Console and Slack, plus a Jasper connector for Claude.</li></ul>\n<h3>Images</h3><p>Jasper also includes image tools for marketing work: image generation and editing, background removal and replacement, text removal, upscaling and product packshots.</p>\n<h3>Plans and privacy</h3><p>Pro costs $69 a month, or $59 a month billed yearly, for one seat, with a 7-day free trial. More than one user means moving to the Business plan, which is priced on request with a 12-month minimum and adds custom agents, API access, unlimited brand voices and admin controls. Jasper says customer data is not used to train AI models, and it holds SOC 2 Type II certification.</p>\n<h3>How it compares</h3><p>General assistants such as <a href=\"/ai-tools/chatgpt/\">ChatGPT</a> and <a href=\"/ai-tools/claude/\">Claude</a> cost less and can write marketing copy, but they do not manage brand voice, audiences and approvals for a team. <a href=\"/ai-tools/grammarly/\">Grammarly</a> helps polish and keep tone consistent but is not built for producing campaigns. Jasper makes most sense for marketing teams that publish a lot and need it to sound like one brand.</p>",
+ "price_type": "paid",
+ "official_url": "https://www.jasper.ai/",
+ "company": "Jasper AI",
+ "platforms": "Web, Chrome and Edge extension, API (Business)",
+ "verdict": "Jasper is a strong choice for marketing teams that need a lot of on-brand content, with brand knowledge, agents and integrations that general chatbots lack. It is expensive for individuals, and any team of two or more must move to the custom-priced Business plan. Solo marketers will usually get more value from a general AI assistant.",
+ "best_for": "Marketing teams producing high volumes of on-brand content\nCompanies with several brands, products or audiences\nTeams focused on SEO and visibility in AI search\nOrganisations that need admin controls and integrations",
+ "not_for": "Individuals on a tight budget\nSmall teams of two or three who do not want an annual contract\nPeople who only need occasional writing help",
+ "hands_on": "",
+ "key_features": "Jasper IQ: stores brand voice, style guides, audiences and product facts\n100+ marketing agents for SEO, GEO, campaigns, email and social\nCanvas: workspace for creating and editing content\nCustom agents and Jasper Grid on the Business plan\nImage tools: generation, editing, background removal and packshots\nIntegrations with Webflow, Semrush, Slack, Jira and more",
+ "use_cases_text": "Writing blog posts and SEO content in a brand voice\nCreating campaign assets across channels\nPersonalising content for different audiences\nOptimising content for AI search engines\nProducing product images and packshots",
+ "pros": "Keeps content consistent with brand voice and product facts\nLarge library of ready-made marketing agents\nStrong integrations with marketing tools\nCustomer data is not used to train AI models",
+ "cons": "Pro is limited to one seat\nTeams must move to custom-priced Business with a 12-month minimum\nMore expensive than general AI assistants\nAPI access only on Business",
+ "pricing_plans": "Pro | $69/month; $59/month billed yearly | One seat, Canvas, marketing agents, 2 brand voices, 5 knowledge assets, 3 audiences\nBusiness | Contact sales | Custom agents, Jasper Grid, unlimited brand voices and knowledge, API access, admin controls; 12-month minimum",
+ "pricing_detail": "Prices are in USD. Pro has a 7-day free trial and yearly billing is a 12-month commitment. Teams with more than one user need the Business plan; non-profits can get 20% off.",
+ "pricing_source": "https://www.jasper.ai/pricing",
+ "tool_faq": "How much does Jasper cost? | Jasper Pro costs $69 a month, or $59 a month billed yearly, for one seat. The Business plan for teams is priced on request with a 12-month minimum.\nDoes Jasper have a free trial? | Yes. You can try the Pro plan free for 7 days.\nCan a team use Jasper Pro? | Pro includes one seat. Teams with more than one user need the Business plan.\nWhat is Jasper IQ? | Jasper IQ stores your brand voice, style guide, audience profiles and product knowledge, and applies them to everything Jasper creates.\nDoes Jasper train AI on my content? | Jasper says customer data is not used to train AI models.",
+ "seo_title": "Jasper AI Review 2026: Pricing, Agents & Brand Voice",
+ "seo_description": "Jasper is an AI marketing platform with brand-aware agents. See Pro at $59 a month billed yearly, the Business plan, Jasper IQ, GEO tools, pros and cons.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://www.jasper.ai/pricing"
+  },
+  {
+   "url": "https://www.jasper.ai/"
+  },
+  {
+   "url": "https://www.jasper.ai/blog"
+  }
+ ],
+ "notes_for_owner": "Jasper's help centre blocked the page reader."
+}

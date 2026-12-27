@@ -1,0 +1,40 @@
+{
+ "slug": "ideogram",
+ "title": "Ideogram",
+ "excerpt": "Ideogram is an AI image generator known for accurate text in images, now on its Ideogram 4.6 model. Credits from $10, plans from $16 a month.",
+ "content_html": "<p>Ideogram is an AI image platform, founded in 2023 and based in Toronto, that made its name by getting text right inside images. Posters, logos, packaging, social graphics and t-shirt designs are where it stands out, because words come out spelled correctly far more often than with many rivals. It also runs video models from other companies and offers an API.</p>\n<h3>Models</h3><p>Ideogram 4.6, released on 19 November 2026, is the current model. It can create images at up to 4K, takes up to five reference images, and has four quality levels, so you can trade cost for detail. An open-weight version, Ideogram 4.6 Dev, followed in December 2026 for people who want to run it themselves; commercial use of it is free only for businesses under $1 million in yearly revenue. Older models remain available, and Ideogram 3.0 is still the one to use for style presets, negative prompts and colour palettes.</p>\n<h3>Editing and production tools</h3>\n<ul><li>Precise Edit changes a selected area from a text prompt.</li>\n<li>Studio can extend an image past its edges, change its shape and repaint one part (formerly called Magic Fill).</li>\n<li>Character keeps the same face across images from one to five reference photos.</li>\n<li>Batch generation creates up to 500 images from a list or spreadsheet.</li>\n<li>Custom models learn your style from 15 to 100 of your own images.</li>\n<li>Upscaling, transparent backgrounds, editable text layers and SVG vector output.</li></ul>\n<h3>Plans, privacy and rights</h3><p>New accounts no longer get free credits: since 26 November 2026 you need to buy credits or subscribe to generate. Pay-as-you-go credits start at $10 and cost one cent each. Subscriptions start with Plus at $16 a month billed yearly. Images made on Plus and higher plans stay private until you publish them; pay-as-you-go images are public. Ideogram does not claim ownership of your images and allows commercial use.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/midjourney/\">Midjourney</a> is stronger for artistic and cinematic images. <a href=\"/ai-tools/canva-ai/\">Canva AI</a> fits people who want to drop generated images into templates, and <a href=\"/ai-tools/adobe-firefly/\">Adobe Firefly</a> suits teams that need Adobe's commercial safety and Creative Cloud. For designs with lettering, Ideogram is often the first choice.</p>",
+ "price_type": "paid",
+ "official_url": "https://ideogram.ai/",
+ "company": "Ideogram",
+ "platforms": "Web, iOS, API",
+ "verdict": "Ideogram is one of the best AI image tools for anything with words in it, and Ideogram 4.6 adds 4K output and stronger editing. The end of free credits for new users means you pay from the first image, though pay-as-you-go keeps the entry cost at $10. Choose a subscription if you need private images.",
+ "best_for": "Designers making posters, logos and social graphics with text\nPrint-on-demand sellers creating t-shirt and product designs\nMarketers producing many variations with batch generation\nDevelopers adding image generation through an API",
+ "not_for": "New users who want a free plan\nPeople who need private images without a subscription\nArtists focused on painterly or cinematic styles",
+ "hands_on": "",
+ "key_features": "Ideogram 4.6: up to 4K images with up to five reference images\nAccurate text in images for posters, logos and packaging\nPrecise Edit and Studio: edit, extend, reframe and repaint images\nCharacter: consistent faces from one to five reference photos\nBatch generation: up to 500 images from a list or spreadsheet\nCustom models trained on your own images\nAPI, MCP server and Adobe Illustrator plugin",
+ "use_cases_text": "Designing posters, flyers and social media graphics\nCreating logos and brand concepts\nMaking print-on-demand designs\nEditing product photos\nGenerating large batches of ad variations",
+ "pros": "Reliable text rendering inside images\nPay-as-you-go option from $10 with no subscription\nStrong editing and batch tools\nCommercial use allowed, with private images on paid plans",
+ "cons": "No free credits for new accounts since November 2026\nPay-as-you-go images are public\nNo Android app confirmed\nSubscription credits do not roll over",
+ "pricing_plans": "Pay as you go | From $10 in credits | No subscription; 1 cent per credit; credits last 365 days; images are public\nPlus | $20/month; $16/month billed yearly | $24 in credits a month, private generations\nPro | $60/month; $48/month billed yearly | $75 in credits a month, private generations\nMax | $125/month; $99/month billed yearly | $160 in credits a month, private generations\nTeam | $30/user/month; $24/user/month billed yearly | $36 in credits per user a month, minimum two users\nEnterprise | Contact sales | Custom models, on-premises hosting, SSO, indemnity",
+ "pricing_detail": "Prices are in US dollars and exclude tax. New accounts created from 26 November 2026 get no free credits, subscriptions have no free trial, and subscription credits do not roll over.",
+ "pricing_source": "https://ideogram.ai/pricing/",
+ "tool_faq": "Is Ideogram free? | Not for new users. Accounts created since 26 November 2026 get no free credits, so you need to buy credits (from $10) or subscribe to generate images.\nWhat is the latest Ideogram model? | Ideogram 4.6, released on 19 November 2026. It creates images up to 4K and accepts up to five reference images. An open-weight Dev version followed in December 2026.\nCan I use Ideogram images commercially? | Yes. Ideogram does not claim ownership of your images and allows commercial use, though you are responsible for not infringing others' rights.\nAre my Ideogram images private? | On Plus, Pro, Max, Team and Enterprise plans, new images stay private until you publish them. Images made with pay-as-you-go credits are public.\nDoes Ideogram have an API? | Yes. The API is paid from prepaid credits with no subscription needed, and Ideogram 4.6 images start at $0.008 each.",
+ "seo_title": "Ideogram Review 2026: Ideogram 4.6, Pricing & Credits",
+ "seo_description": "Ideogram makes AI images with accurate text. See Ideogram 4.6, pay-as-you-go and plan prices, the end of free credits, privacy, pros and cons.",
+ "pricing_checked": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://ideogram.ai/pricing/"
+  },
+  {
+   "url": "https://ideogram.ai/models/4.6/"
+  },
+  {
+   "url": "https://ideogram.ai/llm-info/"
+  },
+  {
+   "url": "https://docs.ideogram.ai/plans-and-billing/available-plans"
+  }
+ ],
+ "notes_for_owner": "Ideogram removed free credits for new accounts on 26 November 2026; price_type changed to paid."
+}
