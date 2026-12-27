@@ -72,3 +72,7 @@
 
 /* Author job title under the name in author boxes */
 .gaf-author-box .gaf-author-job{margin:-4px 0 6px;font-size:.85rem;font-weight:600;color:#4938d4;}
+
+/* FAQs page: the H1 spans the full width above the image and the questions */
+.page-id-4864 .elementor-element-7b4a1fc > .e-con-inner{flex-wrap:wrap;}
+.page-id-4864 .elementor-element-gaf41h1{flex:0 0 100%;width:100%;max-width:100%;}
