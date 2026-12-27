@@ -14,10 +14,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 function genai_flex_forward_basic_auth() {
-    if ( ! empty( $_SERVER['PHP_AUTH_USER'] ) || empty( $_SERVER['HTTP_X_GAF_AUTHORIZATION'] ) || ! is_ssl() ) {
+    if ( ! empty( $_SERVER['PHP_AUTH_USER'] ) || ! is_ssl() ) {
         return;
     }
-    $header = (string) $_SERVER['HTTP_X_GAF_AUTHORIZATION']; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- decoded and validated below; WordPress authenticates it.
+    // Our own header first, then the places some hosts move the standard header to.
+    $header = '';
+    foreach ( [ 'HTTP_X_GAF_AUTHORIZATION', 'HTTP_AUTHORIZATION', 'REDIRECT_HTTP_AUTHORIZATION' ] as $key ) {
+        if ( ! empty( $_SERVER[ $key ] ) ) {
+            $header = (string) $_SERVER[ $key ]; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- decoded and validated below; WordPress authenticates it.
+            break;
+        }
+    }
     if ( 0 !== stripos( $header, 'Basic ' ) ) {
         return;
     }
