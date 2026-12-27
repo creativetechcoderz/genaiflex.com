@@ -1,0 +1,53 @@
+{
+ "slug": "notion-ai",
+ "title": "Notion AI",
+ "excerpt": "Notion AI adds agents, meeting notes and search across connected apps to the Notion workspace, included with Business plans from $20 per seat a month.",
+ "content_html": "<p>Notion AI is the set of AI features built into Notion, the workspace app for notes, documents, wikis and project databases. It is not sold as a separate add-on any more: the full feature set comes with the Business and Enterprise plans, while Free and Plus workspaces get a limited trial.</p><h3>What it does</h3><p>The centre of Notion AI is Notion Agent. You can chat with it, but its real job is to take on whole tasks: it creates and edits pages and databases, drafts documents from your notes, and can produce files such as spreadsheets, PDFs and slides. It works from the context of your workspace and of apps you connect, so it can answer questions about your own projects rather than only general knowledge. Since October 2026, agents can work on a single task for up to 24 hours.</p><p>Custom Agents run for a team on a trigger or a schedule, for example answering common questions in Slack or routing new requests. They can hand work to other Custom Agents and can run after a meeting ends. Enterprise Search (in beta) looks across Notion and connected tools such as Slack, Google Drive and GitHub. Notion Notetaker, launched in December 2026, transcribes and summarises meetings from any video call app.</p><h3>Models and credits</h3><p>Notion does not tie you to one AI company. An Auto setting picks the model for each request, and admins can allow specific models, including recent Claude and GPT models. Business and Enterprise seats include 1,500 Standard credits (used when Notion picks the model) and 500 Select credits (used when you pick it) each month; admins can buy more. You can also link a ChatGPT plan to cover usage.</p><h3>Privacy</h3><p>Notion says it does not use customer data to train its models unless a workspace opts in, and its contracts stop its AI providers from training on that data. Enterprise workspaces get zero data retention with the AI providers; other plans have 30-day retention.</p><h3>How it compares</h3><p>Notion AI makes most sense if your team already lives in Notion. <a href=\"/ai-tools/microsoft-copilot/\">Microsoft Copilot</a> plays the same role inside Microsoft 365, and <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> inside Google Workspace. For general writing or research outside a shared workspace, a standalone assistant such as <a href=\"/ai-tools/chatgpt/\">ChatGPT</a> or <a href=\"/ai-tools/claude/\">Claude</a> is cheaper and simpler.</p>",
+ "price_type": "paid",
+ "official_url": "https://www.notion.com/product/ai",
+ "company": "Notion Labs",
+ "platforms": "Web, Windows, macOS, iOS",
+ "verdict": "Notion AI is one of the strongest workspace assistants for teams that already keep their docs, wikis and projects in Notion. Agents that build pages and databases, team agents in Slack and meeting notes make it more than a writing helper. The catch is price: the full feature set needs the Business plan, so solo users on Free or Plus only get a trial.",
+ "best_for": "Teams that already run their docs, wikis and projects in Notion\nManagers who want meeting notes and action items saved in the workspace\nOperations teams that want agents answering questions in Slack\nCompanies that want a choice of AI models with admin controls",
+ "not_for": "Solo users who want full AI features on a free or low-cost plan\nTeams built around Microsoft 365 or Google Workspace\nAnyone who only needs a general chatbot for writing or research",
+ "hands_on": "",
+ "key_features": "Notion Agent: takes on whole tasks, creating and editing pages, databases and files\nCustom Agents: team agents that run on a trigger or schedule, for example in Slack\nEnterprise Search (beta): searches Notion and connected apps such as Slack and Google Drive\nNotion Notetaker: transcribes and summarises meetings from any video call app\nModel choice: an Auto router or admin-approved Claude and GPT models\nMCP connections: links agents to external tools",
+ "use_cases_text": "Drafting project docs, briefs and reports from workspace notes\nAnswering team questions from the company wiki\nTurning meetings into notes, decisions and tasks\nKeeping project databases up to date with Autofill\nFinding information spread across Notion, Slack and Google Drive",
+ "pros": "Works directly on your pages and databases, not in a separate chat window\nTeam agents and meeting notes included in the Business plan\nChoice of AI models with admin controls\nClear data statements, including zero retention on Enterprise",
+ "cons": "Full features need the Business plan at $20 per seat a month\nFree and Plus plans only get a limited trial\nCredit limits make heavy use harder to predict\nEnterprise Search is still in beta",
+ "pricing_plans": "Free | Free | Basic workspace; Notion AI as a limited trial only\nPlus | From $10/seat/month | More storage and page history; Notion AI as a limited trial only\nBusiness | From $20/seat/month | Notion AI included: 1,500 Standard and 500 Select AI credits per seat a month, Notion Agent, Custom Agents, Notion Notetaker\nEnterprise | Contact sales | Notion AI plus Enterprise Search, SCIM, zero data retention with AI providers",
+ "pricing_detail": "Notion AI is not sold on its own: it comes with the Business and Enterprise plans. Paying yearly saves up to 20%, and admins can buy extra Notion credits for the workspace.",
+ "pricing_source": "https://www.notion.com/pricing",
+ "pricing_checked": "2026-12-28",
+ "tool_faq": "Is Notion AI free? | Not fully. Free and Plus workspaces get a limited trial of Notion AI. The full features, including Notion Agent and Custom Agents, come with the Business plan from $20 per seat a month and with Enterprise.\nCan I buy Notion AI as an add-on? | No. Notion AI is now included in the Business and Enterprise plans rather than sold as a separate add-on.\nWhich AI models does Notion AI use? | Notion offers an Auto setting that picks a model for each request, and admins can allow specific models, including recent Claude and GPT models.\nDoes Notion train AI on my data? | Notion says it does not use your data to train its models unless your workspace opts in, and its AI providers are contractually barred from training on it.\nCan Notion AI take meeting notes? | Yes. Notion Notetaker transcribes and summarises meetings from any video call app and saves the notes in your workspace.",
+ "seo_title": "Notion AI Review 2026: Agents, Pricing & Who It's For",
+ "seo_description": "Notion AI comes with the Business plan from $20 per seat. See what Notion Agent, Custom Agents and Notetaker do, credits, privacy, pros, cons and rivals.",
+ "sources": [
+  {
+   "title": "Notion AI product page",
+   "url": "https://www.notion.com/product/ai",
+   "used_for": "Notion Agent, Custom Agents, Enterprise Search, model choice, credits, privacy and retention"
+  },
+  {
+   "title": "Notion pricing",
+   "url": "https://www.notion.com/pricing",
+   "used_for": "Plan prices, AI trial on Free and Plus, credits, connectors, yearly discount"
+  },
+  {
+   "title": "Notion AI FAQs",
+   "url": "https://www.notion.com/help/notion-ai-faqs",
+   "used_for": "Plans that include Notion AI, training statement"
+  },
+  {
+   "title": "Notion releases",
+   "url": "https://www.notion.com/releases",
+   "used_for": "Notetaker (Dec 2026), 24-hour agent tasks, Auto router, ChatGPT plan link, MCP, models"
+  },
+  {
+   "title": "Notion download",
+   "url": "https://www.notion.com/download",
+   "used_for": "Windows and macOS apps"
+  }
+ ],
+ "notes_for_owner": "Android is not listed in platforms because the pages read did not confirm it; add it if you confirm the Android app on notion.com/mobile. Yearly per-seat prices were not shown in the page text, so only 'up to 20%' is stated."
+}

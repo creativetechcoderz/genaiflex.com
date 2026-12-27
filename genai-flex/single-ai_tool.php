@@ -108,7 +108,7 @@ if ( have_posts() ) :
 
           <p class="single-tool-disclaimer">
             <?php if ( $author_bio ) : ?>
-              By <a href="<?php echo esc_url( get_author_posts_url( $author_id ) ); ?>" rel="author"><?php echo esc_html( get_the_author_meta( 'display_name', $author_id ) ); ?></a>.
+              By <a href="<?php echo esc_url( get_author_posts_url( $author_id ) ); ?>" rel="author"><?php echo esc_html( get_the_author_meta( 'display_name', $author_id ) ); ?></a><?php $gaf_job = genai_flex_author_job_title( $author_id ); echo $gaf_job ? ', ' . esc_html( $gaf_job ) : ''; ?>.
             <?php endif; ?>
             Updated <time datetime="<?php echo esc_attr( get_the_modified_date( 'c' ) ); ?>"><?php echo esc_html( get_the_modified_date( 'F j, Y' ) ); ?></time>.
             <?php if ( $checked_label ) : ?>

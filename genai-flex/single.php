@@ -54,6 +54,8 @@ get_header();
             <?php echo get_avatar( get_the_author_meta( 'ID' ), 64, '', '', [ 'loading' => 'lazy' ] ); ?>
             <div>
               <h2>About <?php the_author_posts_link(); ?></h2>
+              <?php $gaf_job = genai_flex_author_job_title( get_the_author_meta( 'ID' ) ); ?>
+              <?php if ( $gaf_job ) : ?><p class="gaf-author-job"><?php echo esc_html( $gaf_job ); ?></p><?php endif; ?>
               <p><?php echo esc_html( $author_bio ); ?></p>
             </div>
           </div>

@@ -217,6 +217,10 @@ function genai_flex_news_schema() {
             'name'  => $author->display_name,
             'url'   => get_author_posts_url( $author->ID ),
         ];
+        $job_title = function_exists( 'genai_flex_author_job_title' ) ? genai_flex_author_job_title( $author->ID ) : '';
+        if ( $job_title ) {
+            $schema['author']['jobTitle'] = $job_title;
+        }
     }
     if ( has_post_thumbnail( $post ) ) {
         $image = wp_get_attachment_image_src( get_post_thumbnail_id( $post ), 'full' );

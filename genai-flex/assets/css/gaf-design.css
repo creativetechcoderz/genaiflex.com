@@ -69,3 +69,6 @@
   .stitch-category-card em{display:none}
   .stitch-category-card{grid-template-columns:36px minmax(0,1fr)}
 }
+
+/* Author job title under the name in author boxes */
+.gaf-author-box .gaf-author-job{margin:-4px 0 6px;font-size:.85rem;font-weight:600;color:#4938d4;}

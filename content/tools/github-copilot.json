@@ -1,0 +1,63 @@
+{
+ "slug": "github-copilot",
+ "title": "GitHub Copilot",
+ "excerpt": "GitHub Copilot is an AI coding assistant for VS Code, JetBrains, Xcode and more, with a free tier and paid plans from $10 a month.",
+ "content_html": "<p>GitHub Copilot is GitHub's AI assistant for writing, reviewing and fixing code. It started as autocomplete inside the editor and has grown into a set of agents that can take on whole tasks: change files across a project, run commands, open pull requests and review other people's code.</p><h3>Where it works</h3><p>Copilot runs in most popular editors: VS Code, Visual Studio, JetBrains IDEs, Xcode, Eclipse, Neovim and Zed, plus SQL Server Management Studio. Agent mode is available in VS Code, Visual Studio, JetBrains, Eclipse and Xcode, and Copilot in Xcode became generally available in December 2026. Outside the editor there is a Copilot CLI for the terminal, a desktop app, and Copilot on github.com, GitHub Mobile, Slack and Microsoft Teams.</p><h3>What it does</h3><ul><li>Code completion and next edit suggestions as you type, which do not use AI credits on any plan.</li><li>Chat and agent mode in the editor, which can plan and make changes across many files.</li><li>Copilot in the cloud, a coding agent that works on an issue in the background and opens a pull request.</li><li>Code review on pull requests, with deeper review and security scans on higher tiers.</li><li>A wide model choice from Anthropic, OpenAI, Google, xAI and Microsoft, with new models added often.</li></ul><h3>Plans and credits</h3><p>The Free plan gives 2,000 completions a month and limited chat and agent use. Paid plans add a monthly allowance of AI credits for chat and agents, where one credit equals one US cent: Pro ($10) includes $15 of credits, Pro+ ($39) $70 and Max ($100) $200. You can set a budget for extra usage. Third-party coding agents from Anthropic (Claude) and OpenAI (Codex) are in public preview on Pro+ and Max. Verified students get the Student plan, and verified teachers and maintainers of popular open-source projects can get Pro for free.</p><h3>How it compares</h3><p>Copilot's strength is that it fits into the editor and GitHub workflow you already use. <a href=\"/ai-tools/cursor/\">Grok Build (formerly Cursor)</a> is a full AI editor built around agents, which some developers prefer for large refactors. <a href=\"/ai-tools/claude/\">Claude</a> offers Claude Code as a terminal-first coding agent, and <a href=\"/ai-tools/replit/\">Replit</a> suits people who want to build and host an app in the browser.</p>",
+ "price_type": "freemium",
+ "official_url": "https://github.com/features/copilot",
+ "company": "GitHub (Microsoft)",
+ "platforms": "VS Code, Visual Studio, JetBrains IDEs, Xcode, Eclipse, Neovim, Zed, command line, Web, iOS, Android, macOS",
+ "verdict": "GitHub Copilot is the easiest AI coding assistant to adopt if you already use GitHub and a mainstream editor. The $10 Pro plan covers most individual developers, while Pro+ and Max add premium models, more usage and third-party agents. Credit-based billing means heavy agent users should watch their budget.",
+ "best_for": "Developers who want AI help inside the editor they already use\nTeams whose code and pull requests already live on GitHub\nStudents, teachers and open-source maintainers who qualify for free access\nDevelopers who want a choice of models from several AI companies",
+ "not_for": "Developers who want a dedicated AI-first editor built around agents\nTeams on GitHub Enterprise Server, where Copilot is not available\nBeginners who want to build and host an app without a local setup",
+ "hands_on": "",
+ "key_features": "Code completion: multi-line and next edit suggestions as you type\nAgent mode: plans and makes changes across files in the editor\nCopilot in the cloud: a background coding agent that opens pull requests\nCode review: AI review of pull requests and file diffs\nCopilot CLI and desktop app: agents in the terminal and outside the editor\nModel choice: Claude, GPT, Gemini, Grok and Microsoft models\nThird-party agents (preview): Claude and Codex agents on Pro+ and Max",
+ "use_cases_text": "Writing new code and boilerplate faster\nFixing bugs and explaining unfamiliar code\nDelegating issues to a background agent that opens a pull request\nReviewing pull requests before a human review\nWriting tests and documentation",
+ "pros": "Works in most major editors and on GitHub itself\nFree plan and a low-cost $10 Pro plan\nWide choice of models from several AI companies\nFree access for verified students, teachers and popular open-source maintainers",
+ "cons": "Chat and agent use is billed in AI credits, which can run out\nThird-party agents need Pro+ or Max and are still in preview\nThe Free plan has limited chat and agent use\nNot available on GitHub Enterprise Server",
+ "pricing_plans": "Free | Free | 2,000 code completions a month, limited chat and agent use\nPro | $10/month | Unlimited completions, cloud agent, code review, $15 of AI credits a month\nPro+ | $39/month | Premium models including Opus, about 4x Pro's usage, third-party agents (preview), $70 of AI credits a month\nMax | $100/month | Everything in Pro+ with priority access to new models, $200 of AI credits a month\nBusiness | $19/user/month | Copilot for organisations, 1,900 AI credits per user a month\nEnterprise | $39/user/month | Enterprise features, 3,900 AI credits per user a month",
+ "pricing_detail": "One AI credit equals $0.01; completions and next edit suggestions do not use credits, chat and agents do. You can set a budget for extra usage. Business and Enterprise prices are per granted seat, from GitHub's plans documentation.",
+ "pricing_source": "https://github.com/features/copilot/plans",
+ "pricing_checked": "2026-12-28",
+ "tool_faq": "Is GitHub Copilot free? | Yes, there is a Free plan with 2,000 code completions a month and limited chat and agent use. Verified students, teachers and maintainers of popular open-source projects can get more for free.\nHow much does GitHub Copilot Pro cost? | Copilot Pro costs $10 a month and includes unlimited completions, the cloud agent, code review and $15 of AI credits a month.\nWhich editors does Copilot support? | VS Code, Visual Studio, JetBrains IDEs, Xcode, Eclipse, Neovim, Zed and SQL Server Management Studio, plus a CLI, a desktop app and github.com.\nWhat are AI credits in Copilot? | Credits pay for chat and agent use. One credit is worth one US cent, each paid plan includes a monthly amount, and completions do not use credits.\nCan I use Claude in GitHub Copilot? | Yes. Claude models are available in Copilot, and the Claude coding agent is in public preview on the Pro+ and Max plans.",
+ "seo_title": "GitHub Copilot Review 2026: Plans, Pricing & Features",
+ "seo_description": "GitHub Copilot has a free plan and paid plans from $10 a month. See AI credits, agents, supported editors, Business pricing, student access and rivals.",
+ "sources": [
+  {
+   "title": "GitHub Copilot",
+   "url": "https://github.com/features/copilot",
+   "used_for": "Editors, surfaces, AI credit value, completions not using credits, budgets"
+  },
+  {
+   "title": "GitHub Copilot plans",
+   "url": "https://github.com/features/copilot/plans",
+   "used_for": "Plan prices and inclusions, agent mode editors"
+  },
+  {
+   "title": "Plans for GitHub Copilot (docs)",
+   "url": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
+   "used_for": "Business and Enterprise prices, AI credits per plan, third-party agent availability, Enterprise Server note"
+  },
+  {
+   "title": "About third-party coding agents (docs)",
+   "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents",
+   "used_for": "Claude and Codex agents in public preview"
+  },
+  {
+   "title": "Copilot for students (docs)",
+   "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students",
+   "used_for": "Free student access"
+  },
+  {
+   "title": "Copilot for teachers and maintainers (docs)",
+   "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
+   "used_for": "Free Pro for teachers and maintainers"
+  },
+  {
+   "title": "GitHub changelog",
+   "url": "https://github.blog/changelog/",
+   "used_for": "Xcode GA in December 2026, recent model additions"
+  }
+ ],
+ "notes_for_owner": "GitHub's pages disagree on two points: the plans page text says Pro includes Claude Code and Codex agents but its own table and the docs say Pro+ and Max only (I followed the docs); and whether Free includes the cloud agent. The previous pricing line for Pro mentioned third-party agents; it was corrected. Platforms 'iOS, Android' refers to GitHub Mobile."
+}

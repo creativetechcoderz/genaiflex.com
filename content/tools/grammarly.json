@@ -1,0 +1,63 @@
+{
+ "slug": "grammarly",
+ "title": "Grammarly",
+ "excerpt": "Grammarly checks grammar, tone and clarity wherever you write and adds AI agents for rewriting, citations and AI detection. Free, or Pro from $12 a month.",
+ "content_html": "<p>Grammarly is a writing assistant that checks grammar, spelling, punctuation, clarity and tone as you type, in more than 20 languages. It works in over a million apps and websites through its browser extensions, desktop apps and mobile keyboard. Grammarly is now part of Superhuman, the company formed after Grammarly bought the email app Superhuman and the document tool Coda in 2025, and it sits alongside Superhuman Go, Coda and Superhuman Mail in one suite.</p><h3>What it does</h3><p>The core is still the familiar underline: Grammarly flags mistakes and unclear sentences and suggests fixes. The free plan shows you the tone of your writing; Pro adds full-sentence rewrites, tone adjustment and brand tone settings for teams. You can also ask the AI to draft, shorten or rephrase text, with 100 prompts a month on Free and 2,000 on Pro.</p><p>Grammarly has added a set of AI agents for specific jobs:</p><ul><li>AI Grader gives feedback against a course rubric and an estimated grade.</li><li>Reader Reactions predicts how a reader might respond to your draft.</li><li>Citation Finder and Proofreader help with references and final checks.</li><li>Paraphraser and Humanizer rewrite text in a different style.</li><li>AI Detector and the Plagiarism Checker scan text for AI-generated passages and similarities with other sources.</li></ul><p>Most agents can be tried on the free plan, though some are for paying users only. Grammarly Authorship, free on all plans, records how a document was written in Google Docs, Word or the Grammarly editor and can produce a report showing typed, pasted and AI-assisted text, which is useful for students who need to show their work.</p><h3>Where it works</h3><p>Grammarly has desktop apps for Windows and macOS, extensions for Chrome, Safari, Firefox and Edge, and the Grammarly Keyboard for iPhone, iPad and Android. It also works inside Microsoft Word and Google Docs. Pro is sold per member, so a team of up to 149 people can share one account with a brand tone, while larger organisations move to Enterprise, which adds single sign-on and data loss prevention.</p><h3>How it compares</h3><p>Grammarly's advantage is that it works everywhere you type without copying text into another tool. <a href=\"/ai-tools/deepl-write/\">DeepL Write</a> is a strong alternative for polishing text and switching between languages. General assistants such as <a href=\"/ai-tools/chatgpt/\">ChatGPT</a> and <a href=\"/ai-tools/claude/\">Claude</a> write and rewrite longer pieces well but do not check your writing inside every app as you go.</p>",
+ "price_type": "freemium",
+ "official_url": "https://www.grammarly.com/",
+ "company": "Superhuman (formerly Grammarly Inc.)",
+ "platforms": "Windows, macOS, Chrome, Safari, Firefox, Edge, iOS, Android, Microsoft Word, Google Docs",
+ "verdict": "Grammarly remains the most convenient way to get grammar, clarity and tone checks in almost every app you write in. The free plan covers the basics, and Pro is worth it for people who write a lot and want full rewrites and 2,000 AI prompts a month. If you mainly want long drafts written for you, a general AI assistant gives more for the money.",
+ "best_for": "Professionals who write emails, documents and messages all day\nStudents who want grammar help, citations and an Authorship record\nNon-native English writers who want clear, correct text\nTeams of up to 149 people who want a shared brand tone",
+ "not_for": "People who mainly want long articles drafted from scratch\nWriters who work chiefly in languages other than English and need deep style help\nOrganisations that need unlimited AI use without contacting sales",
+ "hands_on": "",
+ "key_features": "Grammar and clarity checks: spelling, punctuation and clarity fixes as you type\nTone: see your tone on Free, adjust it and set a brand tone on Pro\nAI prompts: draft and rewrite text, 100 prompts a month free or 2,000 on Pro\nAI agents: AI Grader, Reader Reactions, Citation Finder, Proofreader and more\nAI Detector and Plagiarism Checker: scan text for AI content and copied passages\nAuthorship: a record of how a document was written, free on all plans",
+ "use_cases_text": "Proofreading emails, reports and social posts before sending\nAdjusting the tone of messages to clients or colleagues\nChecking student essays for citations, plagiarism and AI content\nKeeping a team's writing in one brand voice\nWriting on a phone with the Grammarly Keyboard",
+ "pros": "Works in over a million apps and sites with little setup\nUseful free plan with basic checks and 100 AI prompts a month\nAuthorship is free and helps students show their own work\nApps for Windows, macOS, browsers, iOS and Android",
+ "cons": "Monthly billing for Pro is expensive at $30 a month\nSome AI agents are for paying users only\nPlan names and prices differ by region\nAI prompts are capped on Free and Pro",
+ "pricing_plans": "Free | Free | Basic writing suggestions, tone detection, 100 AI prompts a month\nPro | $12/member/month billed yearly ($144/year); $30 billed monthly | Full-sentence rewrites, tone adjustment, brand tones, plagiarism checks, 2,000 AI prompts a month, up to 149 seats\nEnterprise | Contact sales | Unlimited prompts and members, SAML SSO, data loss prevention",
+ "pricing_detail": "Pro can also be billed quarterly at $60 per member. US dollars are the default currency; some regions see local prices and different plans at checkout.",
+ "pricing_source": "https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost",
+ "pricing_checked": "2026-12-28",
+ "tool_faq": "Is Grammarly free? | Yes. The Free plan checks spelling, grammar and punctuation, shows your tone and includes 100 AI prompts a month.\nHow much is Grammarly Pro? | Grammarly Pro costs $12 per member a month when billed yearly ($144 a year), $60 a quarter, or $30 billed monthly, for teams of up to 149 people.\nWho owns Grammarly now? | Grammarly is part of Superhuman, the company formed after Grammarly bought Superhuman Mail and Coda in 2025. Grammarly sits in the Superhuman suite with Superhuman Go, Coda and Superhuman Mail.\nDoes Grammarly have an AI detector? | Yes. Grammarly's AI Detector scans text for AI-generated passages, and its Plagiarism Checker looks for similarities with external sources.\nWhat is Grammarly Authorship? | Authorship is a free feature that records how a document was written in Google Docs, Word or the Grammarly editor, so you can share a report of your writing process.",
+ "seo_title": "Grammarly Review 2026: Pro Pricing, AI Agents & Features",
+ "seo_description": "Grammarly is free, or Pro from $12 a month billed yearly. See its AI agents, AI detector, Authorship, plan limits, where it works, pros, cons and rivals.",
+ "sources": [
+  {
+   "title": "How much does Grammarly Pro cost? (Help Center)",
+   "url": "https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost",
+   "used_for": "Pro prices (monthly, quarterly, yearly), seat limit, Superhuman suite"
+  },
+  {
+   "title": "Grammarly Pro",
+   "url": "https://www.grammarly.com/pro",
+   "used_for": "Pro features, prompts per plan, 20+ languages, Office and Google Docs"
+  },
+  {
+   "title": "Grammarly plans",
+   "url": "https://www.grammarly.com/plans",
+   "used_for": "Free and Enterprise features, tone, plagiarism"
+  },
+  {
+   "title": "Grammarly AI agents",
+   "url": "https://www.grammarly.com/ai-agents",
+   "used_for": "Agent list, free-plan access to most agents"
+  },
+  {
+   "title": "Grammarly Authorship",
+   "url": "https://www.grammarly.com/authorship",
+   "used_for": "Authorship features, AI Detector, Plagiarism Checker"
+  },
+  {
+   "title": "About Grammarly",
+   "url": "https://www.grammarly.com/about",
+   "used_for": "Coda and Superhuman acquisitions, company now Superhuman, 1 million+ apps"
+  },
+  {
+   "title": "Grammarly mobile",
+   "url": "https://www.grammarly.com/mobile",
+   "used_for": "Grammarly Keyboard for iOS and Android"
+  }
+ ],
+ "notes_for_owner": "grammarly.com/plans (seen from India) shows a Plus plan priced in rupees and no Pro; the Pro page and help centre list Pro in USD, which is what this page uses. The year of the rename to Superhuman (October 2025) is inferred from the About page."
+}
