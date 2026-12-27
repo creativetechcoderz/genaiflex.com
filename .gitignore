@@ -36,3 +36,4 @@ desktop.ini
 *.zip
 content/backups/
 content/tool-pages-bundle.json
+__pycache__/
