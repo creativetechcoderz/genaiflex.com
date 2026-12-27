@@ -51,9 +51,12 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq lftp
           lftp -e "
+            debug 3;
             set ftp:ssl-allow yes;
             set ssl:verify-certificate no;
-            set net:max-retries 3;
+            set ftp:passive-mode yes;
+            set net:timeout 20;
+            set net:max-retries 2;
             mirror --reverse --only-newer --no-perms --verbose=1 genai-flex/ ${FTP_REMOTE_DIR:-/};
             bye
           " -u "$FTP_USER","$FTP_PASSWORD" "$FTP_HOST"
