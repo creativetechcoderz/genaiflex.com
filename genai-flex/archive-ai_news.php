@@ -38,9 +38,11 @@ $paged    = max( 1, (int) get_query_var( 'paged' ) );
     <?php endif; ?>
 
     <?php if ( have_posts() ) : ?>
-      <div class="post-grid">
+      <div class="post-grid gaf-news-grid">
+        <?php $gaf_first = ( 1 === $paged ); ?>
         <?php while ( have_posts() ) : the_post(); ?>
-          <?php get_template_part( 'template-parts/content', 'news-card' ); ?>
+          <?php get_template_part( 'template-parts/content', 'news-card', [ 'lead' => $gaf_first ] ); ?>
+          <?php $gaf_first = false; ?>
         <?php endwhile; ?>
       </div>
 

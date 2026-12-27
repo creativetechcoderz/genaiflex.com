@@ -18,6 +18,7 @@ if ( have_posts() ) :
     ?>
     <section class="section single-post gaf-news-single">
       <div class="container">
+        <div class="gaf-news-layout">
         <article <?php post_class( 'gaf-news-article' ); ?>>
           <header class="single-post-header">
             <?php if ( $topic ) : ?>
@@ -68,19 +69,6 @@ if ( have_posts() ) :
               </section>
             <?php endif; ?>
 
-            <?php if ( $tools ) : ?>
-              <section class="gaf-news-tools" aria-labelledby="gaf-tools-title">
-                <h2 id="gaf-tools-title">Tools in This Story</h2>
-                <ul>
-                  <?php foreach ( $tools as $tool ) : ?>
-                    <li>
-                      <a href="<?php echo esc_url( get_permalink( $tool ) ); ?>"><?php echo esc_html( get_the_title( $tool ) ); ?></a>
-                      <span><?php echo esc_html( wp_trim_words( get_the_excerpt( $tool ), 14 ) ); ?></span>
-                    </li>
-                  <?php endforeach; ?>
-                </ul>
-              </section>
-            <?php endif; ?>
           </div>
 
           <?php if ( $author && $bio ) : ?>
@@ -94,26 +82,67 @@ if ( have_posts() ) :
           <?php endif; ?>
         </article>
 
-        <?php
-        $gaf_more_news = new WP_Query( [
-            'post_type'      => 'ai_news',
-            'post_status'    => 'publish',
-            'posts_per_page' => 3,
-            'post__not_in'   => [ $id ],
-            'no_found_rows'  => true,
-        ] );
-        if ( $gaf_more_news->have_posts() ) : ?>
-          <section class="gaf-news-more" aria-labelledby="gaf-more-title">
-            <h2 id="gaf-more-title">More AI News</h2>
-            <div class="post-grid">
-              <?php while ( $gaf_more_news->have_posts() ) : $gaf_more_news->the_post(); ?>
-                <?php get_template_part( 'template-parts/content', 'news-card' ); ?>
-              <?php endwhile; ?>
-            </div>
-            <p><a class="btn btn-primary" href="<?php echo esc_url( get_post_type_archive_link( 'ai_news' ) ); ?>">All AI news</a></p>
+        <aside class="gaf-news-sidebar" aria-label="More from AI News">
+          <?php if ( $tools ) : ?>
+            <section class="gaf-side-box gaf-news-tools" aria-labelledby="gaf-tools-title">
+              <h2 id="gaf-tools-title">Tools in This Story</h2>
+              <ul>
+                <?php foreach ( $tools as $tool ) : ?>
+                  <li>
+                    <a href="<?php echo esc_url( get_permalink( $tool ) ); ?>"><?php echo esc_html( get_the_title( $tool ) ); ?></a>
+                    <span><?php echo esc_html( wp_trim_words( get_the_excerpt( $tool ), 14 ) ); ?></span>
+                  </li>
+                <?php endforeach; ?>
+              </ul>
+            </section>
+          <?php endif; ?>
+
+          <?php
+          $gaf_more_news = new WP_Query( [
+              'post_type'      => 'ai_news',
+              'post_status'    => 'publish',
+              'posts_per_page' => 5,
+              'post__not_in'   => [ $id ],
+              'no_found_rows'  => true,
+          ] );
+          ?>
+          <section class="gaf-side-box gaf-news-latest" aria-labelledby="gaf-latest-title">
+            <h2 id="gaf-latest-title">Latest AI News</h2>
+            <?php if ( $gaf_more_news->have_posts() ) : ?>
+              <ul>
+                <?php while ( $gaf_more_news->have_posts() ) : $gaf_more_news->the_post(); ?>
+                  <li>
+                    <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
+                    <time datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>"><?php echo esc_html( get_the_date( 'M j, Y' ) ); ?></time>
+                  </li>
+                <?php endwhile; ?>
+              </ul>
+            <?php else : ?>
+              <p>New stories are added every day.</p>
+            <?php endif; ?>
+            <?php wp_reset_postdata(); ?>
+            <a class="gaf-side-link" href="<?php echo esc_url( get_post_type_archive_link( 'ai_news' ) ); ?>">All AI news &rarr;</a>
           </section>
-        <?php endif;
-        wp_reset_postdata(); ?>
+
+          <?php $gaf_topics = get_terms( [ 'taxonomy' => 'news_topic', 'hide_empty' => false ] ); ?>
+          <?php if ( $gaf_topics && ! is_wp_error( $gaf_topics ) ) : ?>
+            <section class="gaf-side-box" aria-labelledby="gaf-topics-title">
+              <h2 id="gaf-topics-title">Topics</h2>
+              <nav class="gaf-topic-chips gaf-side-chips">
+                <?php foreach ( $gaf_topics as $gaf_term ) : ?>
+                  <a href="<?php echo esc_url( get_term_link( $gaf_term ) ); ?>"<?php echo ( $topic && $topic->term_id === $gaf_term->term_id ) ? ' aria-current="page"' : ''; ?>><?php echo esc_html( $gaf_term->name ); ?></a>
+                <?php endforeach; ?>
+              </nav>
+            </section>
+          <?php endif; ?>
+
+          <section class="gaf-side-box gaf-side-cta">
+            <h2>Compare AI tools</h2>
+            <p>Plans, USD pricing and who each tool is for.</p>
+            <a class="btn btn-primary" href="<?php echo esc_url( get_post_type_archive_link( 'ai_tool' ) ?: home_url( '/ai-tools/' ) ); ?>">Browse AI Tools</a>
+          </section>
+        </aside>
+        </div>
       </div>
     </section>
     <?php
