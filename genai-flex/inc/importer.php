@@ -228,6 +228,13 @@ function genai_flex_import_news( array $story, $dry ) {
         $action        = 'updated';
     } else {
         $postarr += [ 'post_status' => 'publish', 'post_name' => $slug, 'post_author' => get_current_user_id() ];
+        // Optional "publish_at" (site time, "YYYY-MM-DD HH:MM") queues the story; WordPress publishes it then.
+        $when = ! empty( $story['publish_at'] ) ? strtotime( (string) $story['publish_at'] . ' ' . wp_timezone_string() ) : false;
+        if ( $when ) {
+            $postarr['post_date']     = wp_date( 'Y-m-d H:i:s', $when );
+            $postarr['post_date_gmt'] = gmdate( 'Y-m-d H:i:s', $when );
+            $postarr['post_status']   = $when > time() ? 'future' : 'publish';
+        }
         $result   = wp_insert_post( wp_slash( $postarr ), true );
         $action   = 'published';
     }
