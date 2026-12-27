@@ -95,18 +95,18 @@ if ( have_posts() ) :
         </article>
 
         <?php
-        $more = new WP_Query( [
+        $gaf_more_news = new WP_Query( [
             'post_type'      => 'ai_news',
             'post_status'    => 'publish',
             'posts_per_page' => 3,
             'post__not_in'   => [ $id ],
             'no_found_rows'  => true,
         ] );
-        if ( $more->have_posts() ) : ?>
+        if ( $gaf_more_news->have_posts() ) : ?>
           <section class="gaf-news-more" aria-labelledby="gaf-more-title">
             <h2 id="gaf-more-title">More AI News</h2>
             <div class="post-grid">
-              <?php while ( $more->have_posts() ) : $more->the_post(); ?>
+              <?php while ( $gaf_more_news->have_posts() ) : $gaf_more_news->the_post(); ?>
                 <?php get_template_part( 'template-parts/content', 'news-card' ); ?>
               <?php endwhile; ?>
             </div>

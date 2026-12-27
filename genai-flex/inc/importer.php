@@ -67,6 +67,12 @@ function genai_flex_import_one( array $tool, $dry ) {
     if ( ! empty( $tool['pricing_only'] ) ) {
         return genai_flex_import_pricing( $tool, $dry );
     }
+    if ( isset( $tool['type'] ) && 'ai_news' === $tool['type'] ) {
+        return genai_flex_import_news( $tool, $dry );
+    }
+    if ( ! empty( $tool['replace_text'] ) ) {
+        return genai_flex_import_replace_text( $tool, $dry );
+    }
     $slug = sanitize_title( $tool['slug'] ?? '' );
     if ( ! $slug || empty( $tool['title'] ) ) {
         return 'Skipped an entry without slug or title.';
@@ -179,6 +185,91 @@ function genai_flex_import_pricing( array $tool, $dry ) {
     }
     clean_post_cache( $post->ID );
     return esc_html( $slug ) . ': prices updated on ' . $link . '.';
+}
+
+/**
+ * News story ("type": "ai_news"): created and published, or updated if the slug exists.
+ * Fields: slug, title, excerpt, content_html, news_topic (topic name), news_sources
+ * ("Name | URL" lines), news_related_tools (comma slugs), news_dateline, seo_title, seo_description.
+ */
+function genai_flex_import_news( array $story, $dry ) {
+    $slug = sanitize_title( $story['slug'] ?? '' );
+    if ( ! $slug || empty( $story['title'] ) || empty( $story['content_html'] ) ) {
+        return 'Skipped a news story without slug, title or text.';
+    }
+    $found = get_posts( [ 'post_type' => 'ai_news', 'name' => $slug, 'post_status' => [ 'publish', 'draft', 'pending', 'private', 'future' ], 'posts_per_page' => 2 ] );
+    if ( count( $found ) > 1 ) {
+        return esc_html( $slug ) . ': more than one story has this slug; skipped.';
+    }
+    $topic = ! empty( $story['news_topic'] ) ? get_term_by( 'name', $story['news_topic'], 'news_topic' ) : false;
+    if ( $dry ) {
+        return esc_html( $slug ) . ': would ' . ( $found ? 'update' : 'publish' ) . ' the story "' . esc_html( $story['title'] ) . '"' . ( $topic ? ' in ' . esc_html( $topic->name ) : '' ) . '.';
+    }
+    $postarr = [
+        'post_type'    => 'ai_news',
+        'post_title'   => sanitize_text_field( $story['title'] ),
+        'post_excerpt' => sanitize_textarea_field( $story['excerpt'] ?? '' ),
+        'post_content' => wp_kses_post( $story['content_html'] ),
+    ];
+    if ( $found ) {
+        $postarr['ID'] = $found[0]->ID;
+        $result        = wp_update_post( wp_slash( $postarr ), true );
+        $action        = 'updated';
+    } else {
+        $postarr += [ 'post_status' => 'publish', 'post_name' => $slug, 'post_author' => get_current_user_id() ];
+        $result   = wp_insert_post( wp_slash( $postarr ), true );
+        $action   = 'published';
+    }
+    if ( is_wp_error( $result ) ) {
+        return esc_html( $slug ) . ': failed (' . esc_html( $result->get_error_message() ) . ').';
+    }
+    if ( $topic ) {
+        wp_set_object_terms( $result, [ (int) $topic->term_id ], 'news_topic' );
+    }
+    foreach ( [ 'news_sources', 'news_related_tools', 'news_dateline' ] as $key ) {
+        $value = sanitize_textarea_field( (string) ( $story[ $key ] ?? '' ) );
+        '' === $value ? delete_post_meta( $result, $key ) : update_post_meta( $result, $key, wp_slash( $value ) );
+    }
+    update_post_meta( $result, 'gaf_seo_title', sanitize_text_field( $story['seo_title'] ?? '' ) );
+    update_post_meta( $result, 'gaf_seo_description', sanitize_text_field( $story['seo_description'] ?? '' ) );
+    return esc_html( $slug ) . ': story ' . $action . ' — <a href="' . esc_url( get_permalink( $result ) ) . '">view</a>.';
+}
+
+/**
+ * Text fix on an existing tool ("replace_text": [ [ "old sentence", "new sentence" ], ... ]):
+ * replaces exact text in the page body only. The old body is backed up first.
+ */
+function genai_flex_import_replace_text( array $tool, $dry ) {
+    $slug  = sanitize_title( $tool['slug'] ?? '' );
+    $found = $slug ? get_posts( [ 'post_type' => 'ai_tool', 'name' => $slug, 'post_status' => [ 'publish', 'draft', 'pending', 'private' ], 'posts_per_page' => 2 ] ) : [];
+    if ( 1 !== count( $found ) ) {
+        return esc_html( $slug ?: '(no slug)' ) . ': tool not found; text fix skipped.';
+    }
+    $post    = $found[0];
+    $content = $post->post_content;
+    $done    = 0;
+    $missing = 0;
+    foreach ( (array) $tool['replace_text'] as $pair ) {
+        if ( ! is_array( $pair ) || 2 !== count( $pair ) || '' === (string) $pair[0] ) {
+            continue;
+        }
+        if ( 1 === substr_count( $content, (string) $pair[0] ) ) {
+            $content = str_replace( (string) $pair[0], (string) $pair[1], $content );
+            $done++;
+        } else {
+            $missing++;
+        }
+    }
+    $note = $missing ? " ({$missing} not found, left as is)" : '';
+    if ( $dry || ! $done ) {
+        return esc_html( $slug ) . ': ' . ( $dry ? 'would fix' : 'fixed' ) . " {$done} sentence(s)" . $note . '.';
+    }
+    add_post_meta( $post->ID, '_gaf_import_backup', wp_slash( wp_json_encode( [ 'saved' => current_time( 'mysql' ), 'content' => $post->post_content ] ) ) );
+    $result = wp_update_post( wp_slash( [ 'ID' => $post->ID, 'post_content' => wp_kses_post( $content ) ] ), true );
+    if ( is_wp_error( $result ) ) {
+        return esc_html( $slug ) . ': failed (' . esc_html( $result->get_error_message() ) . ').';
+    }
+    return esc_html( $slug ) . ": fixed {$done} sentence(s)" . $note . ' — <a href="' . esc_url( get_permalink( $result ) ) . '">view</a>.';
 }
 
 /* ---------------------------------------------------------------------------

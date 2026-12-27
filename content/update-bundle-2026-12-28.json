@@ -1,0 +1,38 @@
+{
+ "generated": "2026-12-28",
+ "tools": [
+  {
+   "type": "ai_news",
+   "slug": "google-gemini-cryptanalysis-safeguards",
+   "title": "Google Adds Safeguards to Stop Gemini Being Used to Break Encryption",
+   "news_topic": "Safety & Security",
+   "excerpt": "Google DeepMind is rolling out safeguards on Gemini Carbon and Neon to block requests aimed at breaking widely used encryption, and tightening its usage policy.",
+   "seo_title": "Google Adds Gemini Safeguards Against Breaking Encryption",
+   "seo_description": "Google is rolling out safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption. What changes and what is still allowed.",
+   "news_related_tools": "google-gemini",
+   "news_dateline": "",
+   "news_sources": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\nJoint statement on transition to post-quantum cryptography (Anthropic) | https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\nTechCrunch | https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "content_html": "<p>Google has started rolling out safeguards on its latest Gemini models to stop them being used to break widely used encryption, Google DeepMind said in a blog post on December 27, 2026. The first models covered are Gemini Carbon and Gemini Neon.</p>\n\n<h2>What is changing</h2>\n<p>According to Google DeepMind, the new safeguards are designed to block requests that use Gemini to:</p>\n<ul>\n<li>break widely used cryptographic schemes;</li>\n<li>weaken the hardness assumptions that cryptography relies on;</li>\n<li>narrow the gap between computational complexity classes in ways that affect cryptography.</li>\n</ul>\n<p>Google also says it will update its Generative AI Prohibited Use Policy to state explicitly that \"using our models to reduce the security of widely used cryptography is prohibited.\" The company said the changes followed discussions with security defenders and engagement with the U.S. government.</p>\n\n<h2>Why now</h2>\n<p>Google DeepMind says recent progress in cryptanalysis shows that some widely used schemes are not as secure as previously thought against an attacker using AI or a quantum computer, and that AI is speeding up that risk.</p>\n<p>It points to a December 2 advisory from the NSA, CISA and the Office of the National Cyber Director that urged organisations to move faster to post-quantum encryption. Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle then published a joint statement backing that guidance and calling for the move to the NIST post-quantum cryptography standards to happen as soon as possible.</p>\n\n<h2>What is still allowed</h2>\n<p>Google says Gemini can still be used for defensive and educational work, including:</p>\n<ul>\n<li>moving code to post-quantum cryptography;</li>\n<li>securing software with cryptographic libraries and running security reviews;</li>\n<li>defensive security operations;</li>\n<li>studying cryptanalysis for education;</li>\n<li>generating and checking mathematical proofs.</li>\n</ul>\n<p>Google expects the guardrails to affect \"a limited number of very specific requests,\" but says some unnecessary refusals may happen while it keeps refining the safeguards to reduce false positives. It has not said when the safeguards will reach other Gemini models.</p>\n\n<h2>What it means for Gemini users</h2>\n<p>Based on Google's description, most people using Gemini for writing, research, coding or everyday questions should not see any change. Security teams and researchers who work on cryptography may run into occasional refusals on Carbon and Neon, and should review Google's prohibited use policy once the update is published.</p>"
+  },
+  {
+   "slug": "midjourney",
+   "title": "text fix",
+   "replace_text": [
+    [
+     "This listing is marked as paid. Check the official website for current subscription plans, limits and terms.",
+     "Midjourney has no free plan; the pricing table below lists current plans and prices."
+    ]
+   ]
+  },
+  {
+   "slug": "notion-ai",
+   "title": "text fix",
+   "replace_text": [
+    [
+     "AI availability and plan inclusion can change. Check the official Notion website for current pricing, usage limits, and data controls.",
+     "Notion AI is included with the Business and Enterprise plans; the pricing table below lists current prices. Check Notion's site for usage limits and data controls."
+    ]
+   ]
+  }
+ ]
+}
