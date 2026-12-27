@@ -269,3 +269,19 @@ add_filter( 'pre_get_document_title', function ( $title ) {
     $own = genai_flex_seo_override( 'gaf_seo_title', '' );
     return '' !== $own ? esc_html( $own ) : $title;
 }, 30 );
+
+/**
+ * The REST API only exposes registered meta for post types that support custom fields.
+ * WordPress's generic "Custom Fields" box is removed so it cannot overwrite the
+ * values saved by the Tool details / Story sources boxes above.
+ */
+function genai_flex_enable_rest_meta() {
+    add_post_type_support( 'ai_tool', 'custom-fields' );
+    add_post_type_support( 'ai_news', 'custom-fields' );
+}
+add_action( 'init', 'genai_flex_enable_rest_meta', 5 );
+
+add_action( 'add_meta_boxes', function () {
+    remove_meta_box( 'postcustom', 'ai_tool', 'normal' );
+    remove_meta_box( 'postcustom', 'ai_news', 'normal' );
+}, 99 );

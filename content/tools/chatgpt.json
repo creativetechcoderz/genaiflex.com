@@ -1,0 +1,78 @@
+{
+  "slug": "chatgpt",
+  "title": "ChatGPT",
+  "excerpt": "OpenAI's all-round AI assistant for chat, research, writing, images, voice and coding, with a free plan and paid tiers for individuals and teams.",
+  "content_html": "<p>ChatGPT is OpenAI's general-purpose AI assistant. You type, talk or share files and images, and it answers, writes, analyses, codes and, on paid plans, carries out longer multi-step jobs. It runs in a browser, in desktop apps and in mobile apps, and the same account works across all of them.</p>\n<h3>What it does well</h3>\n<ul>\n<li>Breadth: one subscription covers chat, deep research reports, image creation, voice conversations, file analysis and the Codex coding agent.</li>\n<li>Agent work: on Plus and above it can take actions across apps and files, and \"dots\" are always-on agents that keep working on a task between conversations.</li>\n<li>A real free tier: text chats on the Instant model are unlimited on Free (subject to abuse safeguards), with smaller allowances for the heavier tools.</li>\n<li>Plenty of plan choice, from the low-cost Go plan up to three Pro tiers and per-seat Business plans.</li>\n</ul>\n<h3>How it has changed recently</h3>\n<p>The second half of 2026 brought a lot of change. GPT-6 arrived in October, followed by GPT-6.2 for everyday chat in November and GPT-6.3 Astra for coding, design and analysis work in December. In mid-December OpenAI merged the separate Chat and Work tabs into a single conversation view. Dots launched for Pro in September and reached Plus in supported regions in December, and a Mac feature called Skydive can now show you how to do something on your computer or do it for you, once you grant access.</p>\n<p>Pricing has also been reshaped. Pro now comes in three tiers (Pro 100, Pro 200 and Pro 500) that differ mainly in how much weekly usage they include, and each Pro tier comes with monthly API credits. Plus usage is now a shared ChatGPT and Codex allowance with both five-hour and weekly limits. Ads are being tested for Free and Go users in some regions, while Plus and higher plans stay ad-free.</p>\n<h3>Things to know before you pay</h3>\n<p>Limits matter more than headline prices. Heavier features such as advanced reasoning, deep research, voice and image generation all draw on the same allowance, so a busy week can run it down. Plus and Pro are billed monthly only. Some newer features launch first in the US or skip the EEA, UK and Switzerland at launch, so check availability where you live.</p>\n<h3>How it compares</h3>\n<p><a href=\"/ai-tools/claude/\">Claude</a> from Anthropic is the most direct alternative for writing, analysis and coding help, so it is worth trying both on your own tasks. <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> makes most sense if your work already lives in Google's apps, and <a href=\"/ai-tools/microsoft-copilot/\">Microsoft Copilot</a> suits people who spend their day in Microsoft 365. If you mainly want quick answers with clear source links, <a href=\"/ai-tools/perplexity-ai/\">Perplexity</a> is built around search. ChatGPT's edge is breadth: few rivals bundle chat, research, images, voice, coding and agents under one account with this many plan levels.</p>\n<p>Who should look elsewhere? Anyone who needs a fixed, predictable amount of heavy use for a low price, or who wants a tool tied tightly to one office suite, may find a rival fits better.</p>",
+  "price_type": "freemium",
+  "official_url": "https://chatgpt.com/",
+  "company": "OpenAI",
+  "platforms": "Web, iOS, Android, Windows, macOS",
+  "verdict": "ChatGPT is the safest all-round pick for most people: it covers chat, research, images, voice, coding and agents in one place, and the free plan is genuinely usable. Plus at $20/month is the sensible upgrade for regular users. The catch is a shared usage allowance that heavy features drain quickly, and the Pro tiers are only worth it if you hit those limits often.",
+  "best_for": "Anyone who wants one assistant for writing, research, images and voice\nStudents and professionals who need a capable free plan to start with\nDevelopers who want the Codex coding agent alongside everyday chat\nHeavy users who need high limits and agent features on a Pro tier\nSmall and mid-size teams that want admin controls via ChatGPT Business",
+  "not_for": "People who want a fixed, predictable amount of heavy use at a low price\nUsers who prefer an assistant built into Google or Microsoft office apps\nFree or Go users who do not want to see ads where they are being tested\nAnyone who needs every new feature on day one in the EEA, UK or Switzerland",
+  "hands_on": "",
+  "key_features": "Chat and Work in one view: everyday answers and longer agent tasks share a single conversation\nDeep research: multi-step web research that produces a written report\nImage creation: generate and edit images from text or sketches\nVoice: spoken conversations, with live video and screen sharing on paid plans\nCodex: OpenAI's coding agent, included in ChatGPT plans\nDots: always-on agents that keep working on tasks between chats (paid plans, supported regions)\nMemory and projects: keep context, files and instructions across conversations\nFile uploads and analysis: read documents, spreadsheets, images and audio",
+  "use_cases_text": "Drafting and editing emails, reports and other documents\nResearching a topic and getting a sourced written summary\nWriting, reviewing and debugging code with Codex\nAnalysing spreadsheets, PDFs and other uploaded files\nCreating images for posts, slides or mock-ups\nPractising a language or talking through ideas by voice",
+  "pros": "Very broad feature set under one account\nUsable free plan with unlimited Instant text chats (abuse safeguards apply)\nWide plan range from Go to three Pro tiers and Business seats\nApps on web, desktop and mobile\nPro and Business plans include monthly API credits",
+  "cons": "Heavy features share one allowance that can run out within the week\nFree and Go plans may show ads in regions where they are being tested\nPlus and Pro are monthly only, with no annual discount\nSome new features launch in the US first or skip the EEA, UK and Switzerland\nFrequent plan and model changes make it hard to know exactly what you get",
+  "pricing_plans": "Free | Free | Unlimited Instant text chats, limited uploads, images, voice, deep research and memory; may show ads\nGo | $8/month (US price; varies by region) | More messages, uploads, images and voice than Free, longer memory; may show ads\nPlus | $20/month | Advanced reasoning models, Codex, deep research, projects, scheduled tasks, agent actions, dots in supported regions; ad-free\nPro 100 | $100/month | Everything in Plus with more weekly usage, top Pro model, $100/month API credits\nPro 200 | $200/month | More weekly usage than Pro 100, Ultrafast on one model, $200/month API credits\nPro 500 | $500/month | Highest weekly usage, widest Ultrafast access, $500/month API credits\nBusiness (Standard seat) | $25/user/month, or $20/user/month billed annually | All ChatGPT and Codex features, SSO, admin and usage controls, 1-200 seats, data not used for training by default\nBusiness (Premium seat) | $125/user/month, or $100/user/month billed annually | More usage than Standard, no 5-hour limit, Skydive\nEnterprise | Contact sales | Larger context window, SCIM, key management, data residency, SLAs and dedicated support",
+  "pricing_detail": "Plus and Pro are billed monthly only; Business offers monthly or annual billing. Plus has five-hour and weekly limits on a shared ChatGPT and Codex allowance, while Pro has a weekly limit only. Pro and Business API credits must be claimed, need a paid subscription active for at least 7 days, and expire at the end of each billing cycle.",
+  "pricing_source": "https://chatgpt.com/pricing",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is ChatGPT free? | Yes. The Free plan includes unlimited text chats on the Instant model, subject to abuse safeguards, plus limited access to uploads, image creation, voice, deep research and memory. Ads may appear on Free in some regions.\nHow much is ChatGPT Plus? | ChatGPT Plus costs $20 per month in the US. It is billed monthly only, with no annual option, and it is ad-free.\nWhat is the difference between the Pro tiers? | Pro 100, Pro 200 and Pro 500 cost $100, $200 and $500 per month. They share the same features but include increasing weekly usage, wider Ultrafast access on the top tiers, and matching monthly API credits.\nDoes ChatGPT show ads? | Ads may appear on the Free and Go plans in regions where OpenAI is testing them. Plus, Pro, Business, Enterprise and Edu accounts do not show ads, and neither do accounts identified as belonging to under-18s.\nHow much does ChatGPT Business cost? | A Standard seat costs $25 per user per month, or $20 billed annually. A Premium seat costs $125 per user per month, or $100 billed annually. A workspace can have 1 to 200 seats.\nWhich devices does ChatGPT run on? | ChatGPT works in a web browser and has official apps for iOS, Android, Windows and macOS. OpenAI also lists a Chrome extension.",
+  "seo_title": "ChatGPT Review 2026: Plans, Pricing & Who It's For",
+  "seo_description": "ChatGPT by OpenAI: Free, Go, Plus ($20/month), three Pro tiers and Business seats explained, plus key features, pros, cons and the best alternatives.",
+  "sources": [
+    {
+      "title": "ChatGPT Plans and Pricing",
+      "url": "https://chatgpt.com/pricing",
+      "used_for": "Plan names and features for Free, Go, Plus, Pro, Business, Enterprise; ads note on Go; billing notes (page displayed INR to the fetcher, so USD figures taken from the help centre)"
+    },
+    {
+      "title": "OpenAI Help Center: What is ChatGPT Plus?",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "used_for": "Plus price $20/month, monthly-only billing, shared ChatGPT/Codex allowance, five-hour and weekly limits, unlimited Instant text chats"
+    },
+    {
+      "title": "OpenAI Help Center: About ChatGPT Pro tiers",
+      "url": "https://help.openai.com/articles/9793128-about-chatgpt-pro-tiers",
+      "used_for": "Pro 100/200/500 structure, weekly allowance, Ultrafast availability, monthly-only billing, October allowance changes"
+    },
+    {
+      "title": "OpenAI Help Center: API credits benefit for eligible ChatGPT subscriptions",
+      "url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "used_for": "Pro $100/$200/$500 tier names and API credit amounts, Business credit pooling, eligibility and expiry"
+    },
+    {
+      "title": "ChatGPT Release Notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "used_for": "Pro 500 at $500/month and Pro 200 at $200/month (Sep 29, 2026), Pro $100/month mention, GPT-6, GPT-6.2, GPT-6.3 Astra, dots, Chat/Work merge, Skydive, Windows/macOS desktop app, Linux preview, Apple Watch app"
+    },
+    {
+      "title": "OpenAI Business pricing",
+      "url": "https://openai.com/business/pricing",
+      "used_for": "Business Standard and Premium seat features, 1-200 seats, Enterprise features and contact-sales pricing"
+    },
+    {
+      "title": "OpenAI Help Center: Managing billing and seats in ChatGPT Business",
+      "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business",
+      "used_for": "Business seat prices in USD (Standard $25 monthly / $20 annual; Premium $125 monthly / $100 annual), 1-seat minimum"
+    },
+    {
+      "title": "Introducing ChatGPT Go, now available worldwide",
+      "url": "https://openai.com/index/introducing-chatgpt-go",
+      "used_for": "Go price of $8/month in the US (localised elsewhere), published January 16, 2026"
+    },
+    {
+      "title": "OpenAI Help Center: Ads and privacy controls in ChatGPT",
+      "url": "https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt",
+      "used_for": "Which plans show ads, under-18 exclusion, Ads-Free option for Free users"
+    },
+    {
+      "title": "Download ChatGPT",
+      "url": "https://chatgpt.com/download",
+      "used_for": "Official desktop app, iOS, Android and Chrome extension"
+    }
+  ],
+  "notes_for_owner": "1) The live pricing page (chatgpt.com/pricing and openai.com/business/pricing) showed Indian rupee prices to my fetcher, so it could not confirm USD figures directly. USD prices come from OpenAI help centre articles and release notes instead: Plus $20, Business $25/$20 and $125/$100, Pro 500 $500 and Pro 200 $200 (release notes, Sep 29, 2026), Pro 100 $100 (release notes mention plus API-credits article tier names). Please open chatgpt.com/pricing from a US connection to confirm. 2) The Go price of $8/month comes only from the January 16, 2026 launch post; no newer official page I could read stated a USD price for Go. Please check it is still $8. 3) The INR pricing page says Pro is 'from' the Pro 100 price; one OpenAI page seen in search results listed Pro 'From $100 / month', consistent with this. 4) Pro 200's weekly allowance changed in autumn 2026 (a cut was announced and then cancelled on Oct 29); the article gives no numeric limits, so none are on the page. 5) The Business seat minimum: the current help article says 1 paid seat; an older cached help page in search results mentioned 2 seats and an April 2, 2026 $5 Standard price cut, which the live article no longer mentions. I used the live article. 6) Platforms: release notes also mention a Linux desktop app in public preview (Aug 14, 2026) and an Apple Watch app (Dec 17, 2026, needs an active dot and a paired iPhone); I left these out of 'platforms' because Linux is a preview and the watch app is a companion. Add them if you prefer. 7) Comparisons with Claude, Gemini, Copilot and Perplexity are kept general and were not checked against those vendors' pages for this file; their own pages carry the facts. 8) Edu, ChatGPT for Teachers (free for verified US K-12 educators through June 2027) and nonprofit discounts (up to 75% off Business/Enterprise) exist but were left out of the plan list to keep it global and short. 9) Model names change often (GPT-6.2 in Chat, GPT-6.3 Astra in Work as of December 2026), so the page avoids naming models beyond the overview."
+}

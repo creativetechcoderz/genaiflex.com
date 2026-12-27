@@ -63,3 +63,11 @@ Lines fields are JSON strings with `\n` between lines.
 pika, heygen, replit, cursor, ideogram, leonardo-ai, deepl-write, notion-ai, grammarly,
 microsoft-copilot, google-gemini, adobe-firefly, canva-ai, claude, perplexity-ai, runway-ml,
 jasper-ai, github-copilot, midjourney, chatgpt, udio, suno, elevenlabs, descript, capcut
+
+## New tools (not yet in the directory)
+Add three extra fields:
+| Field | Format | Notes |
+|---|---|---|
+| `new_tool` | `true` | Marks a page the importer must create (as a draft). |
+| `tool_category` | slug | One of: writing-content, image-generation, video-animation, coding-development, productivity, audio-music, research-data, chatbots-assistants, design-ui |
+| `use_cases` | list of slugs | Any of: content-creation, image-design, coding-development, marketing, video-production, research-fact-checking, productivity |

@@ -1,0 +1,63 @@
+{
+  "slug": "google-gemini",
+  "title": "Google Gemini",
+  "excerpt": "Google's AI assistant for chat, writing, research, images and tasks, built into Gmail, Docs and Chrome, with a free tier and paid Google AI plans.",
+  "content_html": "<p>Google Gemini is Google's AI assistant. It answers questions, writes and edits text, analyses files and images, generates pictures and video, and can now carry out multi-step tasks for you. It runs in a web app, mobile apps for iOS and Android, and desktop apps for Windows and macOS, and it is built into Gmail, Docs, Chrome and other Google products for subscribers.</p><h3>What it does well</h3><ul><li><strong>Google integration:</strong> paid plans add Gemini inside Gmail, Docs, Sheets, Slides and Drive, so you can draft, summarise and search without leaving those apps.</li><li><strong>Agents and tasks:</strong> the new Gemini agent can run several jobs at once in one ongoing conversation and, once connected, work with Gmail and Calendar.</li><li><strong>Research and media:</strong> Deep Research, Gemini Live voice chat, Canvas, image generation and Google Flow video tools are part of the package, with higher limits on paid tiers.</li><li><strong>Value bundle:</strong> paid plans also include Google cloud storage (400 GB to 30 TB) and, on Pro and Ultra, a YouTube Premium plan in select countries.</li></ul><h3>How it has changed recently</h3><p>Google reshaped its AI subscriptions in 2026. At I/O in May it added a $99.99 Ultra tier offering five times the Pro usage limits and cut the top Ultra tier to $199.99 with twenty times the Pro limits. Daily prompt caps were replaced by compute-based limits that reset every five hours up to a weekly ceiling. The US subscriptions page now lists Google AI Plus at $4.99 a month with 400 GB of storage. In December 2026 Google introduced the Gemini Helium model for everyday help, alongside Neon for deeper analysis and Carbon for coding and complex work, and launched a new Gemini agent, a refreshed Gemini Live, computer use in the Mac app and new features in the Windows app.</p><h3>How it compares</h3><p>Against <a href=\"/ai-tools/chatgpt/\">ChatGPT</a>, Gemini's main draw is its tie-in with Google services and the storage and YouTube extras bundled into its plans; ChatGPT has a larger ecosystem of custom GPTs and third-party integrations. <a href=\"/ai-tools/claude/\">Claude</a> is often chosen for long-form writing and coding, while Gemini covers more media creation in one subscription. <a href=\"/ai-tools/microsoft-copilot/\">Microsoft Copilot</a> is the natural pick if your work lives in Microsoft 365, just as Gemini suits people who live in Gmail and Google Drive. <a href=\"/ai-tools/perplexity-ai/\">Perplexity</a> stays more focused on cited web answers, while Gemini aims to be a general assistant that also acts for you.</p><h3>Who should pick something else</h3><p>If you do not use Google apps, the bundled storage and Workspace features add little value. Some headline features, such as the Gemini agent's texting and email forwarding, Chrome auto browse and Gemini Spark, are limited to the US or a few countries for now, so check availability where you live before paying.</p>",
+  "price_type": "freemium",
+  "official_url": "https://gemini.google.com/",
+  "company": "Google",
+  "platforms": "Web, iOS, Android, Windows, macOS",
+  "verdict": "Gemini is one of the strongest all-round AI assistants, and the best fit for anyone already using Gmail, Docs and Google Drive. The free tier is generous, and Google AI Plus at $4.99 a month is a cheap way into higher limits and Gemini in Gmail. Heavy users and developers will look at Pro or Ultra, but people outside Google's ecosystem, or outside the US where many new features launch first, may get more from a rival.",
+  "best_for": "People who work mainly in Gmail, Google Docs and Google Drive\nBudget-minded users who want paid AI limits plus extra cloud storage\nStudents and researchers who use Deep Research and Gemini Notebook\nCreators who want image and video generation in the same subscription\nSmall teams that want a shared AI agent with admin controls",
+  "not_for": "Teams standardised on Microsoft 365, where Copilot fits more naturally\nUsers who mainly want cited web search answers\nAnyone under 18, as Google AI plans are for adults only\nUsers outside the US who need US-only features such as AI Inbox or Gemini Spark",
+  "hands_on": "",
+  "key_features": "Gemini models: Helium for everyday help, Neon for deeper analysis and Carbon for coding and complex work, depending on plan\nGemini agent: one ongoing conversation that can run several tasks and work with Gmail and Calendar\nDeep Research: builds detailed research reports from web sources\nGemini Live: real-time voice conversations that can hand off to-dos\nGemini in Google apps: help inside Gmail, Docs, Sheets, Slides and Drive on paid plans\nImage and video creation: image generation and editing plus Google Flow video credits\nDesktop apps: Mac app with computer use and file creation, Windows app with quick chat\nGemini Notebook and Canvas: work with your own sources and draft documents or apps",
+  "use_cases_text": "Drafting and summarising emails and documents inside Gmail and Docs\nResearching a topic and getting a structured report\nPlanning trips, routines or projects as background tasks\nCreating images and short videos for social posts or presentations\nCoding and building simple apps with higher-tier models and Antigravity\nTalking through ideas hands-free with Gemini Live",
+  "pros": "Usable free tier with Deep Research, Live and image tools\nLow-cost entry plan at $4.99 a month with 400 GB storage\nDeep integration with Gmail, Docs, Drive and Chrome\nPaid plans bundle cloud storage and, on Pro and Ultra, YouTube Premium in select countries\nOfficial apps on web, mobile, Windows and macOS",
+  "cons": "Many new features launch in the US first\nUsage limits are compute-based and can be hard to predict\nUltra plans are expensive at $99.99 and $199.99 a month\nBest value depends on already using Google services\nPlan names, models and limits change often",
+  "pricing_plans": "Free | Free | Gemini app access with limited use of advanced features and 15 GB storage\nGoogle AI Plus | $4.99/month | More Gemini access, Gemini Helium, Gemini in Gmail and 400 GB storage\nGoogle AI Pro | $19.99/month | Expanded access, Gemini Neon, Gemini in Docs, Sheets, Drive and Slides, YouTube Premium Lite (select countries) and 5 TB storage\nGoogle AI Ultra 5x | $99.99/month | 5x Pro usage limits, Gemini Carbon, early access to Project Genie, YouTube Premium Family (select countries) and 20 TB storage\nGoogle AI Ultra 20x | $199.99/month | Highest usage limits (20x Pro), all Ultra 5x features and 30 TB storage\nTeam Standard | $20/seat/month (billed annually) or $25 monthly | Gemini agent, choice of Gemini and Claude models, business integrations, admin controls, data not used for training by default\nTeam Premium | $100/seat/month (billed annually) or $125 monthly | Everything in Team Standard with 5x more usage\nEnterprise | $30/seat/month (billed annually) or $35 monthly | Everything in Team plus pooled quota, data residency, governance and spend controls; sold through sales",
+  "pricing_detail": "Google AI consumer plans are billed monthly and can be cancelled at any time; usage limits are compute-based and refresh every five hours up to a weekly cap. Team and Enterprise prices are per seat, with lower rates on annual billing. Google Workspace business plans also include Gemini features, with prices listed on workspace.google.com.",
+  "pricing_source": "https://gemini.google/us/subscriptions/",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is Google Gemini free? | Yes. The free plan gives access to the Gemini app, including Deep Research, Gemini Live, Canvas and image tools with limited use, plus 15 GB of Google storage.\nHow much does Google AI Pro cost? | Google AI Pro costs $19.99 a month in the US. It adds Gemini Neon, higher limits, Gemini in Docs, Sheets, Drive and Slides, and 5 TB of storage.\nWhat is the difference between Ultra 5x and Ultra 20x? | Ultra 5x costs $99.99 a month and gives five times the Pro usage limits with 20 TB storage. Ultra 20x costs $199.99 a month and gives twenty times the Pro limits with 30 TB storage.\nDoes Gemini work on desktop? | Yes. Besides the web app and iOS and Android apps, Google offers Gemini apps for Windows and macOS.\nCan businesses use Gemini? | Yes. Team plans start at $20 per seat per month billed annually, and Enterprise starts at $30 per seat per month billed annually through Google sales.\nIs there an age limit for Google AI plans? | Yes. Google AI plans and Gemini in Gmail and Docs are only available to people aged 18 and over.",
+  "seo_title": "Google Gemini Review 2026: Plans, Pricing & Who It's For",
+  "seo_description": "Google Gemini explained: free plan, Google AI Plus, Pro and Ultra prices from $4.99 a month, key features, pros and cons, and how it compares with ChatGPT.",
+  "sources": [
+    {
+      "title": "Gemini subscriptions (US)",
+      "url": "https://gemini.google/us/subscriptions/?hl=en",
+      "used_for": "USD prices and features for Free, AI Plus, AI Pro, Ultra 5x, Ultra 20x, Team Standard, Team Premium, Enterprise; age limit"
+    },
+    {
+      "title": "Gemini subscriptions (global)",
+      "url": "https://gemini.google/subscriptions/",
+      "used_for": "Free-tier feature list, usage limit refresh, availability notes"
+    },
+    {
+      "title": "Google AI plans (Google One, US)",
+      "url": "https://one.google.com/about/google-ai-plans/?gl=US&hl=en",
+      "used_for": "Storage per plan, Flow credits, cancel anytime"
+    },
+    {
+      "title": "Everything new in our Google AI subscriptions, fresh from I/O 2026 (Google blog, 19 May 2026)",
+      "url": "https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/",
+      "used_for": "Ultra $100 tier launch, Ultra price cut from $250 to $200, compute-based limits, US-only features"
+    },
+    {
+      "title": "Introducing Gemini Helium (Google blog, 18 Dec 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?hl=en",
+      "used_for": "Helium model, availability in Gemini app, default for Gemini agent"
+    },
+    {
+      "title": "Gemini app release notes",
+      "url": "https://gemini.google/release-notes/",
+      "used_for": "Gemini agent, Gemini Live, Mac and Windows app features (Nov-Dec 2026)"
+    },
+    {
+      "title": "Google Workspace pricing",
+      "url": "https://workspace.google.com/pricing",
+      "used_for": "Confirming Workspace plans include Gemini features (prices shown in INR only to our fetcher)"
+    }
+  ],
+  "notes_for_owner": "1) Google AI Plus: the official US subscriptions page shows $4.99/month, but Google's January 2026 AI Plus availability post (blog.google, seen only in search results, not fetched) reportedly priced it at $7.99; press reports a June 2026 cut to $4.99 but I found no official blog post for the cut, so the page price is used. Please confirm on the live US page. 2) Consumer plans show monthly prices only; no annual consumer prices are published there. A trial link hints at a 2-month trial but trial length is not stated, so it is omitted. 3) Model naming changed: the subscriptions page lists Helium (Plus), Neon (Pro) and Carbon (Ultra), while release notes from Nov 2026 mention 'Hydrogen 4' and the May 2026 blog named Gemini 3.5 Flash and Gemini Omni. Only the current page names are used. 4) The May blog said the $100 Ultra plan included a YouTube Premium individual plan; the current page says YouTube Premium Family for Ultra 5x. Current page used. 5) Enterprise is listed at $35 monthly / $30 annual per seat but its button says Contact sales; a '200 seats' limit appears near the Team/Enterprise section and it is unclear which plan it applies to, so it is left out. 6) Google Workspace pricing could only be fetched in INR, so no USD Workspace prices are given; check workspace.google.com/pricing from a US connection if you want to add them. 7) Team plans list Claude models as a choice; the page says Gemini agent, Antigravity and third-party models are only for Team plans bought online."
+}

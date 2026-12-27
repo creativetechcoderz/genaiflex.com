@@ -1,0 +1,88 @@
+{
+  "slug": "microsoft-copilot",
+  "title": "Microsoft Copilot",
+  "excerpt": "Microsoft's AI assistant for chat, images and help inside Word, Excel and Outlook, with a free app, home plans and separate business plans.",
+  "content_html": "<p>Microsoft Copilot is the AI assistant Microsoft builds into its own products. You can use it as a stand-alone chat app on the web, Windows, Mac, iPhone and Android, and it also appears inside Word, Excel, PowerPoint, Outlook and other Microsoft 365 apps. The name covers two related but separate products, and knowing which one you need saves money.</p><h3>Consumer Copilot vs Microsoft 365 Copilot for work</h3><p>The consumer side is for anyone with a personal Microsoft account. The free app lets you chat, create images and upload files, with limits that depend on available capacity. Paying for Microsoft 365 Personal, Family, Premium or Pro raises those limits and adds Copilot inside the desktop Office apps. Only the person who owns the subscription gets the AI features; family members on a shared plan do not.</p><p>The business side is Microsoft 365 Copilot, bought per user by an organisation and signed in with a work or school account. It can draw on company email, files, chats and meetings that the user already has permission to see, and it follows the organisation's security and compliance settings. Copilot Chat without that work data is included at no extra cost with eligible Microsoft 365 business plans. Copilot Business is the version for firms with fewer than 300 users; Microsoft 365 Copilot is the enterprise version. Since the 2026 update, one Copilot app handles both personal and work accounts, but the two kinds of data are kept apart.</p><p>Note that GitHub Copilot is a different product, aimed at writing code. It has its own page: <a href=\"/ai-tools/github-copilot/\">GitHub Copilot</a>.</p><h3>What it does well</h3><ul><li>Works where many people already write and plan: inside Word, Excel, PowerPoint, Outlook and Teams.</li><li>For businesses, answers are grounded in the organisation's own Microsoft 365 data, under existing admin controls.</li><li>The home plans bundle Copilot with Office apps and OneDrive storage, so it can replace two separate subscriptions.</li><li>Work users can pick OpenAI or Anthropic models, or let an automatic mode choose, if their admin allows it.</li></ul><h3>How it has changed recently</h3><p>2026 brought big changes. Microsoft merged the consumer Copilot app and the Microsoft 365 Copilot app into one experience at copilot.com. Group chats, podcasts and the consumer Deep Research feature were retired on 18 August 2026, and Copilot on Samsung and LG TVs ended on 1 December 2026. Personal-account users need to sign in to the updated app by 31 December 2026 to keep eligible chats.</p><p>New agent-style tools arrived too. Cowork takes on longer, multi-step tasks, and Code builds small apps, trackers and dashboards from a plain description. For home users, both are limited to Premium and Pro, with a weekly usage cap. A new Pro plan sits above Premium, with the highest limits, and is billed monthly only. On the work side, Microsoft announced Autopilot, a background agent, and Workspaces for shared projects, both starting with early-access customers.</p><h3>How it compares</h3><p><a href=\"/ai-tools/chatgpt/\">ChatGPT</a> and <a href=\"/ai-tools/claude/\">Claude</a> are stand-alone assistants that work across many tools; Copilot's main strength is its tie-in with Microsoft 365, so it makes most sense if you already live in Office and Outlook. <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> plays the same role for Gmail, Docs and Google Workspace. If your team runs on Google tools, Gemini is the natural match; if it runs on Microsoft tools, Copilot usually is.</p>",
+  "price_type": "freemium",
+  "official_url": "https://copilot.com/",
+  "company": "Microsoft",
+  "platforms": "Web, Windows, macOS, iOS, Android",
+  "verdict": "Microsoft Copilot is the obvious AI choice for people and companies that already depend on Word, Excel, Outlook and Teams, because it works inside those apps and, for businesses, inside their own data. The free app is fine for casual chat and images, and Microsoft 365 Personal or Family adds Copilot to Office at a modest price. The plan line-up is confusing, though, and the newest agent tools sit behind Premium, Pro or business licences. If you do not use Microsoft 365, a stand-alone assistant may serve you better.",
+  "best_for": "People who already pay for Microsoft 365 and want AI inside Word, Excel and Outlook\nBusinesses on Microsoft 365 that want AI grounded in their own email, files and meetings\nIT teams that need admin controls, compliance and data protection for AI use\nCasual users who want a free AI chat and image tool tied to a Microsoft account",
+  "not_for": "Teams that work mainly in Google Workspace or other non-Microsoft tools\nFamilies who expect every member to get AI features from one shared plan\nDevelopers looking for an AI coding assistant in their editor (GitHub Copilot is the separate product for that)\nAnyone who wants one simple price, since plans and usage-based add-ons vary a lot",
+  "hands_on": "",
+  "key_features": "Copilot chat: ask questions, draft text and get answers with web information, free with a Microsoft account\nImage creation: generate images from a text prompt, with higher limits on paid plans\nCopilot in Office apps: help drafting, summarising and analysing inside Word, Excel, PowerPoint, Outlook and OneNote\nCowork: hand off longer multi-step tasks (Premium and Pro for home users, in preview)\nCode: describe an app, tracker or dashboard in plain words and have Copilot build it\nWork data grounding: business licences let Copilot use the organisation's emails, files, chats and meetings\nModel choice for work: automatic model routing, or a manual pick of OpenAI or Anthropic models where admins allow it\nOne app for personal and work accounts, with the data kept separate",
+  "use_cases_text": "Drafting and rewriting documents and emails in Word and Outlook\nSummarising long email threads, meetings and files at work\nAnalysing and explaining spreadsheet data in Excel\nCreating slide decks in PowerPoint from notes or a document\nBuilding simple internal tools or dashboards with Code\nEveryday questions, planning and image creation in the free app",
+  "pros": "Deep integration with Word, Excel, PowerPoint, Outlook and Teams\nFree tier available with a Microsoft account\nHome plans combine Copilot, Office apps and OneDrive storage in one price\nBusiness versions respect existing Microsoft 365 permissions and compliance settings\nApps for web, Windows, Mac, iOS and Android",
+  "cons": "Confusing range of plans and names across home and business products\nOn Family and Premium plans, only the subscription owner gets the AI features\nCowork and Code have weekly usage caps, and some business features carry extra usage-based charges\nSeveral consumer features, including Deep Research, podcasts and group chat, were retired in 2026\nWork features add most value only if your organisation already uses Microsoft 365",
+  "pricing_plans": "Free Copilot | Free | Copilot chat, image creation and file uploads with a Microsoft account, subject to capacity and usage limits\nMicrosoft 365 Personal | $9.99/month or $99.99/year | 1 person, Copilot in Word, Excel, PowerPoint, Outlook and OneNote, higher AI limits than free, 1 TB storage\nMicrosoft 365 Family | $12.99/month or $129.99/year | Up to 6 people and 2 TB shared storage; Copilot features for the subscription owner only\nMicrosoft 365 Premium | $19.99/month or $199.99/year | Up to 6 people, extensive AI usage for the owner, Cowork (preview) and Code with a weekly limit, 2 TB shared storage\nMicrosoft 365 Pro | $99.99/month (monthly billing only) | Up to 6 people, the highest AI limits for the owner, including a higher weekly Cowork and Code limit, 5 TB shared storage\nMicrosoft 365 Copilot Chat (work) | Included with eligible Microsoft 365 business plans | Secure AI chat with web data, file uploads and Copilot Pages for Microsoft Entra work accounts\nMicrosoft 365 Copilot Business | $21/user/month (billed annually) or $25.20/user/month (billed monthly) | For businesses with fewer than 300 users; AI chat grounded in work data, pre-built agents, analytics and data protection; Microsoft 365 apps not included\nMicrosoft 365 Business Standard with Copilot | $23.50/user/month (billed annually) or $28.20/user/month (billed monthly) | Business Standard apps, email and Teams plus Copilot in the Office apps\nMicrosoft 365 Business Premium with Copilot | $32/user/month (billed annually) or $38.40/user/month (billed monthly) | Business Premium apps, security and device management plus Copilot\nMicrosoft 365 Copilot (enterprise) | $30/user/month (billed annually) | Enterprise licence added to an eligible Microsoft 365 plan; work-data grounding, 100+ search connectors, agents and Copilot Analytics",
+  "pricing_detail": "Home plans are billed monthly or yearly (Pro is monthly only), and Microsoft often runs first-month or first-year discounts that renew at the regular price. On Premium and Pro, Cowork and Code have a weekly limit; US subscribers can buy one-time Copilot Credits for extra use. Business licences can add usage-based charges for some advanced AI features on top of the per-user price.",
+  "pricing_source": "https://www.microsoft.com/en-us/copilot/pricing/individuals",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is Microsoft Copilot free? | Yes. The free Copilot app lets you chat, create images and upload files with a Microsoft account, subject to capacity and usage limits. Paid Microsoft 365 plans raise the limits and add Copilot inside the Office apps.\nWhat is the difference between Microsoft Copilot and Microsoft 365 Copilot? | Microsoft Copilot is the consumer assistant for personal accounts, free or through Microsoft 365 Personal, Family, Premium or Pro. Microsoft 365 Copilot is the business product, licensed per user, that works with an organisation's own email, files and meetings under its admin controls.\nHow much does Microsoft 365 Copilot cost for business? | On Microsoft's US pricing pages, Copilot Business for firms under 300 users is $21 per user per month billed annually, and the enterprise Microsoft 365 Copilot licence is $30 per user per month billed annually. Some advanced features carry extra usage-based charges.\nDo family members get Copilot on a Microsoft 365 Family plan? | No. Microsoft says the AI features belong to the subscription owner only and cannot be shared. Other family members need their own eligible subscription to use them.\nIs Microsoft Copilot the same as GitHub Copilot? | No. GitHub Copilot is a separate product for writing code in editors and on GitHub. Microsoft Copilot is a general assistant for chat, Office documents and work tasks.\nWhich platforms does Microsoft Copilot run on? | Copilot runs on the web and has official apps for Windows, Mac, iOS and Android. Microsoft retired Copilot on Samsung and LG TVs on 1 December 2026.",
+  "seo_title": "Microsoft Copilot Review 2026: Plans, Pricing & Who It's For",
+  "seo_description": "Microsoft Copilot explained: the free app, Microsoft 365 Personal, Family, Premium and Pro plans, and business Copilot at $21 or $30 per user a month.",
+  "sources": [
+    {
+      "title": "Microsoft Copilot plans for individuals (US)",
+      "url": "https://www.microsoft.com/en-us/copilot/pricing/individuals",
+      "used_for": "Free, Personal, Family, Premium and Pro prices, storage, owner-only AI rule, Copilot Credits mention"
+    },
+    {
+      "title": "Compare all Microsoft 365 products (US)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+      "used_for": "Cross-check of consumer prices and AI features per plan; Basic has no AI"
+    },
+    {
+      "title": "Microsoft 365 Copilot pricing for business (US)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+      "used_for": "Copilot Business and Business Standard/Premium with Copilot prices, promo terms, usage-based billing note, Copilot Chat inclusion"
+    },
+    {
+      "title": "Microsoft 365 Copilot pricing (pricing-new, US)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing-new",
+      "used_for": "Cross-check of business prices and plan features (Cowork, agents, LLM choice)"
+    },
+    {
+      "title": "Microsoft 365 Copilot for enterprise (US)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/enterprise",
+      "used_for": "$30/user/month enterprise price, enterprise features, Copilot Chat for Entra users"
+    },
+    {
+      "title": "Introducing Microsoft 365 Copilot Business (Microsoft Tech Community)",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/introducing-microsoft-365-copilot-business-empowering-small-and/ba-p/4469700",
+      "used_for": "Copilot Business launch, fewer-than-300-users scope, Business plan prerequisite"
+    },
+    {
+      "title": "Copilot app updates for personal, work, and school accounts (Microsoft Support)",
+      "url": "https://support.microsoft.com/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+      "used_for": "2026 app merger, retired features and dates, 31 Dec 2026 sign-in deadline, what stays free, platforms"
+    },
+    {
+      "title": "Understand your AI usage and Copilot Credits in Microsoft 365 (Microsoft Support)",
+      "url": "https://support.microsoft.com/microsoft-365-copilot/understand-copilot-credits-microsoft-365",
+      "used_for": "Weekly limits for Cowork and Code on Premium and Pro, US-only Copilot Credits"
+    },
+    {
+      "title": "Microsoft Copilot sign-in page",
+      "url": "https://copilot.com/",
+      "used_for": "Official homepage (copilot.microsoft.com redirects here), app downloads for Windows, Mac, iOS, Android, feature renames"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot (Official Microsoft Blog, 25 Sep 2026)",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
+      "used_for": "Home, Code, Autopilot; Code preview for Premium and Pro; subscription plus usage-based billing"
+    },
+    {
+      "title": "Copilot at Microsoft Ignite (Microsoft Copilot Blog, 17 Nov 2026)",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "used_for": "Work features: OpenAI/Anthropic model choice, Autopilot, Workspaces, Code availability"
+    },
+    {
+      "title": "Microsoft Copilot Blog index",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/",
+      "used_for": "Finding recent 2026 announcements"
+    }
+  ],
+  "notes_for_owner": "1) Copilot Business promo: the US pricing page shows $18/user/month (annual, first year) instead of the regular $21, but the offer ends 31 Dec 2026, so the page lists the regular $21. Re-check after 1 Jan 2027. 2) The Business Standard/Premium with Copilot bundle prices ($23.50 and $32 annual; $28.20 and $38.40 monthly) are shown as listed; it was not clear whether they include the Copilot promo, so re-check them in January 2027. 3) The enterprise Microsoft 365 Copilot licence ($30) needs an eligible Microsoft 365/Office 365 base plan; Microsoft links to a separate eligibility document that was not checked, so no base-plan price is given. 4) copilot.microsoft.com now 301-redirects to copilot.com; official_url uses copilot.com. Change it back if you prefer the brief's URL. 5) The consumer pricing page is inconsistent on Premium's 'agentic AI' (the table says Included, the feature list says Limited usage). Microsoft publishes no numbers for free or paid usage limits, weekly Cowork/Code limits, or the per-credit price of Copilot Credits (only a $400 purchase cap), so none are stated. 6) Weekly Cowork/Code limits apply to Premium and Pro in the US and Canada. Code was 'coming soon'/preview for home users at the time of checking. Personal and Family subscribers lose Cowork (formerly Tasks). 7) The copilot.com page lists renames (Deep Research to Researcher, Tasks to Cowork, Project to Notebook, Study and Learn to Guided Learning). It was not clear which consumer plans include Researcher, so the page does not mention it. 8) The Mico avatar's current status for consumers could not be confirmed on an official page, so it is not mentioned. 9) All prices are US list prices from microsoft.com/en-us; first-month/first-year intro offers (e.g. Personal $6.99 first month / $69.99 first year, Premium $13.99 / $139.99) are left out because they change often."
+}

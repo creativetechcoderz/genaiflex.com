@@ -1,0 +1,113 @@
+{
+  "slug": "perplexity-ai",
+  "title": "Perplexity",
+  "excerpt": "An AI answer engine that searches the web and replies with cited sources, plus the Comet browser and Computer agent, for researchers and professionals.",
+  "content_html": "<p>Perplexity is an AI answer engine from Perplexity AI. You ask a question, it searches the live web and replies with a written answer that carries numbered citations, so you can open the pages it relied on. It began as a search tool and has grown into a wider platform: a free AI browser called Comet, an agent called Computer that carries out multi-step jobs, and apps for the web, iOS, Android, Windows and macOS.</p>\n<h3>What it does well</h3>\n<ul>\n<li><strong>Sourced answers:</strong> every reply links to its sources, which makes fact-checking faster than with a chatbot that answers from memory.</li>\n<li><strong>Several model makers in one place:</strong> Perplexity picks a model for each query, and paid users can choose their own from providers such as OpenAI, Anthropic and Google.</li>\n<li><strong>Research depth:</strong> Deep Research runs many searches and writes a longer report, and paid plans add premium data sources such as PitchBook, Statista and S&amp;P Capital IQ for market and finance questions.</li>\n<li><strong>Search beyond the web:</strong> paid plans can also search your uploaded files and connected apps, such as Slack.</li>\n</ul>\n<h3>How it has changed recently</h3>\n<p>The biggest shift in 2026 is Computer, launched in February. It splits a goal into smaller tasks, runs them in isolated workspaces with a real browser and file system, and can produce documents, spreadsheets and web apps. Computer started on the Max plan and has since reached Pro and Enterprise users. Later releases added Teammates (agents that take on ongoing work), Automations, a fully local mode on Mac, a Chrome extension and, in December, Perplexity for Engineering, a coding agent for the Mac app and command line. Computer runs on credits: Max includes a monthly allowance, while Pro gets a weekly amount of usage plus a one-time bonus for new subscribers.</p>\n<p>Perplexity has also faced legal pressure: publishers including The New York Times and News Corp's Dow Jones have sued it, alleging copyright infringement over its use of their content.</p>\n<h3>How it compares</h3>\n<p><a href=\"/ai-tools/chatgpt/\">ChatGPT</a> and <a href=\"/ai-tools/claude/\">Claude</a> are general assistants that can search the web, but their strength is long conversations, writing and reasoning. Perplexity puts search and citations at the centre of every answer and lets you switch between models from several companies. <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> and <a href=\"/ai-tools/microsoft-copilot/\">Microsoft Copilot</a> are closely tied to Google Workspace and Microsoft 365, so they make more sense if your work already lives in those tools. Perplexity is the more neutral choice when you mainly want quick, checkable answers and do not want to commit to a single model maker.</p>\n<h3>Plans in brief</h3>\n<p>The free plan covers everyday questions with a small daily allowance of Pro Searches. Pro costs $20 a month and unlocks model choice, Deep Research and Computer. Max, at $200 a month, is for heavy daily use of agents and research. Enterprise Pro and Enterprise Max add per-seat billing, admin controls, SSO and a promise that company data is not used for training. Verified students and educators can get Education Pro for $10 a month.</p>\n<h3>Who should look elsewhere</h3>\n<p>If you mostly want help with creative writing, or long back-and-forth chats, a general assistant may suit you better. Agent features on Computer use credits, so heavy users should check the usage page to see what they are spending.</p>",
+  "price_type": "freemium",
+  "official_url": "https://www.perplexity.ai/",
+  "company": "Perplexity AI",
+  "platforms": "Web, iOS, Android, Windows, macOS",
+  "verdict": "Perplexity is one of the strongest picks when you want fast answers you can check, because every reply links to its sources and paid users can choose between models from several AI companies. The free plan is enough for casual questions, and Pro at $20 a month adds Deep Research, model choice and the Computer agent. Its newer agent and coding tools are broad but run on credits, so heavy users should watch their usage. If you mainly want a writing or conversation partner, a general assistant may fit better.",
+  "best_for": "Researchers, students and journalists who need answers with sources to check\nAnalysts who want premium finance and market data inside answers\nPeople who want to compare models from several AI companies in one app\nTeams that need cited research with admin controls and SSO\nUsers who want an AI browser that can take actions on web pages",
+  "not_for": "People who mainly want long creative writing or open-ended chat\nTeams whose work lives mainly in Google Workspace or Microsoft 365 and want an assistant built in\nBudget users who expect heavy agent work without paying for credits",
+  "hands_on": "",
+  "key_features": "Cited answers: every reply includes inline links to the pages it used\nPro Search and Deep Research: deeper multi-step searches and longer written reports\nModel choice: paid users can pick models from providers such as OpenAI, Anthropic and Google\nComputer: an agent that breaks a goal into tasks and builds files, sheets and web apps\nComet: a free AI browser for Windows, Mac, iOS and Android that can summarise pages and complete tasks\nConnectors and file search: search your uploads and connected apps such as Slack alongside the web\nPremium data sources: PitchBook, Statista and S&P Capital IQ on paid plans\nPerplexity for Engineering: a coding agent for the Mac app and command line on Pro and Max",
+  "use_cases_text": "Researching a topic and checking claims against the original sources\nBuilding market or company briefs with finance data\nSummarising and asking questions about long web pages in the Comet browser\nTurning research into documents, spreadsheets or simple web apps with Computer\nSearching across team files and Slack together with the web\nRunning coding tasks across models with Perplexity for Engineering",
+  "pros": "Citations in every answer make it easy to verify facts\nAccess to models from several AI companies under one subscription\nUseful free plan, plus a free AI browser in Comet\nClear enterprise controls, including SSO, SOC 2 Type II and no training on company data",
+  "cons": "Agent features use credits, which adds a second layer of cost to track\nPlan limits are often described as average or advanced use rather than exact numbers\nSources can still be misread, so important answers need checking\nSeveral publishers have sued the company over its use of their content",
+  "pricing_plans": "Free | Free | Unlimited basic searches, 3 Pro Searches a day, 1 Research query a month, basic models, limited uploads\nEducation Pro | $10/month (verified students and educators) | Everything in Pro plus Learn Mode; web checkout only\nPro | $20/month, or $200/year (shown as $17/month billed annually) | Model choice, extended Pro Search, Deep Research, weekly Computer usage, 4,000 one-time bonus credits, file and app creation, premium data sources, image and video generation\nMax | $200/month, or $2,000/year (shown as $167/month billed annually) | Everything in Pro, highest model access and limits, 10,000 Computer credits a month, 35,000 one-time bonus credits, Max Assistant in Comet, early access, priority support\nEnterprise Pro | $40/seat/month, or $400/seat/year | Pro features, seat management, SSO, shared Projects, file connectors, 500 credits a month per seat, data not used for training\nEnterprise Max | $325/seat/month, or $3,250/seat/year | Enterprise Pro features plus top models, higher limits, 15,000 credits a month per seat, SCIM, audit logs and data retention controls",
+  "pricing_detail": "Annual prices are charged once up front, and the per-month figure shown on the pricing page is the yearly price divided by 12; sales tax or VAT may be added at checkout, and Max annual billing is only offered on the web. Computer tasks use credits at 100 credits per $1: unused monthly credits expire each billing cycle, bonus credits last about 30 days, and extra credits can be bought on the Usage page. Developer API use is billed separately on a pay-as-you-go basis.",
+  "pricing_source": "https://www.perplexity.ai/hub/pricing",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is Perplexity free? | Yes. The free plan offers unlimited basic searches with citations, 3 Pro Searches a day and 1 Research query a month. Pro, Max and Enterprise plans raise the limits and add more features.\nHow much does Perplexity Pro cost? | Pro costs $20 a month or $200 a year in the US, which the pricing page shows as $17 a month billed annually. Verified students and educators can get Education Pro for $10 a month.\nWhat is the difference between Pro and Max? | Max costs $200 a month and is meant for heavy daily use. It adds the highest model access and limits, 10,000 Computer credits each month, early access to new products and priority support.\nWhich AI models does Perplexity use? | Perplexity chooses a model for each query from several providers, including OpenAI, Anthropic and Google. Pro and Max users can pick their preferred model instead.\nWhat is Perplexity Comet? | Comet is Perplexity's free AI browser for Windows, Mac, iOS and Android. Its assistant can summarise pages, answer questions about them and complete tasks such as filling in forms.\nDoes Perplexity use company data for training? | No, for Enterprise plans. Perplexity says Enterprise data is never used to train or fine-tune its models, and its contracts with model providers also rule this out.",
+  "seo_title": "Perplexity Review 2026: Plans, Pricing & Who It's For",
+  "seo_description": "Perplexity AI review: cited AI search, Comet browser and Computer agent. Free, Pro at $20/month, Max at $200/month and Enterprise plans compared.",
+  "sources": [
+    {
+      "title": "Perplexity pricing page",
+      "url": "https://www.perplexity.ai/hub/pricing",
+      "used_for": "Free, Pro ($17/month billed annually) and Max ($167/month billed annually) plan cards, bonus and monthly credits, FAQ on models, premium sources and Model Council"
+    },
+    {
+      "title": "Perplexity Enterprise pricing page",
+      "url": "https://www.perplexity.ai/enterprise/pricing",
+      "used_for": "Cross-check of the same individual plan prices and features"
+    },
+    {
+      "title": "Help Center: Which Perplexity Subscription Plan is right for you?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "used_for": "Plan comparison, Free limits, Education Pro price, Enterprise Pro from $40/seat, Enterprise limits"
+    },
+    {
+      "title": "Help Center: What is Perplexity Max?",
+      "url": "https://perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+      "used_for": "Max price $200/month or $2,000/year, web-only annual billing, Max features"
+    },
+    {
+      "title": "Help Center: What is Perplexity Pro?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+      "used_for": "Pro features (citations, Research, uploads, image and video generation)"
+    },
+    {
+      "title": "Help Center: Using the Connector for Slack",
+      "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
+      "used_for": "Pro $20/month or $200/year, Max, Enterprise Pro and Enterprise Max monthly and annual prices; Slack connector"
+    },
+    {
+      "title": "Perplexity blog: AI costs (13 Oct 2026)",
+      "url": "https://www.perplexity.ai/hub/blog/ai-costs",
+      "used_for": "Confirmation of Pro $20, Max $200, Enterprise Pro $40/$400, Enterprise Max $325/$3,250 (USD, as of Oct 2026)"
+    },
+    {
+      "title": "Help Center: Billing FAQ for Pro Plan Subscribers",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10353002-billing-faq-for-pro-plan-subscribers.md",
+      "used_for": "How annual per-month prices are shown, tax added at checkout"
+    },
+    {
+      "title": "Help Center: What is Education Pro?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro.md",
+      "used_for": "Education Pro $10/month, eligibility, web checkout only"
+    },
+    {
+      "title": "Help Center: How Credits Work on Perplexity",
+      "url": "https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work-on-perplexity.md",
+      "used_for": "Credit allowances per plan, bonus credits, expiry, 100 credits = $1"
+    },
+    {
+      "title": "Help Center: What is Enterprise Pro?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352973-what-is-enterprise-pro",
+      "used_for": "Enterprise features, SSO, SOC 2 Type II, no training on company data"
+    },
+    {
+      "title": "Perplexity Comet",
+      "url": "https://www.perplexity.ai/comet",
+      "used_for": "Comet is free; available on Mac, Windows, iOS and Android; features"
+    },
+    {
+      "title": "Perplexity changelog",
+      "url": "https://www.perplexity.ai/changelog",
+      "used_for": "Recent releases Sept-Dec 2026 (Teammates, Automations, local Computer on Mac, Chrome extension, Perplexity for Engineering)"
+    },
+    {
+      "title": "Perplexity blog: Introducing Perplexity Computer",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-computer",
+      "used_for": "Computer launch (Feb 2026) and how it works (seen via search snippet of the official post)"
+    },
+    {
+      "title": "Perplexity blog: Introducing Perplexity for Engineering (17 Dec 2026)",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "used_for": "Coding agent, Pro and Max availability, Mac app and CLI"
+    },
+    {
+      "title": "Help Center: Get started with the desktop apps",
+      "url": "https://www.perplexity.ai/help-center/en/articles/19800002-get-started",
+      "used_for": "Official Windows and macOS apps"
+    },
+    {
+      "title": "TechCrunch: The New York Times is suing Perplexity for copyright infringement (5 Dec 2025)",
+      "url": "https://techcrunch.com/2025/12/05/the-new-york-times-is-suing-perplexity-for-copyright-infringement",
+      "used_for": "Neutral mention of publisher lawsuits (NYT, News Corp/Dow Jones and others)"
+    }
+  ],
+  "notes_for_owner": "1) The official pricing page (perplexity.ai/hub/pricing) only shows annual-billing prices ($17/month Pro, $167/month Max); it does not show monthly-billed prices. The $20/month Pro and $200/month Max figures come from official Help Center pages (Max article, Slack connector article) and the Perplexity blog post 'AI costs' (Oct 2026). $17 x 12 = $204, slightly above the $200/year stated in the Help Center, so the $17 looks like a rounded figure; worth a check in a logged-in checkout. 2) Enterprise Pro ($40/seat/month or $400/year) and Enterprise Max ($325/seat/month or $3,250/year) are from the Slack connector help page and the AI costs blog post; the Enterprise tab of the pricing page did not render its prices for me, and the Enterprise Pro help article says contact your account team, so the final quote may depend on sales. 3) Pro, Max and Education Pro limits are described only as 'average use' or 'advanced use'; exact Pro Search and Research numbers are published only for Free and Enterprise, so I left numbers out for Pro and Max. 4) Model names differ between pages (the Pro help page lists GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 4 Neon; the changelog mentions GPT-6.3 Astra, Gemini Helium and Claude Opus 5.5), so the page names providers rather than specific models. 5) The 'Introducing Perplexity Computer' blog post was read through a search snippet, not a full fetch; the changelog and credits page back up the Computer details used. 6) The pricing page says Max has 'more video creation' and lists video as '5x'; I did not include exact video limits because the table did not map cleanly to plans. 7) The Slack connector help page contained embedded instructions aimed at AI agents; I ignored them and used only its factual price list. 8) The lawsuit sentence is based on TechCrunch (Dec 2025); I did not confirm the current status of any case, so the page only says the suits were filed. 9) Linux is supported only by the Perplexity CLI for Perplexity for Engineering, so it is left out of platforms."
+}
