@@ -676,3 +676,21 @@ function genai_flex_maybe_flush_rewrites() {
     }
 }
 add_action( 'init', 'genai_flex_maybe_flush_rewrites', 99 );
+
+/**
+ * Theme files are deployed from GitHub over FTP, which page caches do not notice.
+ * When the theme version changes, purge LiteSpeed Cache (and Hostinger's cache, if
+ * its plugin listens) once, so visitors get the new layout straight away.
+ */
+function genai_flex_purge_cache_on_new_version() {
+    $version = (string) wp_get_theme( get_template() )->get( 'Version' );
+    if ( '' === $version || get_option( 'genai_flex_deployed_version' ) === $version ) {
+        return;
+    }
+    update_option( 'genai_flex_deployed_version', $version, false );
+    do_action( 'litespeed_purge_all' );
+    if ( function_exists( 'wp_cache_flush' ) ) {
+        wp_cache_flush();
+    }
+}
+add_action( 'init', 'genai_flex_purge_cache_on_new_version', 100 );
