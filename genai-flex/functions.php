@@ -2,6 +2,7 @@
 // v1.1: AI News section and tool fields.
 require_once get_template_directory() . '/inc/fields.php';
 require_once get_template_directory() . '/inc/news.php';
+require_once get_template_directory() . '/inc/rest-auth.php';
 
 // Theme setup
 function genai_flex_theme_setup() {

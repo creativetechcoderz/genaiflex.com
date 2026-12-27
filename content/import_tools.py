@@ -56,6 +56,8 @@ class Api:
         data = json.dumps(body).encode("utf-8") if body is not None else None
         req = urllib.request.Request(self.base + path, data=data, method=method, headers={
             "Authorization": "Basic " + self.auth,
+            # Hostinger strips Authorization; theme v1.1.3+ reads this copy instead.
+            "X-GAF-Authorization": "Basic " + self.auth,
             "Content-Type": "application/json",
             "User-Agent": "genaiflex-content-import",
         })
@@ -95,7 +97,7 @@ def main():
         try:
             found = api.call("GET", f"/ai_tool?slug={slug}&context=edit&status=publish,draft,pending,private")
         except urllib.error.HTTPError as err:
-            sys.exit(f"Could not read tools ({err.code}). Check the Application Password and that theme v1.1.1 is live.")
+            sys.exit(f"Could not read tools ({err.code}). Check the Application Password and that theme v1.1.3+ is live.")
 
         if len(found) > 1:
             print(f"{slug}: {len(found)} posts share this slug; skipped")
