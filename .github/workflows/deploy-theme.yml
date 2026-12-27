@@ -64,7 +64,7 @@ jobs:
             set net:timeout 20;
             set net:max-retries 2;
             open -u '$user' --env-password 'ftp://$host';
-            cd '$dir' || cd '/$alt' || exit 1;
+            pwd; cd '$dir' || cd '/$alt' || cd '/public_html/$alt' || (cls -1 /; cls -1 /public_html; cls -1 /public_html/wp-content/themes; exit 1);
             mirror --reverse --only-newer --no-perms --verbose=1 genai-flex/ ./;
           "
 
