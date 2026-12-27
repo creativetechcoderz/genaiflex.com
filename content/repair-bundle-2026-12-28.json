@@ -1,0 +1,48 @@
+{
+ "generated": "2026-12-28",
+ "note": "Repair for midjourney and notion-ai, emptied by a text-fix entry read by an older importer. Needs theme v1.2.0 (restore_backup). Run Preview first: the restore lines must say 'would restore ... about N words'. The text-fix lines will say 0 found in Preview because the text is only back after the restore; that is expected.",
+ "tools": [
+  {
+   "slug": "midjourney",
+   "restore_backup": true
+  },
+  {
+   "slug": "notion-ai",
+   "restore_backup": true
+  },
+  {
+   "slug": "midjourney",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+   "pricing_plans": "Basic | $10/month; $8/month billed yearly | 3.3 Fast GPU hours a month; no Relax mode\nStandard | $30/month; $24/month billed yearly | 15 Fast hours a month, unlimited Relax image generation\nPro | $60/month; $48/month billed yearly | 30 Fast hours a month, unlimited Relax image generation\nMega | $120/month; $96/month billed yearly | 60 Fast hours a month, unlimited Relax image generation",
+   "pricing_detail": "Midjourney has no free plan. Yearly billing saves 20%."
+  },
+  {
+   "slug": "notion-ai",
+   "pricing_only": true,
+   "pricing_checked": "2026-12-28",
+   "pricing_source": "https://www.notion.com/pricing",
+   "pricing_plans": "Free | Free | Basic workspace; Notion AI as a limited trial only\nPlus | From $10/seat/month | More storage and page history; Notion AI as a limited trial only\nBusiness | From $20/seat/month | Notion AI included: 1,500 Standard and 500 Select AI credits per seat a month, Notion Agent, SAML SSO\nEnterprise | Contact sales | Notion AI plus Enterprise Search, SCIM, zero data retention with AI providers",
+   "pricing_detail": "Notion AI is not sold on its own: it comes with the Business and Enterprise plans. Paying yearly saves up to 20%."
+  },
+  {
+   "slug": "midjourney",
+   "replace_text": [
+    [
+     "This listing is marked as paid. Check the official website for current subscription plans, limits and terms.",
+     "Midjourney has no free plan; the pricing table below lists current plans and prices."
+    ]
+   ]
+  },
+  {
+   "slug": "notion-ai",
+   "replace_text": [
+    [
+     "AI availability and plan inclusion can change. Check the official Notion website for current pricing, usage limits, and data controls.",
+     "Notion AI is included with the Business and Enterprise plans; the pricing table below lists current prices. Check Notion's site for usage limits and data controls."
+    ]
+   ]
+  }
+ ]
+}

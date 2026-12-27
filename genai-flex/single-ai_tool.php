@@ -51,7 +51,8 @@ if ( have_posts() ) :
 
     // FAQs: the editor's own, or two standard questions built from the fields.
     if ( ! $faq_pairs ) {
-        $who = $best_for ? rtrim( implode( '. ', array_map( function ( $l ) { return rtrim( $l, '.' ); }, $best_for ) ) ) . '.' : wp_strip_all_tags( $summary );
+        // Only from the "Best for" field: repeating the summary as an FAQ answer adds nothing.
+        $who = $best_for ? rtrim( implode( '. ', array_map( function ( $l ) { return rtrim( $l, '.' ); }, $best_for ) ) ) . '.' : '';
         if ( 'free' === $price_type ) {
             $is_free = 'Yes. ' . $title . ' is free to use.';
         } elseif ( 'freemium' === $price_type ) {
@@ -71,7 +72,10 @@ if ( have_posts() ) :
         ] ) );
     }
 
-    $related_news = genai_flex_news_for_tool( get_post_field( 'post_name', $id ), 3 );
+    $related_news   = genai_flex_news_for_tool( get_post_field( 'post_name', $id ), 3 );
+    $related_guides = genai_flex_guides_for_tool( $id, 3 );
+    $author_id      = (int) get_post_field( 'post_author', $id );
+    $author_bio     = $author_id ? trim( (string) get_the_author_meta( 'description', $author_id ) ) : '';
     ?>
     <article <?php post_class( 'single-tool' ); ?>>
       <header class="single-tool-header">
@@ -103,6 +107,10 @@ if ( have_posts() ) :
           <?php endif; ?>
 
           <p class="single-tool-disclaimer">
+            <?php if ( $author_bio ) : ?>
+              By <a href="<?php echo esc_url( get_author_posts_url( $author_id ) ); ?>" rel="author"><?php echo esc_html( get_the_author_meta( 'display_name', $author_id ) ); ?></a>.
+            <?php endif; ?>
+            Updated <time datetime="<?php echo esc_attr( get_the_modified_date( 'c' ) ); ?>"><?php echo esc_html( get_the_modified_date( 'F j, Y' ) ); ?></time>.
             <?php if ( $checked_label ) : ?>
               Pricing checked <time datetime="<?php echo esc_attr( $pricing_checked ); ?>"><?php echo esc_html( $checked_label ); ?></time>.
             <?php endif; ?>
@@ -274,6 +282,17 @@ if ( have_posts() ) :
             </ul>
           </section>
 
+          <?php if ( $related_guides ) : ?>
+            <section class="gaf-tool-guides">
+              <h2>Guides That Mention <?php echo esc_html( $title ); ?></h2>
+              <ul class="similar-tools">
+                <?php foreach ( $related_guides as $guide ) : ?>
+                  <li><a href="<?php echo esc_url( get_permalink( $guide ) ); ?>"><?php echo esc_html( get_the_title( $guide ) ); ?></a></li>
+                <?php endforeach; ?>
+              </ul>
+            </section>
+          <?php endif; ?>
+
           <?php if ( $related_news ) : ?>
             <section class="gaf-tool-news">
               <h2><?php echo esc_html( $title ); ?> News</h2>
@@ -294,8 +313,8 @@ if ( have_posts() ) :
       $tool_schema = [
           '@context'            => 'https://schema.org',
           '@type'               => 'SoftwareApplication',
-          'name'                => $title,
-          'description'         => wp_strip_all_tags( $summary ),
+          'name'                => genai_flex_plain_text( $title ),
+          'description'         => genai_flex_plain_text( $summary ),
           'applicationCategory' => genai_flex_application_category( $cats ),
           'operatingSystem'     => $platforms ?: 'Web',
           'url'                 => $official_url ?: get_permalink(),
@@ -321,8 +340,8 @@ if ( have_posts() ) :
               'mainEntity' => array_map( function ( $pair ) {
                   return [
                       '@type'          => 'Question',
-                      'name'           => $pair['q'],
-                      'acceptedAnswer' => [ '@type' => 'Answer', 'text' => $pair['a'] ],
+                      'name'           => genai_flex_plain_text( $pair['q'] ),
+                      'acceptedAnswer' => [ '@type' => 'Answer', 'text' => genai_flex_plain_text( $pair['a'] ) ],
                   ];
               }, $faq_pairs ),
           ];

@@ -51,7 +51,7 @@ $archive_description = get_the_archive_description();
         <h2>No posts found</h2>
         <p>Try the search or browse the latest AI tools and guides.</p>
         <?php get_search_form(); ?>
-        <p><a class="btn btn-primary" href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse AI Tools</a></p>
+        <p><a class="btn btn-primary" href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse AI Tools</a></p>
       </div>
     <?php endif; ?>
   </div>

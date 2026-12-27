@@ -48,7 +48,7 @@ global $wp_query;
       <div class="search-no-results">
         <h2>No articles published yet</h2>
         <p>Explore the AI tools directory while new guides are prepared.</p>
-        <p><a class="btn btn-primary" href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse AI Tools</a></p>
+        <p><a class="btn btn-primary" href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse AI Tools</a></p>
       </div>
     <?php endif; ?>
   </div>

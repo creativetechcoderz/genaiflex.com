@@ -25,6 +25,19 @@ get_header();
             </div>
           <?php endif; ?>
           <?php the_content(); ?>
+
+          <?php $gaf_guide_tools = genai_flex_tools_in_text( get_post_field( 'post_content', get_the_ID() ), 12 ); ?>
+          <?php if ( $gaf_guide_tools ) : ?>
+            <section class="gaf-guide-tools" aria-labelledby="gaf-guide-tools-title">
+              <h2 id="gaf-guide-tools-title">AI Tools in This Guide</h2>
+              <p>Plans, USD prices and who each tool suits, in the Gen AI Flex directory:</p>
+              <ul>
+                <?php foreach ( $gaf_guide_tools as $gaf_tool ) : ?>
+                  <li><a href="<?php echo esc_url( get_permalink( $gaf_tool ) ); ?>"><?php echo esc_html( genai_flex_plain_text( get_the_title( $gaf_tool ) ) ); ?></a></li>
+                <?php endforeach; ?>
+              </ul>
+            </section>
+          <?php endif; ?>
         </div>
 
         <footer class="single-post-footer">

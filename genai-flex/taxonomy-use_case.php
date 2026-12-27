@@ -8,7 +8,7 @@ get_header();
 <section class="section taxonomy-archive">
   <div class="container">
     <header class="section-header">
-      <h1><?php single_term_title(); ?></h1>
+      <h1><?php echo esc_html( genai_flex_term_heading() ); ?></h1>
       <?php
       $term_description = term_description();
       if ( $term_description ) :

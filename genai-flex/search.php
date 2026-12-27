@@ -54,7 +54,7 @@ global $wp_query;
           <h2>No matching results found</h2>
           <p>Try a shorter search or choose a category from the AI tools directory.</p>
           <?php get_search_form(); ?>
-          <p><a class="btn btn-primary" href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse All AI Tools</a></p>
+          <p><a class="btn btn-primary" href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse All AI Tools</a></p>
         </div>
       <?php endif; ?>
     </div>

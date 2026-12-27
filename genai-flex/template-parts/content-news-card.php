@@ -16,7 +16,7 @@ $lead   = ! empty( $args['lead'] );
     <?php if ( $topic ) : ?><span class="gaf-news-topic"><?php echo esc_html( $topic->name ); ?></span><?php endif; ?>
     <time datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>"><?php echo esc_html( get_the_date( 'M j, Y' ) ); ?></time>
   </div>
-  <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3>
+  <h2 class="gaf-news-card-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
   <p><?php echo esc_html( wp_trim_words( get_the_excerpt(), $lead ? 45 : 26 ) ); ?></p>
   <?php if ( $lead ) : ?>
     <a class="gaf-news-read" href="<?php the_permalink(); ?>">Read the story &rarr;</a>

@@ -165,6 +165,14 @@ function genai_flex_news_was_updated( $post = null ) {
     return $post && ( strtotime( $post->post_modified_gmt ) - strtotime( $post->post_date_gmt ) ) > HOUR_IN_SECONDS;
 }
 
+/**
+ * Text for JSON-LD and XML: tags removed and HTML entities turned back into characters, so
+ * "Safety &amp; Security" or a curly apostrophe (&#8217;) is not shown literally by search engines.
+ */
+function genai_flex_plain_text( $text ) {
+    return trim( html_entity_decode( wp_strip_all_tags( (string) $text ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+}
+
 /** Organization logo used by the schema below. */
 function genai_flex_logo_url() {
     $custom_logo = get_theme_mod( 'custom_logo' );
@@ -191,8 +199,8 @@ function genai_flex_news_schema() {
     $schema = [
         '@context'         => 'https://schema.org',
         '@type'            => 'NewsArticle',
-        'headline'         => wp_strip_all_tags( get_the_title( $post ) ),
-        'description'      => wp_strip_all_tags( get_the_excerpt( $post ) ),
+        'headline'         => genai_flex_plain_text( get_the_title( $post ) ),
+        'description'      => genai_flex_plain_text( get_the_excerpt( $post ) ),
         'datePublished'    => get_post_time( 'c', true, $post ),
         'dateModified'     => get_post_modified_time( 'c', true, $post ),
         'mainEntityOfPage' => get_permalink( $post ),
@@ -218,7 +226,7 @@ function genai_flex_news_schema() {
     }
     $topics = get_the_terms( $post, 'news_topic' );
     if ( $topics && ! is_wp_error( $topics ) ) {
-        $schema['articleSection'] = $topics[0]->name;
+        $schema['articleSection'] = genai_flex_plain_text( $topics[0]->name );
     }
     $sources = genai_flex_news_sources( $post->ID );
     if ( $sources ) {
@@ -286,7 +294,7 @@ function genai_flex_render_news_sitemap() {
         echo "    <news:news>\n";
         echo "      <news:publication><news:name>Gen AI Flex</news:name><news:language>en</news:language></news:publication>\n";
         echo '      <news:publication_date>' . esc_html( get_post_time( 'c', true, $story ) ) . "</news:publication_date>\n";
-        echo '      <news:title>' . esc_html( wp_strip_all_tags( get_the_title( $story ) ) ) . "</news:title>\n";
+        echo '      <news:title>' . esc_xml( genai_flex_plain_text( get_the_title( $story ) ) ) . "</news:title>\n";
         echo "    </news:news>\n";
         echo "  </url>\n";
     }

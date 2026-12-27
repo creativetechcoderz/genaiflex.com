@@ -21,13 +21,13 @@
             </a>
             <p class="gaf-footer-tagline">Practical AI tools for real work.</p>
             <p>Discover and compare AI tools for writing, marketing, design, video, coding, research, productivity and business workflows.</p>
-            <a class="gaf-footer-explore-link" href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Explore the directory <span aria-hidden="true">→</span></a>
+            <a class="gaf-footer-explore-link" href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Explore the directory <span aria-hidden="true">→</span></a>
         </div>
 
         <nav class="footer-col gaf-footer-nav" aria-label="Explore Gen AI Flex">
             <h3>Explore</h3>
             <ul class="footer-links">
-                <li><a href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse AI Tools</a></li>
+                <li><a href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse AI Tools</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/compare/' ) ); ?>">Compare AI Tools</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/news/' ) ); ?>">AI News</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>">Latest Guides</a></li>
@@ -39,7 +39,7 @@
             <h3>For AI Creators</h3>
             <ul class="footer-links">
                 <li><a href="<?php echo esc_url( home_url( '/compare/tools/submit-tool/' ) ); ?>">Submit a Tool</a></li>
-                <li><a href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse Categories</a></li>
+                <li><a href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse Categories</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/faqs/' ) ); ?>">FAQs</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Contact Us</a></li>
             </ul>

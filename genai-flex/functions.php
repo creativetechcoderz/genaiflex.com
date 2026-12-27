@@ -2,6 +2,9 @@
 // v1.1: AI News section and tool fields.
 require_once get_template_directory() . '/inc/fields.php';
 require_once get_template_directory() . '/inc/news.php';
+require_once get_template_directory() . '/inc/seo.php';
+require_once get_template_directory() . '/inc/site-tweaks.php';
+require_once get_template_directory() . '/inc/maintenance.php';
 require_once get_template_directory() . '/inc/rest-auth.php';
 require_once get_template_directory() . '/inc/importer.php';
 
@@ -47,6 +50,13 @@ function genai_flex_assets() {
         get_template_directory_uri() . '/assets/css/gaf-v11.css',
         [ 'genai-flex-stitch-inner-pages' ],
         (string) filemtime( get_template_directory() . '/assets/css/gaf-v11.css' )
+    );
+
+    wp_enqueue_style(
+        'genai-flex-design',
+        get_template_directory_uri() . '/assets/css/gaf-design.css',
+        [ 'genai-flex-v11' ],
+        (string) filemtime( get_template_directory() . '/assets/css/gaf-design.css' )
     );
 
     wp_enqueue_script(
@@ -201,7 +211,7 @@ function genai_flex_site_schema() {
  */
 add_filter( 'aioseo_description', function ( $description ) {
     if ( is_post_type_archive( 'ai_tool' ) && '' === trim( (string) $description ) ) {
-        return 'Explore and compare AI tools for writing, coding, research, marketing, image creation, video and productivity. Review features, use cases and pricing before choosing a tool.';
+        return 'Compare AI tools for writing, coding, research, images, video and productivity. See USD plans and prices, key features and who each tool suits.';
     }
 
     return $description;

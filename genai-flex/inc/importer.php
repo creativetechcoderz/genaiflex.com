@@ -64,6 +64,12 @@ function genai_flex_import_page() {
 
 /** Import one tool; returns a one-line HTML report. */
 function genai_flex_import_one( array $tool, $dry ) {
+    if ( ! empty( $tool['restore_backup'] ) ) {
+        return genai_flex_import_restore_backup( $tool, $dry );
+    }
+    if ( ! empty( $tool['seo_only'] ) ) {
+        return genai_flex_import_seo_only( $tool, $dry );
+    }
     if ( ! empty( $tool['pricing_only'] ) ) {
         return genai_flex_import_pricing( $tool, $dry );
     }
@@ -76,6 +82,11 @@ function genai_flex_import_one( array $tool, $dry ) {
     $slug = sanitize_title( $tool['slug'] ?? '' );
     if ( ! $slug || empty( $tool['title'] ) ) {
         return 'Skipped an entry without slug or title.';
+    }
+    // A full update replaces the text and every field. Without page text it would empty the page
+    // (this is what happened to a text-fix entry read by an older importer), so refuse it.
+    if ( '' === trim( (string) ( $tool['content_html'] ?? '' ) ) ) {
+        return esc_html( $slug ) . ': no page text in this entry, so nothing was changed. For a small fix use "replace_text", "pricing_only" or "seo_only".';
     }
     $existing = get_posts( [
         'post_type'      => 'ai_tool',
@@ -270,6 +281,105 @@ function genai_flex_import_replace_text( array $tool, $dry ) {
         return esc_html( $slug ) . ': failed (' . esc_html( $result->get_error_message() ) . ').';
     }
     return esc_html( $slug ) . ": fixed {$done} sentence(s)" . $note . ' — <a href="' . esc_url( get_permalink( $result ) ) . '">view</a>.';
+}
+
+/**
+ * Undo a bad import ("restore_backup": true): puts back the newest saved copy of a tool that
+ * still had page text (title, excerpt, text and all fields) from "_gaf_import_backup".
+ * The current state is backed up first, so a restore can itself be undone.
+ */
+function genai_flex_import_restore_backup( array $tool, $dry ) {
+    $slug  = sanitize_title( $tool['slug'] ?? '' );
+    $found = $slug ? get_posts( [ 'post_type' => 'ai_tool', 'name' => $slug, 'post_status' => [ 'publish', 'draft', 'pending', 'private' ], 'posts_per_page' => 2 ] ) : [];
+    if ( 1 !== count( $found ) ) {
+        return esc_html( $slug ?: '(no slug)' ) . ': tool not found; nothing restored.';
+    }
+    $post    = $found[0];
+    $backups = get_post_meta( $post->ID, '_gaf_import_backup', false );
+    $chosen  = null;
+    foreach ( array_reverse( (array) $backups ) as $raw ) {
+        $copy = json_decode( (string) $raw, true );
+        if ( is_array( $copy ) && ! empty( $copy['title'] ) && '' !== trim( (string) ( $copy['content'] ?? '' ) ) && 'text fix' !== strtolower( trim( (string) $copy['title'] ) ) ) {
+            $chosen = $copy;
+            break;
+        }
+    }
+    $link = '<a href="' . esc_url( get_permalink( $post ) ) . '">' . esc_html( get_the_title( $post ) ) . '</a>';
+    if ( ! $chosen ) {
+        return esc_html( $slug ) . ': no saved copy with page text was found for ' . $link . '; nothing restored.';
+    }
+    $words = str_word_count( wp_strip_all_tags( (string) $chosen['content'] ) );
+    if ( $dry ) {
+        return esc_html( $slug ) . ': would restore ' . $link . ' to the copy saved ' . esc_html( $chosen['saved'] ?? '' ) . ' (title "' . esc_html( $chosen['title'] ) . '", about ' . (int) $words . ' words of text, ' . count( array_filter( (array) ( $chosen['meta'] ?? [] ) ) ) . ' filled fields).';
+    }
+    $keys   = array_merge( genai_flex_import_meta_fields(), [ 'gaf_seo_title', 'gaf_seo_description' ] );
+    $backup = [ 'saved' => current_time( 'mysql' ), 'title' => $post->post_title, 'excerpt' => $post->post_excerpt, 'content' => $post->post_content, 'meta' => [] ];
+    foreach ( $keys as $key ) {
+        $backup['meta'][ $key ] = get_post_meta( $post->ID, $key, true );
+    }
+    add_post_meta( $post->ID, '_gaf_import_backup', wp_slash( wp_json_encode( $backup ) ) );
+    $result = wp_update_post( wp_slash( [
+        'ID'           => $post->ID,
+        'post_title'   => (string) $chosen['title'],
+        'post_excerpt' => (string) ( $chosen['excerpt'] ?? '' ),
+        'post_content' => (string) $chosen['content'],
+    ] ), true );
+    if ( is_wp_error( $result ) ) {
+        return esc_html( $slug ) . ': failed (' . esc_html( $result->get_error_message() ) . ').';
+    }
+    foreach ( $keys as $key ) {
+        if ( ! array_key_exists( $key, (array) ( $chosen['meta'] ?? [] ) ) ) {
+            continue;
+        }
+        $value = (string) $chosen['meta'][ $key ];
+        '' === $value ? delete_post_meta( $post->ID, $key ) : update_post_meta( $post->ID, $key, wp_slash( $value ) );
+    }
+    clean_post_cache( $post->ID );
+    return esc_html( $slug ) . ': restored to the copy saved ' . esc_html( $chosen['saved'] ?? '' ) . ' — <a href="' . esc_url( get_permalink( $post ) ) . '">view</a>. Upload the price and text fixes for this tool again afterwards.';
+}
+
+/**
+ * Search title and description only ("seo_only": true, optional "type": "ai_tool" or "ai_news"):
+ * sets gaf_seo_title / gaf_seo_description and nothing else. Old values are backed up first.
+ * An empty or missing value leaves that field as it is.
+ */
+function genai_flex_import_seo_only( array $item, $dry ) {
+    $slug      = sanitize_title( $item['slug'] ?? '' );
+    $post_type = ( isset( $item['type'] ) && 'ai_news' === $item['type'] ) ? 'ai_news' : 'ai_tool';
+    $found     = $slug ? get_posts( [ 'post_type' => $post_type, 'name' => $slug, 'post_status' => [ 'publish', 'draft', 'pending', 'private', 'future' ], 'posts_per_page' => 2 ] ) : [];
+    if ( 1 !== count( $found ) ) {
+        return esc_html( $slug ?: '(no slug)' ) . ': not found; search title and description skipped.';
+    }
+    $post = $found[0];
+    $new  = [];
+    foreach ( [ 'seo_title' => 'gaf_seo_title', 'seo_description' => 'gaf_seo_description' ] as $in => $key ) {
+        $value = sanitize_text_field( (string) ( $item[ $in ] ?? '' ) );
+        if ( '' !== $value ) {
+            $new[ $key ] = $value;
+        }
+    }
+    $link = '<a href="' . esc_url( get_permalink( $post ) ) . '">' . esc_html( get_the_title( $post ) ) . '</a>';
+    if ( ! $new ) {
+        return esc_html( $slug ) . ': no search title or description given; nothing to do.';
+    }
+    if ( $dry ) {
+        $parts = [];
+        foreach ( $new as $key => $value ) {
+            $old     = (string) get_post_meta( $post->ID, $key, true );
+            $parts[] = ( 'gaf_seo_title' === $key ? 'title' : 'description' ) . ' "' . esc_html( $old ?: '(AIOSEO default)' ) . '" → "' . esc_html( $value ) . '" (' . strlen( $value ) . ' characters)';
+        }
+        return esc_html( $slug ) . ': would set on ' . $link . ': ' . implode( '; ', $parts ) . '.';
+    }
+    $backup = [ 'saved' => current_time( 'mysql' ), 'seo_only' => true, 'meta' => [] ];
+    foreach ( array_keys( $new ) as $key ) {
+        $backup['meta'][ $key ] = get_post_meta( $post->ID, $key, true );
+    }
+    add_post_meta( $post->ID, '_gaf_import_backup', wp_slash( wp_json_encode( $backup ) ) );
+    foreach ( $new as $key => $value ) {
+        update_post_meta( $post->ID, $key, wp_slash( $value ) );
+    }
+    clean_post_cache( $post->ID );
+    return esc_html( $slug ) . ': search title and description updated on ' . $link . '.';
 }
 
 /* ---------------------------------------------------------------------------

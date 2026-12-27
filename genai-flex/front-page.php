@@ -27,7 +27,7 @@ $more_tools = new WP_Query(['post_type' => 'ai_tool', 'post_status' => 'publish'
 $posts_page_id = (int) get_option('page_for_posts');
 $blog_url = $posts_page_id ? get_permalink($posts_page_id) : home_url('/blog/');
 $tools_url = get_post_type_archive_link('ai_tool');
-if (!$tools_url) $tools_url = home_url('/compare/tools/');
+if (!$tools_url) $tools_url = genai_flex_tools_url();
 $icon_map = ['Writing'=>'✍️','Content'=>'✍️','Image'=>'🖼️','Video'=>'🎬','Coding'=>'💻','Development'=>'💻','Marketing'=>'📈','Productivity'=>'⚡','Audio'=>'🎵','Chatbot'=>'🤖','Assistant'=>'🤖','Design'=>'🎨','Research'=>'🔬','Data'=>'📊','Business'=>'💼'];
 ?>
 <div class="stitch-home">
@@ -63,7 +63,7 @@ $icon_map = ['Writing'=>'✍️','Content'=>'✍️','Image'=>'🖼️','Video'=
   <section class="stitch-section"><div class="stitch-wrap stitch-about-grid">
     <article class="stitch-info-card"><span class="stitch-kicker">ABOUT GEN AI FLEX</span><h2>A Practical AI Tools Directory</h2><p>Discover and compare AI software for real tasks. Gen AI Flex helps creators, marketers, businesses, developers and everyday users explore tools by category, use case and pricing information.</p>
       <ul class="stitch-checks"><li>Discover tools by category</li><li>Compare use cases and features</li><li>Explore free and paid options</li><li>Find practical AI workflows</li></ul>
-      <a class="stitch-text-link" href="<?php echo esc_url(home_url('/about/')); ?>">Learn more about Gen AI Flex →</a>
+      <a class="stitch-text-link" href="<?php echo esc_url(home_url('/about-us/')); ?>">Learn more about Gen AI Flex →</a>
     </article>
     <article class="stitch-info-card stitch-info-tint"><span class="stitch-kicker">EXPLORE SMARTER</span><h2>Find the Right Tool for the Job</h2><p>Start with the task you want to accomplish. Compare the tools that fit your workflow, budget, and required features before signing up.</p>
       <div class="stitch-mini-grid"><div><b>01 · Task first</b><span>Start with your real work need.</span></div><div><b>02 · Compare clearly</b><span>Check features, pricing and limits.</span></div></div>

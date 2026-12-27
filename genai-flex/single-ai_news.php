@@ -124,7 +124,7 @@ if ( have_posts() ) :
             <a class="gaf-side-link" href="<?php echo esc_url( get_post_type_archive_link( 'ai_news' ) ); ?>">All AI news &rarr;</a>
           </section>
 
-          <?php $gaf_topics = get_terms( [ 'taxonomy' => 'news_topic', 'hide_empty' => false ] ); ?>
+          <?php $gaf_topics = get_terms( [ 'taxonomy' => 'news_topic', 'hide_empty' => true ] ); ?>
           <?php if ( $gaf_topics && ! is_wp_error( $gaf_topics ) ) : ?>
             <section class="gaf-side-box" aria-labelledby="gaf-topics-title">
               <h2 id="gaf-topics-title">Topics</h2>

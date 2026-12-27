@@ -10,7 +10,7 @@ get_header();
       <h1>We couldn't find that page.</h1>
       <p>The link may be outdated, or the page may have moved. Try searching the directory or browse the latest AI tools.</p>
       <div class="section-404-actions">
-        <a class="btn btn-primary" href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse AI Tools</a>
+        <a class="btn btn-primary" href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse AI Tools</a>
         <a class="btn btn-secondary" href="<?php echo esc_url( home_url( '/' ) ); ?>">Back to Home</a>
       </div>
       <div class="section-404-search">

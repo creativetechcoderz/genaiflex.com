@@ -62,7 +62,7 @@ $paged    = max( 1, (int) get_query_var( 'paged' ) );
       <div class="search-no-results">
         <h2>No stories yet</h2>
         <p>The first AI news stories are on their way. Meanwhile, browse the directory.</p>
-        <p><a class="btn btn-primary" href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse AI Tools</a></p>
+        <p><a class="btn btn-primary" href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse AI Tools</a></p>
       </div>
     <?php endif; ?>
   </div>
