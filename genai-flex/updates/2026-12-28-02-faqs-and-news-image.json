@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "type": "elementor_page_fix",
+   "page_id": 4864,
+   "remove": [
+    "0ef3ccd",
+    "0aa8c5f"
+   ],
+   "accordion_tag": "h3",
+   "headings": {
+    "379d3fa": {
+     "title": "AI Tools FAQs",
+     "header_size": "h1",
+     "font_size": 36
+    }
+   }
+  },
+  {
+   "type": "featured_image",
+   "post_type": "ai_news",
+   "slug": "google-gemini-cryptanalysis-safeguards",
+   "image_url": "https://genaiflex.com/wp-content/uploads/2026/10/Generative-AI-search-knowledge-network.jpg"
+  }
+ ]
+}

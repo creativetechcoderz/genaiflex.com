@@ -243,6 +243,13 @@ function genai_flex_import_news( array $story, $dry ) {
     }
     update_post_meta( $result, 'gaf_seo_title', sanitize_text_field( $story['seo_title'] ?? '' ) );
     update_post_meta( $result, 'gaf_seo_description', sanitize_text_field( $story['seo_description'] ?? '' ) );
+    // "featured_image": the URL of an image already in the Media Library.
+    if ( ! empty( $story['featured_image'] ) ) {
+        $attachment = attachment_url_to_postid( esc_url_raw( $story['featured_image'] ) );
+        if ( $attachment ) {
+            set_post_thumbnail( $result, $attachment );
+        }
+    }
     return esc_html( $slug ) . ': story ' . $action . ' — <a href="' . esc_url( get_permalink( $result ) ) . '">view</a>.';
 }
 

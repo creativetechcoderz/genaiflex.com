@@ -175,6 +175,17 @@ function genai_flex_plain_text( $text ) {
 
 /** Organization logo used by the schema below. */
 function genai_flex_logo_url() {
+    // The logo set in AIOSEO's Knowledge Graph, so all schema uses one logo.
+    if ( function_exists( 'aioseo' ) ) {
+        try {
+            $aioseo_logo = (string) aioseo()->options->searchAppearance->global->schema->organizationLogo;
+            if ( $aioseo_logo ) {
+                return $aioseo_logo;
+            }
+        } catch ( \Throwable $e ) {
+            // Fall through to the theme logo.
+        }
+    }
     $custom_logo = get_theme_mod( 'custom_logo' );
     if ( $custom_logo ) {
         $src = wp_get_attachment_image_url( $custom_logo, 'full' );

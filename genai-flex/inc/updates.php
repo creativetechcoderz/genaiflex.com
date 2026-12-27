@@ -111,6 +111,10 @@ function genai_flex_run_theme_updates() {
                 }
                 if ( isset( $item['type'] ) && 'author_profile' === $item['type'] ) {
                     $log[] = genai_flex_update_author_profile( $item );
+                } elseif ( isset( $item['type'] ) && 'featured_image' === $item['type'] ) {
+                    $log[] = genai_flex_update_featured_image( $item );
+                } elseif ( isset( $item['type'] ) && 'elementor_page_fix' === $item['type'] ) {
+                    $log[] = genai_flex_update_elementor_page( $item );
                 } else {
                     $log[] = wp_strip_all_tags( genai_flex_import_one( $item, false ) );
                 }
@@ -134,4 +138,75 @@ add_action( 'init', 'genai_flex_run_theme_updates', 130 );
 /** Job title shown next to the author's name, e.g. "AI Consultant". */
 function genai_flex_author_job_title( $user_id ) {
     return trim( (string) get_user_meta( (int) $user_id, 'gaf_job_title', true ) );
+}
+
+/** "featured_image" entry: { "type", "post_type", "slug", "image_url" } with an image already in the Media Library. */
+function genai_flex_update_featured_image( array $entry ) {
+    $post = get_page_by_path( sanitize_title( $entry['slug'] ?? '' ), OBJECT, sanitize_key( $entry['post_type'] ?? 'post' ) );
+    $att  = attachment_url_to_postid( esc_url_raw( $entry['image_url'] ?? '' ) );
+    if ( ! $post || ! $att ) {
+        return 'featured_image: post or image not found; skipped.';
+    }
+    set_post_thumbnail( $post->ID, $att );
+    return 'featured_image: set on ' . $post->post_name . '.';
+}
+
+/**
+ * "elementor_page_fix" entry, for an Elementor page:
+ * { "type", "page_id", "remove": [element ids], "accordion_tag": "h3",
+ *   "headings": { element id: { "title": "...", "header_size": "h1", "font_size": 36 } } }
+ * The old Elementor data is backed up in _gaf_elementor_backup.
+ */
+function genai_flex_update_elementor_page( array $entry ) {
+    $page_id = (int) ( $entry['page_id'] ?? 0 );
+    $raw     = $page_id ? get_post_meta( $page_id, '_elementor_data', true ) : '';
+    $data    = is_string( $raw ) ? json_decode( $raw, true ) : $raw;
+    if ( ! is_array( $data ) ) {
+        return 'elementor_page_fix: no Elementor data on page ' . $page_id . '; skipped.';
+    }
+    add_post_meta( $page_id, '_gaf_elementor_backup', wp_slash( is_string( $raw ) ? $raw : wp_json_encode( $raw ) ) );
+
+    $remove   = array_map( 'strval', (array) ( $entry['remove'] ?? [] ) );
+    $headings = (array) ( $entry['headings'] ?? [] );
+    $acc_tag  = sanitize_key( $entry['accordion_tag'] ?? '' );
+    $count    = [ 'removed' => 0, 'headings' => 0, 'accordions' => 0 ];
+
+    $walk = function ( array $elements ) use ( &$walk, $remove, $headings, $acc_tag, &$count ) {
+        $out = [];
+        foreach ( $elements as $el ) {
+            $id = (string) ( $el['id'] ?? '' );
+            if ( in_array( $id, $remove, true ) ) {
+                $count['removed']++;
+                continue;
+            }
+            if ( isset( $headings[ $id ] ) && 'heading' === ( $el['widgetType'] ?? '' ) ) {
+                $h = $headings[ $id ];
+                $el['settings']['title']       = sanitize_text_field( $h['title'] ?? $el['settings']['title'] ?? '' );
+                $el['settings']['header_size'] = sanitize_key( $h['header_size'] ?? 'h2' );
+                if ( ! empty( $h['font_size'] ) ) {
+                    $el['settings']['typography_typography'] = 'custom';
+                    $el['settings']['typography_font_size']  = [ 'unit' => 'px', 'size' => (int) $h['font_size'], 'sizes' => [] ];
+                }
+                $count['headings']++;
+            }
+            if ( $acc_tag && in_array( $el['widgetType'] ?? '', [ 'accordion', 'toggle' ], true ) ) {
+                $el['settings']['title_html_tag'] = $acc_tag;
+                $count['accordions']++;
+            }
+            if ( ! empty( $el['elements'] ) && is_array( $el['elements'] ) ) {
+                $el['elements'] = $walk( $el['elements'] );
+            }
+            $out[] = $el;
+        }
+        return $out;
+    };
+    $data = $walk( $data );
+
+    update_post_meta( $page_id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
+    delete_post_meta( $page_id, '_elementor_css' );
+    delete_post_meta( $page_id, '_elementor_element_cache' );
+    if ( class_exists( '\Elementor\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
+        \Elementor\Plugin::$instance->files_manager->clear_cache();
+    }
+    return sprintf( 'elementor_page_fix: page %d, removed %d, headings %d, accordions %d.', $page_id, $count['removed'], $count['headings'], $count['accordions'] );
 }
