@@ -34,3 +34,4 @@ desktop.ini
 
 # Theme upload archives (source lives in genai-flex/)
 *.zip
+content/backups/

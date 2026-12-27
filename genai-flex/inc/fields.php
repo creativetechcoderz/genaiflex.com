@@ -29,6 +29,8 @@ function genai_flex_field_definitions( $post_type ) {
             'pricing_source'  => [ 'Official pricing page', 'url', 'Where the prices above come from.' ],
             'pricing_checked' => [ 'Pricing last checked', 'date', 'The day you confirmed the prices on the official page.' ],
             'tool_faq'        => [ 'FAQs', 'textarea', 'One per line: Question | Answer. Direct, factual answers. Leave empty to show the standard two questions.' ],
+            'gaf_seo_title'       => [ 'Search title', 'text', 'At most 60 characters. Overrides AIOSEO for this page when filled.' ],
+            'gaf_seo_description' => [ 'Search description', 'text', '140-155 characters. Overrides AIOSEO for this page when filled.' ],
         ];
     }
     if ( 'ai_news' === $post_type ) {
@@ -36,6 +38,8 @@ function genai_flex_field_definitions( $post_type ) {
             'news_sources'       => [ 'Sources', 'textarea', 'One per line: Source name | https://link. Put the primary source first (the company announcement, paper or official filing).' ],
             'news_related_tools' => [ 'Tools mentioned', 'text', 'Comma-separated tool slugs from the directory, e.g. "chatgpt, claude, google-gemini".' ],
             'news_dateline'      => [ 'Dateline', 'text', 'Optional place the news comes from, e.g. "San Francisco".' ],
+            'gaf_seo_title'       => [ 'Search title', 'text', 'At most 60 characters. Overrides AIOSEO for this story when filled.' ],
+            'gaf_seo_description' => [ 'Search description', 'text', '140-155 characters. Overrides AIOSEO for this story when filled.' ],
         ];
     }
     return [];
@@ -219,3 +223,49 @@ function genai_flex_application_category( $terms ) {
 function genai_flex_format_usd( $amount ) {
     return rtrim( rtrim( number_format( (float) $amount, 2, '.', '' ), '0' ), '.' );
 }
+
+/* ---------------------------------------------------------------------------
+ * Search title and description stored with the post (set by the content importer).
+ * When filled, they take precedence over AIOSEO's values for that page.
+ * ------------------------------------------------------------------------- */
+
+function genai_flex_register_seo_meta() {
+    foreach ( [ 'ai_tool', 'ai_news' ] as $post_type ) {
+        foreach ( [ 'gaf_seo_title', 'gaf_seo_description' ] as $key ) {
+            register_post_meta( $post_type, $key, [
+                'type'              => 'string',
+                'single'            => true,
+                'show_in_rest'      => true,
+                'sanitize_callback' => 'sanitize_text_field',
+                'auth_callback'     => function () {
+                    return current_user_can( 'edit_posts' );
+                },
+            ] );
+        }
+    }
+}
+add_action( 'init', 'genai_flex_register_seo_meta' );
+
+function genai_flex_seo_override( $key, $value ) {
+    if ( is_singular( [ 'ai_tool', 'ai_news' ] ) ) {
+        $own = trim( (string) get_post_meta( get_queried_object_id(), $key, true ) );
+        if ( '' !== $own ) {
+            return $own;
+        }
+    }
+    return $value;
+}
+add_filter( 'aioseo_title', function ( $title ) {
+    return genai_flex_seo_override( 'gaf_seo_title', $title );
+}, 30 );
+add_filter( 'aioseo_description', function ( $description ) {
+    return genai_flex_seo_override( 'gaf_seo_description', $description );
+}, 30 );
+add_filter( 'pre_get_document_title', function ( $title ) {
+    // Without AIOSEO (or if it stops filtering), WordPress still uses the stored title.
+    if ( function_exists( 'aioseo' ) ) {
+        return $title;
+    }
+    $own = genai_flex_seo_override( 'gaf_seo_title', '' );
+    return '' !== $own ? esc_html( $own ) : $title;
+}, 30 );
