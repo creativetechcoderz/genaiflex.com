@@ -1,0 +1,68 @@
+# Copies the genai-flex/ theme folder to Hostinger whenever it changes on main.
+#
+# One-time setup (repo Settings > Secrets and variables > Actions > New repository secret):
+#   FTP_HOST      Hostinger FTP host (hPanel > Files > FTP Accounts), e.g. ftp.genaiflex.com
+#   FTP_USER      an FTP account whose folder is .../public_html/wp-content/themes/genai-flex
+#   FTP_PASSWORD  that account's password
+# Optional: FTP_REMOTE_DIR if the account's folder is higher up (default "/").
+#
+# Only adds and overwrites files; it never deletes anything on the server.
+name: Deploy theme
+
+on:
+  push:
+    branches: [main]
+    paths: ["genai-flex/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-theme
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check secrets
+        id: check
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+        run: |
+          if [ -z "$FTP_HOST" ]; then
+            echo "FTP secrets are not set yet; skipping deploy."
+            echo "ready=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload theme over FTP
+        if: steps.check.outputs.ready == 'yes'
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          lftp -e "
+            set ftp:ssl-allow yes;
+            set ssl:verify-certificate no;
+            set net:max-retries 3;
+            mirror --reverse --only-newer --no-perms --verbose=1 genai-flex/ ${FTP_REMOTE_DIR:-/};
+            bye
+          " -u "$FTP_USER","$FTP_PASSWORD" "$FTP_HOST"
+
+      - name: Check the live theme version
+        if: steps.check.outputs.ready == 'yes'
+        run: |
+          want=$(grep -m1 '^Version:' genai-flex/style.css | awk '{print $2}')
+          sleep 5
+          live=$(curl -s "https://genaiflex.com/wp-content/themes/genai-flex/style.css?v=$GITHUB_RUN_ID" | grep -m1 '^Version:' | awk '{print $2}')
+          echo "repo $want, live $live"
+          [ "$want" = "$live" ] || { echo "::warning::Live version $live does not match $want yet (cache?)"; }
