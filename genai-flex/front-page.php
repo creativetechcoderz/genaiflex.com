@@ -104,6 +104,19 @@ $icon_map = ['Writing'=>'✍️','Content'=>'✍️','Image'=>'🖼️','Video'=
 
   <section class="stitch-section stitch-section-soft"><div class="stitch-wrap stitch-trust-panel"><div><span class="stitch-kicker">MAKE AN INFORMED CHOICE</span><h2>Find tools that fit the way you work.</h2><p>Features and prices change. Review the listing, then confirm important details directly with the provider before choosing a tool.</p></div><a class="stitch-btn stitch-btn-primary" href="<?php echo esc_url($tools_url); ?>">Find Your AI Tool →</a></div></section>
 
+  <?php
+  $news_stories = new WP_Query(['post_type'=>'ai_news','post_status'=>'publish','posts_per_page'=>3,'no_found_rows'=>true]);
+  if ($news_stories->have_posts()) : ?>
+  <section class="stitch-section" id="ai-news"><div class="stitch-wrap">
+    <div class="stitch-section-head stitch-section-head-row"><div><span class="stitch-kicker">AI NEWS · UPDATED DAILY</span><h2>Latest AI News</h2><p>What changed in AI around the world, with sources and what it means for users.</p></div><a class="stitch-text-link" href="<?php echo esc_url(get_post_type_archive_link('ai_news')); ?>">All AI news →</a></div>
+    <div class="stitch-blog-grid">
+      <?php while ($news_stories->have_posts()) : $news_stories->the_post(); ?>
+      <article class="stitch-blog-card"><a class="stitch-blog-image" href="<?php the_permalink(); ?>"><?php if (has_post_thumbnail()) { the_post_thumbnail('medium_large',['loading'=>'lazy']); } else { echo '<span class="stitch-blog-placeholder">AI News</span>'; } ?></a><div class="stitch-blog-content"><span class="stitch-blog-date"><time datetime="<?php echo esc_attr(get_the_date('c')); ?>"><?php echo esc_html(get_the_date()); ?></time></span><h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3><p><?php echo esc_html(wp_trim_words(get_the_excerpt(),22)); ?></p><a class="stitch-text-link" href="<?php the_permalink(); ?>">Read story →</a></div></article>
+      <?php endwhile; ?>
+    </div>
+  </div></section>
+  <?php endif; wp_reset_postdata(); ?>
+
   <section class="stitch-section" id="blog"><div class="stitch-wrap">
     <div class="stitch-section-head stitch-section-head-row"><div><span class="stitch-kicker">FROM THE BLOG</span><h2>Guides for Using AI Better</h2><p>Read practical comparisons and advice for choosing AI tools.</p></div><a class="stitch-text-link" href="<?php echo esc_url($blog_url); ?>">Read all articles →</a></div>
     <div class="stitch-blog-grid"><?php
@@ -127,19 +140,6 @@ $icon_map = ['Writing'=>'✍️','Content'=>'✍️','Image'=>'🖼️','Video'=
     </div>
   </section>
 
-  <section class="stitch-newsletter">
-    <div class="stitch-wrap stitch-newsletter-inner">
-      <span class="stitch-kicker">GEN AI FLEX UPDATES</span>
-      <h2>Stay Ahead of the AI Tool Ecosystem</h2>
-      <p>Discover new AI tools, practical guides and useful insights to help you make better AI tool decisions.</p>
-      <form class="stitch-newsletter-form" action="<?php echo esc_url(home_url('/contact/')); ?>" method="get">
-        <label class="screen-reader-text" for="stitch-newsletter-email">Enter your email address</label>
-        <input id="stitch-newsletter-email" type="email" name="newsletter_email" placeholder="Enter your email address" required>
-        <button type="submit">Subscribe to Gen AI Flex →</button>
-      </form>
-      <small>Subscription form is a visual placeholder for now. It will need a newsletter service connection before it can collect subscribers.</small>
-    </div>
-  </section>
 
   <section class="stitch-submit-cta"><div class="stitch-wrap"><div><span class="stitch-kicker">KNOW A USEFUL AI TOOL?</span><h2>Help others discover it.</h2><p>Suggest an AI product for consideration in the directory.</p></div><a class="stitch-btn stitch-btn-primary" href="<?php echo esc_url(home_url('/compare/tools/submit-tool/')); ?>">Submit an AI Tool →</a></div></section>
 </div>

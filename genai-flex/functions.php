@@ -1,4 +1,8 @@
 <?php
+// v1.1: AI News section and tool fields.
+require_once get_template_directory() . '/inc/fields.php';
+require_once get_template_directory() . '/inc/news.php';
+
 // Theme setup
 function genai_flex_theme_setup() {
     add_theme_support( 'title-tag' );
@@ -34,6 +38,13 @@ function genai_flex_assets() {
         get_template_directory_uri() . '/assets/css/stitch-inner-pages.css',
         [ 'genai-flex-stitch-sections' ],
         (string) filemtime( get_template_directory() . '/assets/css/stitch-inner-pages.css' )
+    );
+
+    wp_enqueue_style(
+        'genai-flex-v11',
+        get_template_directory_uri() . '/assets/css/gaf-v11.css',
+        [ 'genai-flex-stitch-inner-pages' ],
+        (string) filemtime( get_template_directory() . '/assets/css/gaf-v11.css' )
     );
 
     wp_enqueue_script(
@@ -136,8 +147,17 @@ function genai_flex_breadcrumbs() {
         the_title();
     } elseif ( is_post_type_archive( 'ai_tool' ) ) {
         echo ' &raquo; AI Tools';
+    } elseif ( is_singular( 'ai_news' ) ) {
+        echo ' &raquo; <a href="' . esc_url( get_post_type_archive_link( 'ai_news' ) ) . '">AI News</a> &raquo; ';
+        the_title();
+    } elseif ( is_post_type_archive( 'ai_news' ) ) {
+        echo ' &raquo; AI News';
+    } elseif ( is_tax( 'news_topic' ) ) {
+        echo ' &raquo; <a href="' . esc_url( get_post_type_archive_link( 'ai_news' ) ) . '">AI News</a> &raquo; ' . esc_html( single_term_title( '', false ) );
     } elseif ( is_singular( 'post' ) ) {
-        echo ' &raquo; Blog &raquo; ';
+        $posts_page_id = (int) get_option( 'page_for_posts' );
+        $blog_url      = $posts_page_id ? get_permalink( $posts_page_id ) : home_url( '/blog/' );
+        echo ' &raquo; <a href="' . esc_url( $blog_url ) . '">Blog</a> &raquo; ';
         the_title();
     } elseif ( is_archive() ) {
         echo ' &raquo; ' . get_the_archive_title();
@@ -169,7 +189,8 @@ function genai_flex_site_schema() {
     </script>
     <?php
 }
-add_action( 'wp_head', 'genai_flex_site_schema' );
+// Not hooked: AIOSEO already outputs the WebSite schema, so this copy was a duplicate.
+// add_action( 'wp_head', 'genai_flex_site_schema' );
 
 /**
  * Supply a useful meta description for the public AI Tools archive when AIOSEO
@@ -633,3 +654,23 @@ function genai_flex_force_stitch_front_page_template( $template ) {
     return $template;
 }
 add_filter( 'template_include', 'genai_flex_force_stitch_front_page_template', 99 );
+
+/** 12 stories per news page. */
+add_action( 'pre_get_posts', function ( $query ) {
+    if ( ! is_admin() && $query->is_main_query() && ( $query->is_post_type_archive( 'ai_news' ) || $query->is_tax( 'news_topic' ) ) ) {
+        $query->set( 'posts_per_page', 12 );
+    }
+} );
+
+/**
+ * Refresh permalinks once after a theme update adds new URLs (/news/, the news sitemap).
+ * Runs on the first request after upload; nothing to do in Settings > Permalinks.
+ */
+function genai_flex_maybe_flush_rewrites() {
+    $version = '1.1.0';
+    if ( get_option( 'genai_flex_rewrite_version' ) !== $version ) {
+        flush_rewrite_rules( false );
+        update_option( 'genai_flex_rewrite_version', $version );
+    }
+}
+add_action( 'init', 'genai_flex_maybe_flush_rewrites', 99 );

@@ -14,7 +14,7 @@ get_header();
           <div class="single-post-meta">
             <span>By <?php the_author_posts_link(); ?></span>
             <span>•</span>
-            <span><?php echo get_the_date(); ?></span>
+            <span><time datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>"><?php echo esc_html( get_the_date() ); ?></time></span>
           </div>
         </header>
 
@@ -34,12 +34,18 @@ get_header();
         </footer>
       </article>
 
-      <aside class="single-post-sidebar">
-        <div class="author-box">
-          <h2>About the Author</h2>
-          <p><?php the_author_meta( 'description' ); ?></p>
-        </div>
-      </aside>
+      <?php $author_bio = trim( (string) get_the_author_meta( 'description' ) ); ?>
+      <?php if ( $author_bio ) : ?>
+        <aside class="single-post-sidebar">
+          <div class="author-box gaf-author-box">
+            <?php echo get_avatar( get_the_author_meta( 'ID' ), 64, '', '', [ 'loading' => 'lazy' ] ); ?>
+            <div>
+              <h2>About <?php the_author_posts_link(); ?></h2>
+              <p><?php echo esc_html( $author_bio ); ?></p>
+            </div>
+          </div>
+        </aside>
+      <?php endif; ?>
 
       <?php comments_template(); ?>
     <?php endwhile; endif; ?>

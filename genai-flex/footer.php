@@ -29,6 +29,7 @@
             <ul class="footer-links">
                 <li><a href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse AI Tools</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/compare/' ) ); ?>">Compare AI Tools</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/news/' ) ); ?>">AI News</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>">Latest Guides</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">About Gen AI Flex</a></li>
             </ul>
