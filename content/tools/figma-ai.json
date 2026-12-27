@@ -1,0 +1,90 @@
+{
+  "slug": "figma-ai",
+  "title": "Figma AI",
+  "excerpt": "Figma's built-in AI: Figma Make for prompt-to-prototype apps, plus an agent and AI tools in Figma Design, paid for with AI credits included in every seat.",
+  "content_html": "<p>Figma AI is the name for the AI features built into Figma's design products rather than a separate app. You reach it inside Figma Design, Figma Make, FigJam, Figma Slides, Figma Sites and Figma Buzz, and every seat on every plan comes with a monthly allowance of AI credits that all of these features draw from.</p><h3>What it includes</h3><ul><li><strong>Figma Make</strong> turns a written prompt, or an existing design, into a working prototype or web app. It can pull in styles from a Figma library and connect to a Supabase backend, and a beta lets you use Make with your own local codebase.</li><li><strong>The Figma agent</strong> works inside Figma Design, FigJam and Slides. It can suggest design directions, build or remix screens, draw diagrams, search files and give feedback on a design.</li><li><strong>Single-purpose tools</strong> cover image work (remove background, erase or isolate an object, expand an image, raise resolution, vectorise), text rewriting, layer renaming, adding prototype interactions and visual search for components.</li><li><strong>Weave tools</strong> are ready-made AI workflows for images, vectors and other media, and newer additions include prompt-built plugins and shader effects.</li><li><strong>A Figma MCP server</strong> lets outside AI agents and coding tools read your designs and, with write-to-canvas, create or edit Figma content using your design system.</li></ul><h3>Recent changes</h3><p>Figma started selling extra AI credits in March 2026, either as a monthly pooled subscription or pay-as-you-go up to a spending cap. On 25 August 2026 it raised the number of credits those purchases buy, by 2x on Professional and 1.6x on Organization and Enterprise, at the same cost. On 6 October 2026 the Figma agent in Figma Design and the Weave tools left beta and began using credits. Figma Motion and Figma Weave are now listed as new products, while Buzz and Specs are still in beta.</p><h3>How credits and seats work</h3><p>Credit use depends on the task. Some actions are free, such as AI search and renaming layers. Image edits cost a small fixed number of credits, while Figma Make and agent requests vary with the model you pick, the effort level and how much context you attach; a multi-screen flow can use hundreds of credits. Seat type matters as much as the plan: only Full seats get complete access to Figma Design AI tools and can publish or share Make files, while Dev, Collab and View seats mostly try features in drafts and get 500 credits a month. On Starter and Professional teams, content training is on by default and an admin can turn it off; Figma says it is off for Organization and Enterprise.</p><h3>How it compares</h3><p><a href=\"/ai-tools/canva-ai/\">Canva AI</a> is simpler for marketing graphics, social posts and presentations made by non-designers, whereas Figma AI is built around product and interface design with components and design systems. <a href=\"/ai-tools/adobe-firefly/\">Adobe Firefly</a> is the stronger pick if image and video generation is your main need. For turning ideas into working software, <a href=\"/ai-tools/replit/\">Replit</a> and <a href=\"/ai-tools/cursor/\">Cursor</a> go deeper into code, hosting and full applications; Figma Make's edge is that it starts from your existing designs and libraries. Teams already working in Figma will get the most from its AI, while people who only need quick graphics or a coded app may be better served elsewhere.</p>",
+  "price_type": "freemium",
+  "official_url": "https://www.figma.com/ai/",
+  "company": "Figma",
+  "platforms": "Web, Windows, macOS, iOS, Android",
+  "verdict": "Figma AI makes the most sense for teams that already design in Figma: Figma Make and the agent work directly with your files, components and libraries, and credits come with every seat. The catch is cost control. Agentic features use a variable number of credits, only Full seats get the full feature set, and Figma does not publish prices for extra credits on its public pages, so budgeting takes some testing.",
+  "best_for": "Product and UI designers already working in Figma Design\nTeams that want quick clickable prototypes or simple web apps from prompts or existing designs\nDesign-system teams that want AI output to follow their own components and styles\nDevelopers who connect coding agents to Figma through the MCP server\nOrganisations that want admin controls over AI credits and usage",
+  "not_for": "People who mainly need social graphics or marketing visuals without design skills\nDevelopers who want a full coding environment with hosting and deployment built in\nBuyers who need fixed, predictable AI costs per month\nK-12 schools, where Figma AI features are not offered",
+  "hands_on": "",
+  "key_features": "Figma Make: turns prompts or existing designs into prototypes and web apps\nFigma agent: generates, remixes and reviews designs in Figma Design, FigJam and Slides\nImage tools: remove backgrounds, erase or isolate objects, expand and upscale images\nWeave tools: ready-made AI workflows for images, vectors and other media\nProductivity helpers: rename layers, rewrite text, add interactions, visual search\nMCP server and write to canvas: lets outside AI agents read and edit Figma files\nShared AI credits: one monthly allowance per seat across all Figma products\nAdmin controls: usage tracking, credit limits and content-training settings",
+  "use_cases_text": "Turning a static mock-up into a clickable prototype with Figma Make\nGenerating first-draft screens or design directions from a written brief\nCleaning up product photos and images without leaving Figma\nSummarising and sorting workshop sticky notes in FigJam\nFeeding designs to coding agents through the Figma MCP server\nProducing on-brand marketing assets at scale with Figma Buzz (beta)",
+  "pros": "AI works inside the files, components and libraries a team already uses\nEvery seat, including the free Starter plan, includes some AI credits\nSeveral everyday actions, such as AI search and layer renaming, use no credits\nFigma publishes per-action credit costs for image tools\nConnects to outside coding agents through an MCP server",
+  "cons": "Agent and Make requests use a variable number of credits that is hard to predict\nDev, Collab and View seats get only 500 credits a month and limited access\nPrices for extra credits are shown only in the admin dashboard, not on public pages\nContent training is on by default for Starter and Professional teams\nSeveral products and features are still in beta",
+  "pricing_plans": "Starter | Free | Unlimited drafts, UI kits and templates; 150 AI credits a day, up to 500 a month; Figma Make with limitations; image tools in Figma Design\nProfessional (Full seat) | $16/seat/month (annual billing) | 3,000 AI credits a month; full access to Figma Design, Figma Make and the other Figma products\nProfessional (Dev or Collab seat) | Dev $12/seat/month, Collab $3/seat/month (annual billing) | 500 AI credits a month; Dev Mode (Dev) or FigJam and Slides (Collab); Figma Make in drafts\nOrganization (Full seat) | $55/seat/month (billed annually) | 3,500 AI credits a month; organisation-wide admin and billing\nOrganization (Dev or Collab seat) | Dev $25/seat/month, Collab $5/seat/month (billed annually) | 500 AI credits a month each\nEnterprise (Full seat) | $90/seat/month (billed annually) | 4,250 AI credits a month; credit allocation across billing groups and an AI credit usage API\nEnterprise (Dev or Collab seat) | Dev $35/seat/month, Collab $5/seat/month (billed annually) | 500 AI credits a month each\nExtra AI credits | Price shown in the admin dashboard | Pooled monthly credit subscription or pay-as-you-go up to a spending limit; bought by admins",
+  "pricing_detail": "Prices are in USD as shown on Figma's pricing page; Organization and Enterprise are billed annually, and viewers who only view and comment are free on paid plans. Seat credits reset monthly and do not roll over; once they run out, paid AI actions stop until the reset or until an admin buys more credits, which are used in the order seat credits, subscription credits, then pay-as-you-go. Extra credits cannot be bought on the Education or Government plans.",
+  "pricing_source": "https://www.figma.com/pricing/",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is Figma AI free? | Partly. The free Starter plan includes 150 AI credits a day, up to 500 a month, plus limited Figma Make and image tools. Paid Full seats get 3,000 to 4,250 credits a month depending on the plan.\nHow much does Figma AI cost? | There is no separate AI fee. Credits come with each seat: a Professional Full seat is $16 a month on annual billing, Organization is $55 and Enterprise is $90 per Full seat a month, billed annually. Extra credits are priced in the admin dashboard.\nWhat is Figma Make? | Figma Make is Figma's prompt-to-app tool. It turns a written prompt or an existing design into a working prototype or web app, and it can use your Figma library styles and connect to a Supabase backend.\nHow many credits does a Figma AI action use? | It varies. AI search and layer renaming are free, image edits cost a fixed small number of credits, and Make or agent requests depend on the model, effort level and context, from about 30 to several hundred credits.\nDo Dev and Collab seats get Figma AI? | Yes, with limits. They get 500 credits a month and can explore Figma Make in drafts; Dev seats can also export code from Make files. Full seats are needed to publish Make files and use Design AI tools in shared files.\nDoes Figma train AI on my files? | Content training is on by default for Starter and Professional teams, and admins can switch it off. Figma says it is off for Organization and Enterprise plans.",
+  "seo_title": "Figma AI Review 2026: Figma Make, Pricing & AI Credits",
+  "seo_description": "Figma AI explained: Figma Make, the Figma agent and design tools, with Starter to Enterprise seat prices in USD, AI credit limits, pros, cons and rivals.",
+  "sources": [
+    {
+      "title": "Figma pricing",
+      "url": "https://www.figma.com/pricing/",
+      "used_for": "Plan names, USD seat prices, billing frequency, AI credits per seat, Starter limits, free viewers, extra-credit options, Buzz on all seats"
+    },
+    {
+      "title": "Figma AI",
+      "url": "https://www.figma.com/ai/",
+      "used_for": "AI products and features (Make, agent, Weave, Motion, Specs, Buzz, MCP server, write to canvas, code to canvas, shaders, generative plugins), credits per seat, local-codebase beta, AI copyright protection"
+    },
+    {
+      "title": "How Figma AI credits work (Figma Help Center)",
+      "url": "https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work",
+      "used_for": "Monthly allocations, daily limits, free actions, image-tool credit costs, variable costs for Make and agent, example credit amounts"
+    },
+    {
+      "title": "AI credit updates FAQ (Figma Help Center)",
+      "url": "https://help.figma.com/hc/en-us/articles/42614902212887-AI-credit-updates-FAQ",
+      "used_for": "March 2026 credit purchases, 25 August 2026 credit increase (2x / 1.6x), 6 October 2026 agent and Weave GA"
+    },
+    {
+      "title": "Purchase Figma AI credits (Figma Help Center)",
+      "url": "https://help.figma.com/hc/en-us/articles/35865276858647-Purchase-Figma-AI-credits",
+      "used_for": "Subscription and pay-as-you-go options, billing terms by plan, credit order, what happens when credits run out"
+    },
+    {
+      "title": "Get started with Figma AI (Figma Help Center)",
+      "url": "https://help.figma.com/hc/en-us/articles/23870272542231-Get-started-with-Figma-AI",
+      "used_for": "AI features by product, access by plan and seat type, Figma Make access per seat, Government and Education limits"
+    },
+    {
+      "title": "Manage AI settings and content training (Figma Help Center)",
+      "url": "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization",
+      "used_for": "Content training defaults by plan and admin controls"
+    },
+    {
+      "title": "About Figma AI section (Figma Help Center)",
+      "url": "https://help.figma.com/hc/en-us/sections/31803050978967-About-Figma-AI",
+      "used_for": "Finding the current AI help articles"
+    },
+    {
+      "title": "Updates to AI credits in Figma (Figma Blog, 9 December 2025)",
+      "url": "https://www.figma.com/blog/updates-to-ai-credits-in-figma/",
+      "used_for": "Background on credit tracking and enforcement; its credit-pack prices are out of date and were not used"
+    },
+    {
+      "title": "Figma Make general availability (Figma Blog, 24 July 2025)",
+      "url": "https://www.figma.com/blog/figma-make-general-availability/",
+      "used_for": "Figma Make library import, Supabase integration, Full-seat publishing and sharing"
+    },
+    {
+      "title": "Figma downloads",
+      "url": "https://www.figma.com/downloads/",
+      "used_for": "Official desktop (macOS, Windows) and mobile (iOS, Android) apps"
+    }
+  ],
+  "notes_for_owner": "1) Professional monthly vs annual: the pricing page has a Monthly/Annual toggle and the server-rendered page shows 'Annual selected' with $16 (Full), $12 (Dev) and $3 (Collab). The monthly-billing prices are loaded by script and I could not read them on an official page (community posts mention $20/month for a monthly Full seat, but that is not an official source), so I labelled the Professional prices 'annual billing'. Please check the toggle on figma.com/pricing and add the monthly figures if wanted. 2) Extra AI credit prices: the December 2025 blog listed packs (5,000 credits for $150 pay-as-you-go or $120/month, etc.), but the AI credit updates FAQ says that from 25 August 2026 the same spend buys 2x credits on Professional and 1.6x on Organization/Enterprise, and current prices are shown only in the admin dashboard. I left all pack prices out. 3) Pay-as-you-go on Professional: a search snippet of the purchase article said pay-as-you-go would reach Professional in May 2026; the article as fetched today lists Professional, Organization and Enterprise for purchases without that caveat. I did not state per-plan pay-as-you-go availability on the page. 4) Starter Figma Make 'limitations' are not detailed on the help page; the July 2025 GA blog said Starter users could share up to three Make files, but that is old, so I left it out. 5) The credits article names image models (e.g. 'Nano Banana 3', 'GPT 2.6 Image Sunburst') with per-image costs of 7-10 credits; I left model names out because I could not confirm them elsewhere and they change often. 6) Enterprise Dev/Collab credits: pricing page and Figma AI page say 500; the purchase article table was unclear for Enterprise, so I followed the pricing page. 7) Content training: help page says it is off and currently cannot be turned on for Organization and Enterprise; Starter and Professional default on. 8) Admin ability to turn AI off: the help page describes it clearly for Enterprise only; I did not claim it for other plans. 9) Education: discount exists (figma.com/education) but no price is published; AI is for higher education and bootcamps, not K-12. Government plan offers only Figma Make among AI features. Neither plan is listed in pricing_plans. 10) AI copyright protection at no extra cost on Organization and Enterprise via an optional addendum (Figma AI page) - mentioned here only. 11) Rival comparisons (Canva AI, Adobe Firefly, Replit, Cursor) are general descriptions not checked against those vendors' pages today; no rival prices are given. 12) Platforms: Figma's downloads page lists macOS, Windows (including Arm), iOS/iPad and Android apps; it does not describe which AI features work in the mobile apps.",
+  "new_tool": true,
+  "tool_category": "design-ui",
+  "use_cases": [
+    "image-design",
+    "coding-development",
+    "productivity"
+  ]
+}

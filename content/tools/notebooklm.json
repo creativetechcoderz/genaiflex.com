@@ -1,0 +1,110 @@
+{
+  "slug": "notebooklm",
+  "title": "Gemini Notebook (formerly NotebookLM)",
+  "excerpt": "Google's source-grounded research notebook, renamed Gemini Notebook in 2026, for students, researchers and teams who want cited answers from their own files.",
+  "content_html": "<p>NotebookLM is Google's research notebook: you add your own material, such as PDFs, Google Docs and Slides, web pages, YouTube videos with captions and audio files, and it answers questions using only those sources, with in-line citations back to the passage it used. In July 2026 Google renamed it Gemini Notebook. It is still a standalone product at the same address, existing notebooks and shared links keep working, and it runs on the web with apps for iOS and Android.</p><h3>What it does well</h3><ul><li><strong>Answers grounded in your files:</strong> chat replies cite the exact source, and a newer setting lets you switch web search off entirely so answers stay inside your material.</li><li><strong>Many ways to digest a topic:</strong> from the same sources it can produce podcast-style Audio Overviews, narrated Video Overviews, mind maps, reports, slide decks, infographics, data tables, flashcards and quizzes.</li><li><strong>Finding sources for you:</strong> Fast Research and Deep Research search the web or your Drive and let you import the results you choose.</li><li><strong>Large notebooks:</strong> each source can be up to 500,000 words or 200 MB, and paid plans allow up to 600 sources in one notebook.</li><li><strong>A usable free tier:</strong> free accounts get 100 notebooks with up to 50 sources each.</li></ul><h3>How it has changed recently</h3><p>2026 brought several big changes. In April, notebooks started syncing with the Gemini app, so a source added in one appears in the other. The July rename came with a secure cloud computer for each notebook, which lets it write and run code for data analysis; it launched for Google AI Ultra and some Workspace customers, with Pro users promised access on the web. In September, fixed daily caps were replaced by compute-based limits that refresh every five hours up to a weekly ceiling, and the mobile app gained an audio recorder and live voice chat with your notebooks. November added interactive sites built from your sources, and Google has since moved chat to its Gemini 4 reasoning models, reporting fewer hallucinations and faster answers.</p><h3>How it compares</h3><p><a href=\"/ai-tools/perplexity-ai/\">Perplexity</a> is built to search the open web and cite what it finds, while NotebookLM starts from documents you supply and is stronger for studying or analysing a fixed set of material. <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> is the general assistant; its notebooks now sync with NotebookLM, which adds the study and audio-visual outputs on top. <a href=\"/ai-tools/chatgpt/\">ChatGPT</a> can also work with uploaded files and projects, but it is a broad assistant rather than a source-first research tool. <a href=\"/ai-tools/notion-ai/\">Notion AI</a> fits teams that already keep their notes and wikis in Notion and want AI inside that workspace.</p><h3>Who should pick something else</h3><p>If you mostly need quick answers from the live web, a search-first tool suits you better. Usage limits are not published as fixed numbers, so heavy users cannot easily predict how far a plan will go. Some features are only for users aged 18 and over, and some, like live voice chat, reached top-tier subscribers first.</p>",
+  "price_type": "freemium",
+  "official_url": "https://notebook.google/",
+  "company": "Google",
+  "platforms": "Web, iOS, Android",
+  "verdict": "NotebookLM, now called Gemini Notebook, is one of the best tools for understanding a set of documents you already have, because every answer is tied to a cited source. The free tier is enough for most students and casual researchers, and Google AI Plus or Pro raise the limits cheaply. If you mainly want live web answers, or need predictable fixed quotas, look elsewhere.",
+  "best_for": "Students revising from lecture notes, papers and textbooks\nResearchers and analysts working through a fixed set of documents\nPeople who learn better by listening, using Audio Overviews\nTeams on Google Workspace that want shared, cited notebooks\nWriters gathering and checking background material for a project",
+  "not_for": "Users who mainly need fast answers from the live web\nHeavy users who need fixed, published usage quotas\nPeople who want a general chat assistant for every kind of task\nUsers under 18 who need the adult-only features such as Deep Research",
+  "hands_on": "",
+  "key_features": "Source-grounded chat: answers come from your uploaded sources with in-line citations, and web search can be switched off\nWide source support: PDFs, Word, Markdown, CSV, PowerPoint, Google Docs, Sheets and Slides, web pages, YouTube videos with captions, audio, images and ePub\nAudio and Video Overviews: podcast-style audio and narrated videos generated from your sources\nStudy tools: flashcards, quizzes in several formats, study guides and interactive learning overviews\nVisual outputs: mind maps, reports, slide decks, infographics, data tables and interactive sites\nFast and Deep Research: finds web or Drive sources and lets you choose which to import\nGemini app sync: notebooks and sources stay in step between Gemini and Gemini Notebook\nCloud computer: runs code inside a notebook for data analysis, starting with higher-tier plans",
+  "use_cases_text": "Turning a pile of lecture notes and readings into a study guide and quiz\nListening to an Audio Overview of a long report while commuting\nComparing what several research papers say on one question, with citations\nBuilding a briefing or slide deck from internal documents\nRecording a lecture on your phone and asking questions about it later\nAnalysing figures in spreadsheets or CSV files with cited summaries",
+  "pros": "Answers are tied to citations from your own sources\nFree plan includes 100 notebooks and 50 sources per notebook\nMany output formats from one set of sources, including audio and video\nWorks with Google Drive, Docs, Slides and the Gemini app\nPaid limits come bundled with Google AI plans that also include cloud storage",
+  "cons": "Usage limits are compute-based and not published as fixed numbers\nSome features roll out to Ultra or Pro subscribers first\nSeveral features, including Deep Research, are for users aged 18 and over only\nBest results need you to gather good sources first\nThe 2026 rename means older guides and links still use the NotebookLM name",
+  "pricing_plans": "Free | Free | Standard usage limits, 100 notebooks, up to 50 sources per notebook, standard Gemini model access\nGoogle AI Plus | $4.99/month | Two times the standard limits, 200 notebooks, 100 sources per notebook, early feature access, plus other Google AI Plus benefits\nGoogle AI Pro | $19.99/month | Four times the standard limits, 500 notebooks, 300 sources per notebook, higher model access, priority features, advanced sharing, option to remove visible watermarks\nGoogle AI Ultra 5x | $99.99/month | Five times the Pro limits, 500 notebooks, 500 sources per notebook, highest model access, cloud computer\nGoogle AI Ultra 20x | $199.99/month | Twenty times the Pro limits, 500 notebooks, 600 sources per notebook, highest model access\nGemini Team Standard | $20/seat/month (billed annually) or $25 monthly | Gemini Notebook for business as part of Google's Gemini business plan\nGemini Team Premium | $100/seat/month (billed annually) or $125 monthly | Everything in Team Standard with five times more usage\nGemini Notebook Enterprise (Google Cloud) | Contact sales | Five times or more notebook artifacts, advanced sharing, VPC-SC, IAM controls and enterprise data protection",
+  "pricing_detail": "There is no separate NotebookLM subscription: paid limits come with Google AI plans, billed monthly, which also include Gemini app features and cloud storage. Limits refresh every five hours up to a weekly cap, and when you run out on the web you can queue some outputs to generate later. Qualifying Google Workspace and Workspace for Education editions also include access.",
+  "pricing_source": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is NotebookLM the same as Gemini Notebook? | Yes. Google renamed NotebookLM to Gemini Notebook in July 2026. It is the same standalone product, and existing notebooks and shared links keep working through automatic redirects.\nIs NotebookLM free? | Yes. A free Google account gets standard usage limits, up to 100 notebooks and up to 50 sources per notebook. Paid Google AI plans raise these limits.\nHow much does NotebookLM cost? | There is no standalone price. Higher limits come with Google AI plans: Plus at $4.99 a month, Pro at $19.99, and Ultra at $99.99 or $199.99 a month in the US.\nWhat files can I add to a notebook? | PDFs, Word, text, Markdown, CSV and PowerPoint files, Google Docs, Sheets and Slides, web pages, public YouTube videos with captions, audio files, images and ePub. Each source can be up to 500,000 words or 200 MB.\nHow do the usage limits work? | Limits are based on compute, so they depend on prompt complexity, chat length, number of sources and the features you use. They refresh every five hours until you reach a weekly limit.\nIs there a mobile app? | Yes. Gemini Notebook has apps for iOS and Android, though availability varies by country and some features reach mobile later than the web.",
+  "seo_title": "NotebookLM Review 2026: Gemini Notebook Plans & Pricing",
+  "seo_description": "NotebookLM, now Gemini Notebook, explained: free plan limits, Google AI plans from $4.99 a month, Audio Overviews, key features, pros, cons and rivals.",
+  "sources": [
+    {
+      "title": "Gemini Notebook homepage (notebooklm.google redirects here)",
+      "url": "https://notebook.google/",
+      "used_for": "Current name, rename FAQ, list of output types, web and mobile availability"
+    },
+    {
+      "title": "Learn about Gemini Notebook's plans (Help Center)",
+      "url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+      "used_for": "Tiers, how to get each tier, notebooks and sources per plan, model access, early access, watermark removal, advanced sharing, Cloud enterprise extras, data handling"
+    },
+    {
+      "title": "Manage your Gemini Notebook usage limits (Help Center)",
+      "url": "https://support.google.com/gemininotebook/answer/17670842?hl=en",
+      "used_for": "2x, 4x, 5x and 20x usage multipliers, five-hour refresh, weekly limit, Generate later"
+    },
+    {
+      "title": "Add or discover new sources for your notebook (Help Center)",
+      "url": "https://support.google.com/gemininotebook/answer/16215270?hl=en",
+      "used_for": "Supported source types, 500,000 words or 200 MB per source, Fast and Deep Research, 18+ restriction"
+    },
+    {
+      "title": "Learn about Gemini Notebook (Help Center)",
+      "url": "https://support.google.com/gemininotebook/answer/16164461",
+      "used_for": "Product description, output list, 80+ languages, age and account requirements"
+    },
+    {
+      "title": "Gemini Notebook FAQ (Help Center)",
+      "url": "https://support.google.com/notebooklm/answer/16269187?hl=en",
+      "used_for": "Source size limits, mobile app, sharing icons"
+    },
+    {
+      "title": "Gemini subscriptions (US)",
+      "url": "https://gemini.google/us/subscriptions/?hl=en",
+      "used_for": "USD prices for Google AI Plus, Pro, Ultra 5x, Ultra 20x, Team Standard and Team Premium; Gemini Notebook rows per plan"
+    },
+    {
+      "title": "NotebookLM is now Gemini Notebook (Google blog, 16 July 2026)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+      "used_for": "Rename, cloud computer, Gemini app and Search plans, availability"
+    },
+    {
+      "title": "NotebookLM is now Gemini Notebook (Workspace Updates, 16 July 2026)",
+      "url": "https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html",
+      "used_for": "Rename rollout, redirects for existing links"
+    },
+    {
+      "title": "New flexible usage limits (Google blog, 28 August 2026)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-flexible-usage-limits/",
+      "used_for": "Switch from daily caps to five-hour compute-based limits from 2 September 2026; deferring outputs"
+    },
+    {
+      "title": "Sharpen your study routine with new Gemini Notebook tools (Google blog, 15 September 2026)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/",
+      "used_for": "Mobile voice conversations, audio recorder, quiz formats, learning overviews, short Video Overviews"
+    },
+    {
+      "title": "Interactive sites in Gemini Notebook (Workspace Updates, 18 November 2026)",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html",
+      "used_for": "Interactive sites feature, 18+ and web-only availability"
+    },
+    {
+      "title": "Raising the bar on quality in Gemini Notebook (Google blog)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "used_for": "Gemini 4 reasoning models in chat, web search off control, 600-source notebooks"
+    },
+    {
+      "title": "Try notebooks in Gemini (Google blog, 8 April 2026)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/notebooks-gemini-notebooklm/",
+      "used_for": "Sync between Gemini app notebooks and NotebookLM"
+    },
+    {
+      "title": "Gemini Notebook on the App Store (US)",
+      "url": "https://apps.apple.com/us/app/gemini-notebook/id6737527615",
+      "used_for": "Official iOS app by Google LLC, free with in-app Google AI plan purchases"
+    }
+  ],
+  "new_tool": true,
+  "tool_category": "research-data",
+  "use_cases": [
+    "research-fact-checking",
+    "productivity",
+    "content-creation"
+  ],
+  "notes_for_owner": "1) Rename: NotebookLM was renamed Gemini Notebook on 16 July 2026, and notebooklm.google now 301-redirects to notebook.google, so official_url uses notebook.google. I kept the slug notebooklm and set the title to 'Gemini Notebook (formerly NotebookLM)'. You may prefer just 'Gemini Notebook', since that is the brand name now. The SEO title leads with NotebookLM because people still search for that name. 2) There is no standalone NotebookLM price. Paid tiers are the Google AI plans. Prices come from the US Gemini subscriptions page, and the per-plan limits come from the Help Center plans page. 3) The Help Center names the Ultra tiers 'Ultra (20 TB)' and 'Ultra (30 TB)', while the subscriptions page names them 'Ultra 5x' and 'Ultra 20x'. I matched 20 TB to Ultra 5x and 30 TB to Ultra 20x by storage size, which is an inference worth checking. 4) The old fixed daily caps (for example 50 chats and 3 Audio Overviews a day on the free plan) were replaced from 2 September 2026 by compute-based limits, and I left those figures out. Google publishes no weekly-limit numbers, only multipliers. 5) Cloud computer: the July blog says it is available for Google AI Ultra and Workspace customers with AI Ultra Access or AI Expanded Access, and 'will roll out to all Pro users on the web over the coming weeks'. I could not confirm that the Pro rollout has finished, so the pricing table lists it only on Ultra 5x. Please confirm whether it applies to both Ultra tiers and to Pro. 6) Team Standard and Premium prices and their Gemini Notebook for business row come from the Gemini subscriptions page. Gemini Notebook Enterprise on Google Cloud has no price on the pages I read, so it is listed as Contact sales. I did not check Google Cloud pricing. 7) The 'Raising the bar on quality' blog post shows no date on the page. A third-party site dated a matching story 12 December 2026, so the overview says only 'since' November. Its claims (93% fewer hallucinations and so on) are Google's own figures, and I referred to them only in general terms. 8) The Play Store page did not load for me, so Android support rests on Google's help pages and blog, which mention the Android and iOS apps. 9) Watermark removal on Pro and Ultra does not apply in India, South Korea or Vietnam, so I described it only as an option. 10) Student offers (a free year of AI Pro for US college students, and of AI Plus in 140+ other markets) must be redeemed by 31 December 2026, so I left them out."
+}

@@ -1,0 +1,98 @@
+{
+ "slug": "mistral-vibe",
+ "title": "Mistral Vibe (formerly Le Chat)",
+ "excerpt": "Mistral AI's assistant, renamed from Le Chat to Vibe, for chat, multi-step work tasks and coding, with a free plan and low-cost paid tiers.",
+ "content_html": "<p>Le Chat was the chat assistant from Mistral AI, the Paris-based model maker. On 28 May 2026 Mistral renamed it Vibe and widened it from a chatbot into an agent for both office work and software development. The address is still chat.mistral.ai, and existing accounts, plans and conversations moved across unchanged. If you are looking for Le Chat today, this is the product you will find.</p><h3>What it does</h3><p>Vibe is organised into modes. Work mode handles longer, multi-step jobs such as catching up on an inbox and calendar, researching a topic or drafting a document; it shows a plan for you to approve before it starts, and every tool call is visible. Code mode runs coding agents in isolated cloud sandboxes that can take a feature through to a pull request, and it is also available as a command-line tool and a VS Code extension. The older turn-by-turn Chat mode is now labelled legacy, and Mistral has said it will be retired, with past chats kept in Work mode.</p><p>Around those modes sit connectors to tools such as Google Workspace, Outlook, SharePoint, Slack and GitHub, custom MCP connectors, document Libraries, Canvas for drafting, web search, image generation, slides and spreadsheets, scheduled tasks, reusable skills and a voice mode.</p><h3>Recent changes</h3><ul><li>November 2026: Vibe Desktop arrived for macOS and Windows, combining Work and Code in one app with access to local files; a Linux build followed on 10 December.</li><li>December 2026: Mistral 5 Nano and Mistral 5 Flash, released as open-weight previews on 17 December, are available to paid users in Vibe.</li><li>December 2026: a new Max plan at $74.99 a month gives five times the Pro allowance for heavy users.</li><li>Slides generation for PowerPoint decks was added to Work mode in early December.</li></ul><h3>Limits to know about</h3><p>Mistral does not publish exact message counts for most plans; it describes limits as more or less usage than the plan below, with monthly allowances and a weekly cap on Vibe usage for paid individual plans. Once your allowance runs out you can keep going only with prepaid pay-as-you-go credits charged at API rates. The free plan is fairly tight, with a limited number of messages, web searches and coding sessions, two project folders and up to five scheduled tasks. Paid plans let you opt out of having your data used for model training.</p><h3>How it compares</h3><p><a href=\"/ai-tools/chatgpt/\">ChatGPT</a> and <a href=\"/ai-tools/claude/\">Claude</a> cover similar ground, from chat to agents and coding tools, and both have larger ecosystems, but ChatGPT Plus and Claude Pro each cost $20 a month, more than Vibe Pro. <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> is the better fit if your day runs on Gmail, Docs and Drive. Vibe stands out for its price, for Mistral's open-weight models and for Enterprise options that include self-hosted, private cloud and on-premises deployment, which suits organisations that want more control over where their data is processed. If you rely on a wide range of third-party plug-ins or the most widely reviewed models, one of the bigger rivals may still serve you better.</p>",
+ "price_type": "freemium",
+ "official_url": "https://chat.mistral.ai/",
+ "company": "Mistral AI",
+ "platforms": "Web, iOS, Android, Windows, macOS, Linux",
+ "verdict": "Vibe, the product formerly called Le Chat, is a capable and inexpensive assistant that now goes beyond chat into multi-step work tasks and coding agents. Pro at $14.99 a month costs less than ChatGPT Plus or Claude Pro, and Enterprise buyers can run it on their own infrastructure. The trade-offs are vague published limits, a still-changing product after the rename, and a smaller ecosystem than ChatGPT or Claude.",
+ "best_for": "Individuals who want a paid AI assistant at a lower monthly price\nDevelopers who want coding agents in the terminal, VS Code, desktop or browser\nTeams that want a shared AI workspace with admin controls\nOrganisations that need self-hosted, private cloud or on-premises deployment\nUsers who prefer a provider that releases open-weight models",
+ "not_for": "People who want clearly published message limits\nUsers who depend on the larger plug-in and app ecosystems of bigger rivals\nAnyone who wants the old Le Chat chat mode to stay as it is, since it is being retired\nHeavy users on the free plan, which has tight caps",
+ "hands_on": "",
+ "key_features": "Work mode: plans and carries out multi-step tasks across your apps after you approve the plan\nCode mode: coding agents in cloud sandboxes, the CLI, a VS Code extension and the desktop app\nConnectors: Google Workspace, Outlook, SharePoint, Slack, GitHub and custom MCP connectors\nLibraries and Canvas: upload documents to search and draft reports alongside the chat\nScheduled tasks and skills: recurring prompts and reusable instructions\nCreation tools: image generation, slides and spreadsheets\nVibe Desktop: Work and Code in one app with access to local files\nVoice mode and web search",
+ "use_cases_text": "Catching up on email and calendar items through connectors\nResearching a topic with web search and drafting a report\nWriting, reviewing and debugging code, up to opening pull requests\nSearching and summarising uploaded company documents\nBuilding slide decks and spreadsheets from a prompt\nRunning recurring tasks on a schedule",
+ "pros": "Pro costs $14.99 a month, less than ChatGPT Plus or Claude Pro\nOne plan covers both work tasks and coding tools\nApps for web, iOS, Android, Windows, macOS and Linux\nEnterprise options for self-hosted, private cloud and on-premises deployment\nOpt-out from model training on all paid plans",
+ "cons": "Exact message and usage limits are not published for most plans\nThe product changed name and structure in 2026, and the legacy Chat mode is being retired\nThe free plan has tight limits on messages, searches and coding sessions\nExtra usage beyond your plan needs prepaid credits at API rates\nSmaller third-party ecosystem than ChatGPT or Claude",
+ "pricing_plans": "Free | Free | Limited messages, web searches and coding sessions; basic image generation and editing; web and mobile; 100+ connectors; 2 project folders; up to 5 scheduled tasks\nPro | $14.99/month (excluding tax) | Mistral 5 Flash and Nano; more messages and searches; faster replies; all-day coding in the CLI, IDE or web; extended thinking and deep research reports; slides and spreadsheets; better image generation; up to 15GB library storage; 100 project folders; chat and email support\nMax | $74.99/month (excluding tax) | Everything in Pro; 5x Pro usage in Vibe and the API; faster replies with priority access at peak times\nTeam | $24.99/user/month (excluding tax) | Shared workspace and admin controls; higher limits than Pro; up to 30GB storage per user; domain name verification; data export\nEnterprise | Contact sales | Custom deployment (self-hosted, private cloud or on-premises); SAML SSO; audit logs; Admin API; white label; custom SLAs and dedicated support",
+ "pricing_detail": "Prices are the US-dollar figures on Mistral's pricing page, shown before tax. Mistral's help centre says Pro and Team can also be billed annually at a 20% discount, though the pricing page shows monthly prices only. Paid plans include monthly Vibe and API allowances (Vibe usage also has a weekly limit), and usage beyond them needs prepaid pay-as-you-go credits at API rates.",
+ "pricing_source": "https://mistral.ai/pricing",
+ "pricing_checked": "2026-12-28",
+ "tool_faq": "Is Le Chat still available? | Yes, under a new name. Mistral renamed Le Chat to Vibe on 28 May 2026. It still lives at chat.mistral.ai, and existing accounts, plans and conversations carried over.\nIs Mistral Vibe free? | Yes. The Free plan costs nothing and includes chat, web search, basic image generation and limited coding sessions, but the number of messages, searches and sessions is capped.\nHow much does Mistral Vibe Pro cost? | Pro is $14.99 a month before tax. Mistral's help centre says annual billing is available for Pro and Team at a 20% discount compared with monthly billing.\nWhat is the difference between Pro and Max? | Max costs $74.99 a month and includes everything in Pro with five times the Pro usage in Vibe and the API, plus priority access at busy times.\nDoes Mistral train on my Vibe data? | Mistral's pricing page says all paid plans can opt out of having their data used for model training. Check your account settings to confirm your choice.\nWhich devices does Mistral Vibe run on? | Vibe runs in the browser and has apps for iOS, Android, Windows, macOS and Linux, plus a command-line tool and a VS Code extension for coding.",
+ "seo_title": "Mistral Vibe (Le Chat) Review 2026: Plans & Pricing",
+ "seo_description": "Mistral Vibe, formerly Le Chat: Free, Pro, Max, Team and Enterprise prices in USD, key features, pros, cons and how it compares with ChatGPT and Claude.",
+ "sources": [
+  {
+   "title": "Mistral AI pricing",
+   "url": "https://mistral.ai/pricing",
+   "used_for": "Plan names, USD prices, tax note, plan features, storage and folder limits, scheduled-task limits, FAQ on Pro vs Free, training opt-out, pay-as-you-go credits, Enterprise deployment options"
+  },
+  {
+   "title": "Mistral AI pricing (English page)",
+   "url": "https://mistral.ai/en/pricing",
+   "used_for": "Plan taglines, storage per plan, project folders, FAQ details, absence of annual toggle and student plan"
+  },
+  {
+   "title": "Mistral AI pricing (EUR view)",
+   "url": "https://mistral.ai/pricing/?currency=eur",
+   "used_for": "Checked for EUR prices and an annual toggle; EUR figures were not readable"
+  },
+  {
+   "title": "Le Chat is now Vibe (Mistral Help Center)",
+   "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe",
+   "used_for": "Rename, modes, unchanged URL, accounts and conversations carried over"
+  },
+  {
+   "title": "Vibe gets to work (Mistral news)",
+   "url": "https://mistral.ai/news/vibe-agent/",
+   "used_for": "Rename date, Work and Code modes, connectors, Canvas, scheduled prompts, skills, sandboxes, retirement of Chat mode, platforms"
+  },
+  {
+   "title": "How can I upgrade or cancel my Vibe subscription? (Mistral Help Center)",
+   "url": "https://help.mistral.ai/en/articles/455205-how-can-i-upgrade-or-cancel-my-vibe-subscription",
+   "used_for": "Annual billing with 20% discount for Pro and Team; subscribing via web, App Store and Google Play"
+  },
+  {
+   "title": "Subscriptions (Mistral docs)",
+   "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
+   "used_for": "Monthly Vibe and API allowances, weekly Vibe limit, Max 5x Pro usage, pay-as-you-go credits"
+  },
+  {
+   "title": "Mistral Vibe overview (Mistral docs)",
+   "url": "https://docs.mistral.ai/mistral-vibe/overview",
+   "used_for": "Work, Code and legacy Chat modes; feature list; platforms"
+  },
+  {
+   "title": "Vibe Desktop release note (Mistral docs)",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-11-17-vibe-desktop",
+   "used_for": "Vibe Desktop for macOS and Windows and its features"
+  },
+  {
+   "title": "Mistral release notes",
+   "url": "https://docs.mistral.ai/resources/release-notes",
+   "used_for": "Vibe Desktop on Linux (10 December 2026), Vibe Slides (3 December 2026), Vibe Desktop (17 November 2026)"
+  },
+  {
+   "title": "Mistral 5 Nano and Flash (Mistral news)",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "used_for": "Mistral 5 Nano and Flash release date and availability to paid Vibe users; app download links"
+  },
+  {
+   "title": "Mistral newsroom",
+   "url": "https://mistral.ai/news",
+   "used_for": "Dates of recent announcements"
+  },
+  {
+   "title": "Agentic Search (Mistral news)",
+   "url": "https://mistral.ai/news/agentic-search/",
+   "used_for": "Background on Libraries search in Vibe (not cited on the page)"
+  },
+  {
+   "title": "Gen AI Flex directory pages for ChatGPT and Claude",
+   "url": "/ai-tools/chatgpt/",
+   "used_for": "ChatGPT Plus and Claude Pro $20/month figures used in the comparison (from the directory's chatgpt.json and claude.json, priced 2026-12-28)"
+  }
+ ],
+ "notes_for_owner": "1) Big change: Le Chat was renamed Mistral Vibe on 28 May 2026 (official news post and help article). I kept the slug mistral-le-chat as asked but set the title to 'Mistral Vibe (formerly Le Chat)'; you may want a new slug such as mistral-vibe with a redirect, and the excerpt, SEO title and FAQ mention both names so Le Chat searches still match. 2) Currency: the pricing page has a USD/EUR selector and shows USD ($14.99 Pro, $74.99 Max, $24.99/user Team, all excluding tax). I could not read the EUR figures from the EUR view, so none are given. 3) Annual billing: the help centre says Pro and Team can be billed annually at 20% off, but the pricing page shows no annual toggle or annual prices, so I did not state an annual dollar figure. 4) The Team card also shows '$50 /mo' next to 'Users' with no explanation; it may mean a two-seat minimum, but this is not stated, so I left it out. 5) Max plan: listed on the official pricing page and billing docs; third-party coverage dates it to about 22 December 2026, but I found no official launch post, so the 'December 2026' date in the Recent changes list rests on secondary sources. Please confirm or remove the month. 6) Models: the pricing page lists Mistral 5 Flash and Nano for Pro, Max and Team, and the Mistral 5 post says the previews are for 'all paid users'; the Free plan's model is not stated. The pricing FAQ still recommends Mistral Large 4 for most tasks; I did not name a default model. 7) Student/Education plan: third-party sites report it was dropped from the pricing page around mid-December 2026; the official pricing page shows no student offer today, so it is left out. 8) Linux: the Vibe Desktop article says Linux is 'coming soon', but a 10 December 2026 release note is titled 'Vibe Desktop on Linux' and the Mistral 5 post links Linux AppImage and Debian/Ubuntu downloads, so I listed Linux. 9) The pricing page feature table was hard to read (column alignment unclear); I used only values that the plan cards, FAQ or docs state clearly. The Free card mentions '100+ connectors' while the table shows '100'. 10) Training: the pricing page says paid plans can opt out of model training; I found no official statement on the Free plan default, so none is made. 11) Mobile store prices may differ from web prices; the help centre only says Pro can be bought in the iOS and Android apps. 12) Rival comparisons are general. The $20/month figures for ChatGPT Plus and Claude Pro come from this directory's own chatgpt.json and claude.json (checked 2026-12-28), not from a fresh read of those vendors' pages; ChatGPT also has a cheaper Go plan ($8), so 'Pro costs less than the usual price of rival paid plans' refers to Plus/Pro tiers. Recheck if those pages change. 13) The Chat mode retirement has no published date."
+}

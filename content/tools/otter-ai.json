@@ -1,0 +1,100 @@
+{
+  "slug": "otter-ai",
+  "title": "Otter.ai",
+  "excerpt": "AI meeting notetaker that transcribes Zoom, Teams and Google Meet calls, writes summaries and answers questions about past meetings. Free plan available.",
+  "content_html": "<p>Otter.ai is an AI meeting assistant that records and transcribes conversations, then turns them into summaries, action items and a searchable archive. Its Notetaker can join Zoom, Microsoft Teams and Google Meet calls from your calendar, and the Mac and Windows desktop app can capture audio from any meeting or an in-person conversation without a bot appearing in the call. There are also mobile apps for iOS and Android, a web app and a Chrome extension.</p><h3>What it does well</h3><p>Otter's core strength is live transcription with speaker labels, paired with AI Chat, which lets you ask questions about one meeting or across many. Paid plans add custom vocabulary for names and jargon, exports to PDF, DOCX and SRT, and integrations with Salesforce, HubSpot and Zapier. Business and Enterprise plans lift the cap on meeting minutes, allow conversations up to four hours long, and add admin tools such as activity logs and usage analytics. Enterprise adds SSO, SCIM, an API with webhooks and an optional HIPAA add-on.</p><h3>Recent changes</h3><ul><li>April 2026: Otter rebuilt AI Chat, expanded its MCP server so tools such as ChatGPT and Claude can use your meeting history, added connectors that pull data from Gmail, Google Drive, Notion, Jira and Salesforce, and released the desktop app for Mac and Windows.</li><li>July 2026: Live Assist arrived for Enterprise customers. It shows private tip cards during a call, such as questions to ask or points still to cover.</li><li>October 2026: Work Mode launched for all paid plans. It prepares pre-meeting briefs and drafts follow-up emails and CRM updates for you to review. Otter said Live Assist would reach all paid plans in the following weeks.</li><li>November 2026: Otter added 13 transcription languages, bringing the total to 17, with 14 more listed as coming soon.</li></ul><h3>Limits to know about</h3><p>The free Basic plan is small: 300 transcription minutes a month, a 30-minute cap per conversation, three lifetime file imports and access to only your 25 most recent conversations. Pro raises that to 1,200 minutes a month and 90 minutes per conversation, which may still be tight for people in back-to-back meetings. Minutes reset each billing month and do not roll over. AI Chat queries are also capped on every plan.</p><p>Recording other people raises consent questions, and recording laws differ by country and state. Otter's terms make the account holder responsible for getting any permission needed. In August 2025 a proposed class action filed in US federal court in California alleged that Otter recorded meeting participants without their consent and used the recordings for AI training; Otter has not been found liable, and teams should review their own notetaker settings and policies.</p><h3>How it compares</h3><p><a href=\"/ai-tools/fireflies-ai/\">Fireflies.ai</a> is the closest independent rival, also built around a meeting bot, transcripts and CRM integrations. If your company already pays for Microsoft 365 or Google Workspace, <a href=\"/ai-tools/microsoft-copilot/\">Microsoft Copilot</a> in Teams or <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> in Meet can take notes inside the meeting tool you already use, though they are tied to one platform. Otter makes the most sense when your meetings are spread across Zoom, Teams and Meet, or when you also want to record in-person conversations and lectures.</p>",
+  "price_type": "freemium",
+  "official_url": "https://otter.ai/",
+  "company": "Otter.ai",
+  "platforms": "Web, iOS, Android, Windows, macOS, Chrome extension",
+  "verdict": "Otter.ai is a mature meeting notetaker that works across Zoom, Teams and Google Meet, with live transcripts, AI summaries and a chat tool for searching past meetings. The free plan is fine for trying it, but its 30-minute cap and 25-conversation history rule it out for regular use. Pro is good value on annual billing, while teams with many long meetings will need Business for unlimited meeting minutes.",
+  "best_for": "Professionals whose meetings are split across Zoom, Teams and Google Meet\nSales and customer teams that want call notes synced to Salesforce or HubSpot\nStudents and teachers recording lectures (with an .edu discount on Pro)\nJournalists and researchers transcribing interviews\nPeople who want bot-free recording through a desktop app",
+  "not_for": "Teams fully inside Microsoft 365 or Google Workspace that already pay for Copilot or Gemini\nFree users with meetings longer than 30 minutes\nOrganisations that need SSO but have fewer than 100 users, since SSO and SCIM are Enterprise-only with a 100-user minimum\nAnyone recording people who have not agreed to be recorded",
+  "hands_on": "",
+  "key_features": "Otter Notetaker: joins Zoom, Microsoft Teams and Google Meet calls from your calendar to transcribe them\nLive transcription: real-time transcript with speaker identification\nAI Chat: ask questions about one meeting or across your meeting history, with connectors to Gmail, Google Drive, Notion and Jira\nDesktop app: records meetings and in-person talks on Mac and Windows without a bot joining\nWork Mode: pre-meeting briefs plus drafted follow-up emails and CRM updates on paid plans\nIntegrations: Salesforce, HubSpot and Zapier on paid plans, plus an MCP server for outside AI tools\nCustom vocabulary: teach Otter names and terms it should recognise\nEnterprise controls: SSO, SCIM, API and webhooks, and a HIPAA add-on",
+  "use_cases_text": "Getting automatic notes and action items from team meetings\nLogging sales calls and pushing notes into a CRM\nRecording and summarising lectures or training sessions\nTranscribing interviews for articles or research\nSearching past meetings for decisions and commitments\nPreparing for a meeting with a brief built from earlier conversations",
+  "pros": "Works across Zoom, Teams and Google Meet rather than one platform\nFree plan with live transcription, speaker labels and AI Chat\nBusiness plan removes the monthly cap on meeting minutes\nDesktop app records without a bot joining the call\nAnnual Pro billing costs about half the monthly price",
+  "cons": "Free plan caps each conversation at 30 minutes and keeps only 25 conversations\nPro's 1,200 monthly minutes and 90-minute limit can run out for heavy users\nAI Chat queries are capped on every plan\nSSO and SCIM need Enterprise with a 100-user minimum\nRecording consent is the account holder's job, and Otter faces a proposed class action over recording practices",
+  "pricing_plans": "Basic | Free | 300 minutes/user/month; 30 minutes per conversation; 3 lifetime file imports; 25 most recent conversations; 20 AI Chat queries/month; 1 meeting at a time; Zoom, Teams and Meet; iOS and Android apps\nPro | $16.99/user/month (billed monthly) or $8.33/user/month ($99.99/year, billed annually) | 1,200 minutes/user/month; 90 minutes per conversation; 10 file imports/month; unlimited history; 50 AI Chat queries/month; 2 concurrent meetings; PDF, DOCX and SRT export; Zapier; Salesforce/HubSpot sync for 1 user; up to 5 users\nBusiness | $30/user/month (billed monthly) or $19.99/user/month (billed annually) | Unlimited meeting and recording minutes; imports up to 6,000 minutes/user/month; 4 hours per conversation; unlimited imports; 200 AI Chat queries/month; 3 concurrent meetings; custom AI workflows; admin analytics; CRM sync for 5 users; up to 25 users\nEnterprise | Contact sales | Everything in Business; unlimited users; SSO and SCIM (100-user minimum); Live Assist; Otter Sales Notetaker; API and webhooks; custom integrations; HIPAA add-on; Customer Success Program",
+  "pricing_detail": "Prices are in USD per user. Otter says annual billing is about 50% cheaper than monthly on Pro and about 33% cheaper on Business; students and teachers with an .edu email get 20% off Pro ($13.59/month or $79.99/year), and first-time Business monthly subscribers get 20% off for three months. Transcription minutes reset each billing month and do not roll over.",
+  "pricing_source": "https://otter.ai/pricing",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is Otter.ai free? | Yes. The Basic plan is free and includes 300 transcription minutes per user each month, but each conversation is capped at 30 minutes and only your 25 most recent conversations stay available.\nHow much does Otter.ai Pro cost? | Pro costs $16.99 per user per month on monthly billing, or $99.99 per user per year on annual billing, which works out to $8.33 a month. It includes 1,200 minutes a month and up to 90 minutes per conversation.\nDoes Otter.ai have unlimited minutes? | Business and Enterprise have unlimited meeting and recording minutes. Imported audio and video files are still capped at 6,000 minutes per user per month. Basic and Pro have fixed monthly minute limits that do not roll over.\nWhich meeting apps does Otter.ai work with? | Otter Notetaker joins Zoom, Microsoft Teams and Google Meet. The Mac and Windows desktop app can also record other calls and in-person conversations without a bot joining.\nHow many languages does Otter.ai support? | Otter says it supports 17 transcription languages as of November 2026, including English, Spanish, French, German, Japanese and Mandarin Chinese, with 14 more listed as coming soon.\nDo I need consent to record meetings with Otter.ai? | Often, yes. Recording laws differ by country and state, and Otter's terms make the account holder responsible for getting any permission needed. Tell participants when a notetaker is recording.",
+  "seo_title": "Otter.ai Review 2026: Plans, Pricing & Who It's For",
+  "seo_description": "Otter.ai AI meeting notetaker: Basic, Pro, Business and Enterprise prices in USD, minute limits, key features, pros, cons and how it compares with rivals.",
+  "sources": [
+    {
+      "title": "Otter.ai pricing",
+      "url": "https://otter.ai/pricing",
+      "used_for": "Plan names, USD monthly and annual prices, minute and conversation limits, AI Chat caps, plan features, platforms, .edu discount"
+    },
+    {
+      "title": "Otter.ai pricing (Markdown version, last updated 2026-10-27)",
+      "url": "https://otter.ai/pricing.md",
+      "used_for": "Confirmation of US list prices, $99.99/year Pro total, SSO/SCIM 100-user minimum, annual discount percentages, Business promo, minutes not rolling over, payment methods"
+    },
+    {
+      "title": "Otter.ai homepage",
+      "url": "https://otter.ai/",
+      "used_for": "Official URL and product positioning"
+    },
+    {
+      "title": "When will my monthly minutes reset? (Otter Help Center)",
+      "url": "https://help.otter.ai/hc/en-us/articles/25205539848343-When-will-my-monthly-minutes-reset",
+      "used_for": "Minutes reset on billing anniversary and do not carry over (read via search snippet; page returned 403)"
+    },
+    {
+      "title": "Conversation, import, and app limits on the Basic free plan (Otter Help Center)",
+      "url": "https://help.otter.ai/hc/en-us/articles/360047538094-Conversation-import-and-app-limits-on-the-Basic-free-plan",
+      "used_for": "Free plan limits cross-check (search snippet only)"
+    },
+    {
+      "title": "Otter Desktop App",
+      "url": "https://otter.ai/desktop",
+      "used_for": "Mac and Windows desktop app, bot-free recording of meetings and in-person conversations"
+    },
+    {
+      "title": "Otter Desktop App (Mac & Windows) (Otter Help Center)",
+      "url": "https://help.otter.ai/hc/en-us/articles/35973988280215-Otter-Desktop-App-Mac-Windows",
+      "used_for": "Desktop OS support (search snippet only; page returned 403)"
+    },
+    {
+      "title": "Otter.ai Launches Conversational Knowledge Engine (Otter blog, 28 April 2026)",
+      "url": "https://otter.ai/blog/otter-ai-evolves-from-ai-notetaker-to-create-100b-enterprise-conversational-knowledge-engine-market",
+      "used_for": "Rebuilt AI Chat, AI Chat connectors, expanded MCP server, Otter for Desktop"
+    },
+    {
+      "title": "Otter.ai Introduces Live Assist (Otter blog, 21 July 2026)",
+      "url": "https://otter.ai/blog/otter-ai-introduces-live-assist-the-first-live-coaching-agent-for-every-call",
+      "used_for": "Live Assist description, Enterprise availability, supported platforms"
+    },
+    {
+      "title": "Otter Rethinks the Meeting (Otter blog, 27 October 2026)",
+      "url": "https://otter.ai/blog/otter-rethinks-the-meeting-new-ai-preps-you-coaches-you-and-follows-through",
+      "used_for": "Work Mode for all paid plans, Live Assist rollout to paid plans"
+    },
+    {
+      "title": "Otter.ai Announces 27 New Languages (Otter blog, 10 November 2026)",
+      "url": "https://otter.ai/blog/otter-ai-announces-its-biggest-multilingual-leap-yet-27-new-languages-and-multilingual-capabilities",
+      "used_for": "17 languages available now, 14 coming soon"
+    },
+    {
+      "title": "Class-action suit claims Otter AI secretly records private work conversations (NPR via KPBS, 15 August 2025)",
+      "url": "https://www.kpbs.org/news/science-technology/2025/08/15/class-action-suit-claims-otter-ai-secretly-records-private-work-conversations",
+      "used_for": "Proposed class action filed in N.D. California, allegations, Otter privacy policy wording"
+    },
+    {
+      "title": "Class-action suit claims Otter AI secretly records private work conversations (NPR)",
+      "url": "https://www.npr.org/2025/08/15/g-s1-83087/otter-ai-transcription-class-action-lawsuit",
+      "used_for": "Original NPR report on the lawsuit (fetch timed out; content read via KPBS republication)"
+    }
+  ],
+  "notes_for_owner": "1) Regional pricing: the rendered otter.ai/pricing page showed discounted Pro prices ($8.49 monthly, $4.17 annual) with a footnote saying they are valid only with an India-issued card, plus a '2027 Head Start Sale' banner offering 40% off annual Pro and Business with promo codes. I used the standard US list prices ($16.99 / $8.33 Pro; $30 / $19.99 Business), which match otter.ai/pricing.md (last updated 2026-10-27). Please check the page from a US connection. 2) Temporary offers (holiday sale, Business 20% off for 3 months) are mentioned only in pricing_detail for the Business promo; the sale is left out. 3) Live Assist: the July 2026 post says Enterprise only; the 27 October 2026 post says it would reach all paid plans 'over the next few weeks'. I could not confirm whether that has happened, so the page lists it under Enterprise and says it was promised for paid plans. 4) Work Mode is 'available today for all paid users' per the October post; automatic pre-meeting briefs were described as upcoming, so I did not claim them. 5) Help centre pages returned HTTP 403 to my fetcher; minute-reset details came from search-result snippets of the official help article and match the pricing page ('reset monthly, no roll over'). 6) Lawsuit: Brewer v. Otter.ai (N.D. Cal., filed 15 August 2025), later consolidated as In re Otter.ai Privacy Litigation according to search snippets of court filings; I did not verify the current status, rulings or any settlement, so the page only says it was filed and that no liability has been found. Please re-check before publishing. The NPR original timed out; I read the NPR text republished on KPBS. 7) Desktop app OS minimums (macOS 13+, Windows 10+) came from a help-centre search snippet only, so they are left off the page. 8) Fireflies.ai (/ai-tools/fireflies-ai/) is linked as instructed; it is not in the style guide's directory list but a fireflies-ai.json draft now exists, so publish both together. 9) Rival descriptions (Fireflies, Copilot in Teams, Gemini in Meet) are general and were not checked against those vendors' pages today; no rival prices are given. 10) The pricing page also lists 'Assist: call objectives + live coaching' and 'AI Chat with Salesforce' without a clear plan label; left out. 11) In-app purchase prices through Apple or Google may differ from web prices. 12) use_cases chosen: productivity, research-fact-checking (interview and meeting search) and marketing (sales call notes); adjust if you prefer only productivity.",
+  "new_tool": true,
+  "tool_category": "productivity",
+  "use_cases": [
+    "productivity",
+    "research-fact-checking",
+    "marketing"
+  ]
+}

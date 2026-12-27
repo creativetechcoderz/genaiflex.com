@@ -1,0 +1,96 @@
+{
+  "slug": "deepseek",
+  "title": "DeepSeek",
+  "excerpt": "A free AI chat assistant with reasoning and web search, plus a low-cost pay-per-token API and open-weight models for developers.",
+  "content_html": "<p>DeepSeek is an AI assistant and model family from DeepSeek, an AI company based in Hangzhou, China. Most people meet it through the free chat app on the web, iOS and Android, where you can ask questions, switch on step-by-step reasoning (DeepThink) and let it search the web. Developers use the same models through a pay-per-token API, and the company also publishes model weights under the MIT licence for anyone who wants to run them on their own hardware.</p>\n<h3>What it does well</h3>\n<ul>\n<li>Cost: the chat app is free, and API prices are low per million tokens, with an extra 50% off outside peak hours.</li>\n<li>Long inputs: both API models accept up to 1 million tokens of context, so large documents and codebases fit in one request.</li>\n<li>Open weights: the latest Flash model is on Hugging Face under the MIT licence, which matters for teams that need to self-host.</li>\n<li>Developer fit: the API works with both OpenAI-style and Anthropic-style client code, supports tool calls and JSON output, and adds built-in web search, URL reading and file parsing.</li>\n</ul>\n<h3>How it has changed recently</h3>\n<p>2026 has been busy. A V4 preview arrived in April, and V4-Pro became generally available in August, reached in the app through Expert Mode. August also brought adjustable reasoning effort (low, high and max) and separate peak and off-peak API rates. In November DeepSeek opened the app's own tools to developers: web search, deeper search during reasoning, file input, URL reading and safety checks, plus standalone search, fetch, OCR, text-to-speech and speech-to-text APIs. On 14 December it released V4.1-Flash-1214, which focuses on agent work, parallel tool calls and longer tasks, and is now live in the web app, mobile app and API. There is also DeepSeek Harness, an open-source agent desktop app for Windows and Apple-chip Macs, still labelled a preview.</p>\n<h3>Things to know before you use it</h3>\n<p>DeepSeek's privacy policy says personal data is processed and stored in the People's Republic of China, and that prompts and uploaded files may be used to train its models unless you opt out. If you handle client or regulated data, read the policy and check your organisation's rules first. DeepSeek's own announcement also says the new Flash model still trails the leading closed models on overall benchmarks.</p>\n<h3>How it compares</h3>\n<p><a href=\"/ai-tools/chatgpt/\">ChatGPT</a> offers a wider set of built-in tools, such as image creation, voice and agents, across free and paid plans. <a href=\"/ai-tools/claude/\">Claude</a> is a strong pick for long writing and coding work and has business plans with admin controls. <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> fits best if you live in Google's apps. DeepSeek's case is simpler: a capable free chat app, very low API prices and open weights. What it does not offer is a paid consumer tier, a team workspace or the range of extras the other three provide.</p>",
+  "price_type": "freemium",
+  "official_url": "https://www.deepseek.com/",
+  "company": "DeepSeek",
+  "platforms": "Web, iOS, Android, Windows, macOS",
+  "verdict": "DeepSeek gives you a capable AI assistant for free and one of the cheapest APIs around, with open weights for teams that want to self-host. It suits cost-conscious developers and anyone happy with a plain chat experience. It has no paid consumer plan or team workspace, and because its privacy policy says data is stored in China, many businesses will need to check their own rules before using the hosted app.",
+  "best_for": "People who want a capable AI chat assistant at no cost\nDevelopers building apps who need low per-token API prices\nTeams that want open-weight models they can run on their own servers\nCoding, reasoning and agent work on long inputs of up to 1 million tokens via the API",
+  "not_for": "Organisations whose rules do not allow data to be stored in China\nTeams that need a managed workspace with admin controls, SSO or seat billing\nUsers who want built-in image generation or video creation in one app",
+  "hands_on": "",
+  "key_features": "DeepThink: shows step-by-step reasoning before answering harder questions\nExpert Mode: uses the larger V4-Pro model in the chat app for tougher tasks\nWeb search: looks up current information and can cite pages\n1M-token context: both API models accept very long documents and codebases\nBuilt-in API tools: web search, URL reading, file parsing and safety checks handled server-side\nOpenAI and Anthropic compatible API: works with existing client code and supports tool calls and JSON output\nOpen weights: V4.1-Flash-1214 weights published on Hugging Face under the MIT licence\nDeepSeek Harness: open-source agent desktop app for Windows and Apple-chip Macs (preview)",
+  "use_cases_text": "Asking questions, explaining topics and working through maths or logic problems\nWriting, debugging and reviewing code\nSummarising long reports, papers or contracts\nResearching current topics with web search turned on\nPowering chatbots, agents and internal tools through the API",
+  "pros": "Free chat app on web, iOS and Android\nVery low API prices, halved again during off-peak hours\nOpen weights under the MIT licence for self-hosting\n1M-token context and built-in search and file tools in the API",
+  "cons": "Privacy policy says personal data is processed and stored in China\nPrompts may be used for training unless you opt out\nNo paid consumer tier, team plan or admin console\nBy DeepSeek's own account, the newest Flash model still trails top closed models overall",
+  "pricing_plans": "Chat app | Free | Web and mobile chat with DeepThink reasoning, web search and Expert Mode (V4-Pro)\nAPI: deepseek-flash (V4.1-Flash) | $0.30 per 1M input tokens and $1.20 per 1M output tokens at peak; half price off-peak | 1M context, thinking and non-thinking modes, vision, tool calls, JSON output; cached input from $0.003 per 1M tokens\nAPI: deepseek-v4-pro | $1.32 per 1M input tokens and $3.96 per 1M output tokens at peak; half price off-peak | 1M context, thinking and non-thinking modes, tool calls, JSON output (no vision); cached input from $0.022 per 1M tokens\nAPI: Search and Fetch | $0.75 per 1,000 successful requests | Standalone web and image search, and web page fetching\nAPI: OCR, text-to-speech, speech-to-text | $0.225 per 1,000 pages (OCR); $0.45 per 10,000 characters (TTS); $0.116 per audio hour (ASR) | Speech prices are half these list rates during a limited-time offer",
+  "pricing_detail": "The chat app is free; the API is prepaid and billed per token. Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays (excluding Chinese public holidays); all other times are billed at the 50% off-peak rate. Prices shown are cache-miss input and output at the peak rate, and DeepSeek says prices may change.",
+  "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+  "pricing_checked": "2026-12-28",
+  "tool_faq": "Is DeepSeek free? | Yes. The web chat and the iOS and Android apps are free to use. Only the developer API is paid, billed per token from a prepaid balance.\nWhich model does DeepSeek use now? | The default is DeepSeek-V4.1-Flash-1214, released on 14 December 2026. The larger DeepSeek-V4-Pro is available in the app through Expert Mode and in the API as deepseek-v4-pro.\nHow much does the DeepSeek API cost? | At peak times deepseek-flash costs $0.30 per million input tokens and $1.20 per million output tokens, and deepseek-v4-pro costs $1.32 and $3.96. Off-peak rates are half those prices.\nCan I run DeepSeek models myself? | Yes. DeepSeek publishes the V4.1-Flash-1214 weights on Hugging Face under the MIT licence, though the model is large and needs serious hardware.\nWhere does DeepSeek store my data? | Its privacy policy says personal data is processed and stored in the People's Republic of China, and that inputs may be used for training unless you opt out by contacting DeepSeek.\nHow does DeepSeek compare with ChatGPT? | DeepSeek is free in its app and much cheaper to use through an API, and its weights are open. ChatGPT has more built-in tools, such as image creation and voice, and offers paid plans for individuals and teams.",
+  "seo_title": "DeepSeek Review 2026: Free App, API Pricing & Who It's For",
+  "seo_description": "DeepSeek review: a free AI chat app with reasoning and search, low API prices for V4.1-Flash and V4-Pro, open weights, privacy notes and how it compares.",
+  "sources": [
+    {
+      "title": "DeepSeek homepage",
+      "url": "https://www.deepseek.com/",
+      "used_for": "Products (web chat, mobile app, Harness desktop, API platform), latest model V4.1-Flash-1214"
+    },
+    {
+      "title": "DeepSeek homepage (English)",
+      "url": "https://www.deepseek.com/en/",
+      "used_for": "DeepThink and Search chat features, product links"
+    },
+    {
+      "title": "DeepSeek download page",
+      "url": "https://www.deepseek.com/download/",
+      "used_for": "Official apps: iOS, Android (APK), Windows and macOS (Harness)"
+    },
+    {
+      "title": "DeepSeek Harness",
+      "url": "https://www.deepseek.com/harness/",
+      "used_for": "Harness agent desktop app: preview status, platforms, open source (MIT), features"
+    },
+    {
+      "title": "DeepSeek API: Models & Pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "used_for": "API model names, context, max output, features, all USD prices, peak/off-peak hours, tool prices, billing notes"
+    },
+    {
+      "title": "DeepSeek API docs",
+      "url": "https://api-docs.deepseek.com/",
+      "used_for": "OpenAI- and Anthropic-compatible base URLs, model names"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 release (14 Dec 2026)",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "used_for": "Release date, agent and parallel tool-call improvements, availability on web/app/API, benchmark caveat, list of 2026 releases"
+    },
+    {
+      "title": "DeepSeek-V4-Pro GA release (13 Aug 2026)",
+      "url": "https://api-docs.deepseek.com/news/news260813/",
+      "used_for": "V4-Pro via Expert Mode, adjustable reasoning effort, Responses API, peak/off-peak pricing introduction"
+    },
+    {
+      "title": "DeepSeek Full-Suite App API release (13 Nov 2026)",
+      "url": "https://api-docs.deepseek.com/news/news261113/",
+      "used_for": "Built-in API tools (search, file input, URL reading, safety checks) and standalone APIs"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 on Hugging Face",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "used_for": "MIT licence for weights, 1M context"
+    },
+    {
+      "title": "DeepSeek Privacy Policy",
+      "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      "used_for": "Data stored in PRC, inputs used for training, opt-out; last updated 10 Feb 2026"
+    },
+    {
+      "title": "DeepSeek on the Apple App Store",
+      "url": "https://apps.apple.com/us/app/deepseek-ai-assistant/id6737597349",
+      "used_for": "App is free, no in-app purchases listed, seller name, Instant/Expert/Vision modes note"
+    }
+  ],
+  "notes_for_owner": "1) No official page states the chat app's usage limits; I said only that it is free (App Store lists it as Free with no in-app purchases). 2) The App Store notes (v2.5.0) say Instant, Expert and Vision modes were unified, while the Aug 2026 news says V4-Pro is reached via Expert Mode; the current app UI could not be checked (chat.deepseek.com returned 403), so please confirm Expert Mode still appears. 3) Android: the official download page links a direct APK; I could not verify a Google Play listing. 4) 'Windows, macOS' in platforms refers to DeepSeek Harness, a separate preview agent desktop app (Apple-chip Macs only); its pricing is not stated, so it is not in the plans. 5) Pricing plan lines show peak cache-miss input rates; off-peak is 50% less. Fetch/search tool calls made inside model calls have not been billed separately since 18 Nov 2026 (results count as input tokens). Speech discount is 'limited-time' with no end date shown. 6) The page does not mention government-device bans; I found no official primary source in this session, so left them out. Add only with a reliable cited source. 7) Training opt-out is by emailing privacy@deepseek.com per the privacy policy summary; worth a quick human check. 8) Hugging Face shows 763B total parameters; I left that number out of the page. 9) The V4-Pro release news page did not say whether V4-Pro weights are open, so the page claims open weights only for V4.1-Flash-1214.",
+  "new_tool": true,
+  "tool_category": "chatbots-assistants",
+  "use_cases": [
+    "productivity",
+    "coding-development",
+    "research-fact-checking",
+    "content-creation"
+  ]
+}
