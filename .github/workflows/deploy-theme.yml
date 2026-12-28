@@ -57,6 +57,7 @@ jobs:
           export LFTP_PASSWORD=$(printf '%s' "$FTP_PASSWORD" | tr -d '\r\n')
           alt="${dir#/}"; alt="${alt#public_html/}"
           echo "host length ${#host}, user length ${#user}, target ${dir}"
+          for attempt in 1 2 3; do
           lftp -c "
             set ftp:ssl-allow yes;
             set ssl:verify-certificate no;
@@ -66,7 +67,10 @@ jobs:
             open -u '$user' --env-password 'ftp://$host';
             pwd; cd '$dir' || cd '/$alt' || cd '/public_html/$alt' || (cls -1 /; cls -1 /public_html; cls -1 /public_html/wp-content/themes; exit 1);
             mirror --reverse --only-newer --no-perms --verbose=1 genai-flex/ ./;
-          "
+          " && break
+          [ "$attempt" = 3 ] && exit 1
+          echo "FTP attempt $attempt failed; retrying in 30 seconds."; sleep 30
+          done
 
       - name: Check the live theme version
         if: steps.check.outputs.ready == 'yes'
@@ -76,3 +80,10 @@ jobs:
           live=$(curl -s "https://genaiflex.com/wp-content/themes/genai-flex/style.css?v=$GITHUB_RUN_ID" | grep -m1 '^Version:' | awk '{print $2}')
           echo "repo $want, live $live"
           [ "$want" = "$live" ] || { echo "::warning::Live version $live does not match $want yet (cache?)"; }
+
+      # One uncached request runs the theme's updates folder (new news stories, tool pages)
+      # straight away; the runner then clears the page cache itself.
+      - name: Apply content updates
+        if: steps.check.outputs.ready == 'yes'
+        run: |
+          curl -s -o /dev/null -w "home %{http_code}\n" "https://genaiflex.com/?gaf_apply=$GITHUB_RUN_ID-$RANDOM"

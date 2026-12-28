@@ -1,0 +1,87 @@
+# Publishes the daily AI news story written by the cloud news task.
+#
+# The task pushes a branch named claude/news-YYYY-MM-DD that adds only:
+#   genai-flex/updates/YYYY-MM-DD-NN-news-<slug>.json   (the story, type ai_news)
+#   content/news/YYYY-MM-DD-<slug>.json                 (source copy)
+# This workflow checks that nothing else changed, copies those files onto main and
+# starts the theme deploy. Any other change makes it stop without publishing.
+name: Publish daily news
+
+on:
+  push:
+    branches: ["claude/news-**"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: publish-news
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Check the branch only adds news files
+        run: |
+          git fetch origin main
+          base=$(git merge-base origin/main HEAD)
+          git diff --name-status "$base" HEAD > changes.txt
+          cat changes.txt
+          [ -s changes.txt ] || { echo "::error::No changes."; exit 1; }
+          python3 - <<'PY'
+          import json, re, sys
+          ok = True
+          files = []
+          for line in open("changes.txt"):
+              parts = line.rstrip("\n").split("\t")
+              status, path = parts[0], parts[-1]
+              upd = re.fullmatch(r"genai-flex/updates/\d{4}-\d{2}-\d{2}-\d{2}-news-[a-z0-9-]+\.json", path)
+              src = re.fullmatch(r"content/news/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json", path)
+              if status != "A" or not (upd or src):
+                  print(f"::error::Not allowed: {status} {path}"); ok = False; continue
+              data = json.load(open(path, encoding="utf-8"))
+              if isinstance(data, list):
+                  items = data
+              elif isinstance(data, dict):
+                  items = data.get("items", [data])
+              else:
+                  items = []
+              if upd:
+                  if not items or any(not isinstance(i, dict) or i.get("type") != "ai_news" for i in items):
+                      print(f"::error::{path} must contain only ai_news items"); ok = False
+                  for i in items:
+                      for k in ("slug", "title", "excerpt", "content_html", "seo_title", "seo_description", "news_sources"):
+                          if not str(i.get(k, "")).strip():
+                              print(f"::error::{path}: {i.get('slug')} is missing {k}"); ok = False
+                      if re.search(r"<script|<iframe|<style|\son\w+\s*=", str(i.get("content_html", "")), re.I):
+                          print(f"::error::{path}: unsafe HTML"); ok = False
+              files.append(path)
+          open("files.txt", "w").write("\n".join(files) + "\n")
+          sys.exit(0 if ok else 1)
+          PY
+
+      - name: Copy the files onto main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          branch_sha=$(git rev-parse HEAD)
+          git checkout -B main origin/main
+          xargs -a files.txt git checkout "$branch_sha" --
+          git add -A
+          git commit -m "AI news: ${GITHUB_REF_NAME#claude/}"
+          git push origin main
+
+      - name: Deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-theme.yml --ref main --repo "$GITHUB_REPOSITORY"
+
+      - name: Remove the news branch
+        run: git push origin --delete "$GITHUB_REF_NAME" || true
