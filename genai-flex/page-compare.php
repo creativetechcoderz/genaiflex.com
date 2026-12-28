@@ -15,6 +15,25 @@ get_header();
       <p class="comparison-note">These are starting points, not hands-on benchmark scores. Verify current features, pricing and terms on official provider websites.</p>
     </header>
 
+    <?php $gaf_comparisons = function_exists( 'genai_flex_comparison_links' ) ? genai_flex_comparison_links() : []; ?>
+    <?php if ( $gaf_comparisons ) : ?>
+      <h2 class="gaf-compare-heading">Head-to-head comparisons</h2>
+      <div class="tools-grid gaf-compare-grid">
+        <?php foreach ( $gaf_comparisons as $gaf_c ) : ?>
+          <article class="tool-card">
+            <div class="card-top">
+              <div class="tool-icon" aria-hidden="true">🆚</div>
+              <div class="card-meta">
+                <div class="tool-name"><a href="<?php echo esc_url( $gaf_c['url'] ); ?>"><?php echo esc_html( $gaf_c['title'] ); ?></a></div>
+                <div class="tool-company"><?php echo esc_html( $gaf_c['label'] ); ?>: plans, prices and which one to choose.</div>
+              </div>
+            </div>
+          </article>
+        <?php endforeach; ?>
+      </div>
+      <h2 class="gaf-compare-heading">More matchups to explore</h2>
+    <?php endif; ?>
+
     <div class="tools-grid">
       <article class="tool-card">
         <div class="card-top">

@@ -248,6 +248,18 @@ if ( have_posts() ) :
             </dl>
           </section>
 
+          <?php $gaf_cmp = function_exists( 'genai_flex_comparison_links' ) ? genai_flex_comparison_links( get_post_field( 'post_name', $id ) ) : []; ?>
+          <?php if ( $gaf_cmp ) : ?>
+            <section class="gaf-compare-box">
+              <h2>Compare</h2>
+              <ul class="similar-tools">
+                <?php foreach ( $gaf_cmp as $gaf_c ) : ?>
+                  <li><a href="<?php echo esc_url( $gaf_c['url'] ); ?>"><?php echo esc_html( $gaf_c['title'] ); ?></a></li>
+                <?php endforeach; ?>
+              </ul>
+            </section>
+          <?php endif; ?>
+
           <section>
             <h2>Similar Tools</h2>
             <ul class="similar-tools">

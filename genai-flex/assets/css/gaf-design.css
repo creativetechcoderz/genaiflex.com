@@ -76,3 +76,13 @@
 /* FAQs page: the H1 spans the full width above the image and the questions */
 .page-id-4864 .elementor-element-7b4a1fc > .e-con-inner{--flex-wrap:wrap;flex-wrap:wrap!important;align-items:flex-start;}
 .page-id-4864 .elementor-element-7b4a1fc > .e-con-inner > .elementor-element-gaf41h1{flex:0 0 100%!important;width:100%!important;max-width:100%!important;height:auto!important;}
+
+/* Tables in pages (comparison pages, v1.3.6) */
+.page-default .page-content table{width:100%;border-collapse:collapse;margin:16px 0 22px;font-size:15px;line-height:1.5}
+.page-default .page-content th,.page-default .page-content td{border:1px solid #dfe5ee;padding:9px 12px;text-align:left;vertical-align:top;color:#344256}
+.page-default .page-content thead th{background:#f3f6fb;color:#17212f;font-weight:700}
+.page-default .page-content tbody th{background:#fafbfd;color:#17212f;font-weight:600;white-space:nowrap}
+.page-default .page-content h3+table{margin-top:8px}
+@media(max-width:760px){.page-default .page-content table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.page-default .page-content th,.page-default .page-content td{min-width:140px}}
+.gaf-compare-heading{margin:26px 0 14px;font-size:clamp(1.3rem,2vw,1.6rem)}
+.gaf-compare-grid{margin-bottom:10px}

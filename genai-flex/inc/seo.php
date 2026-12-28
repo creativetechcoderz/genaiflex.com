@@ -332,3 +332,33 @@ add_action( 'wp_head', function () {
     }
     printf( "<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:title\" content=\"%s\" />\n<meta name=\"twitter:description\" content=\"%s\" />\n<meta name=\"twitter:image\" content=\"%s\" />\n", esc_attr( $title ), esc_attr( $desc ), esc_url( $img ) );
 }, 30 );
+
+/* ---------------------------------------------------------------------------
+ * Head-to-head comparison pages (v1.3.6). Pages are published from the updates folder;
+ * this list links them from /compare/ and from the tool pages they cover.
+ * ------------------------------------------------------------------------- */
+function genai_flex_comparisons() {
+    return [
+        'chatgpt-vs-claude-vs-gemini'             => [ 'ChatGPT vs Claude vs Gemini', 'General AI assistants', [ 'chatgpt', 'claude', 'google-gemini' ] ],
+        'midjourney-vs-adobe-firefly-vs-ideogram' => [ 'Midjourney vs Adobe Firefly vs Ideogram', 'AI image generators', [ 'midjourney', 'adobe-firefly', 'ideogram' ] ],
+        'cursor-vs-github-copilot-vs-replit'      => [ 'Cursor (Grok Build) vs GitHub Copilot vs Replit', 'AI coding tools', [ 'cursor', 'github-copilot', 'replit' ] ],
+        'runway-vs-pika-vs-heygen'                => [ 'Runway vs Pika vs HeyGen', 'AI video tools', [ 'runway-ml', 'pika', 'heygen' ] ],
+        'elevenlabs-vs-descript'                  => [ 'ElevenLabs vs Descript', 'AI audio tools', [ 'elevenlabs', 'descript' ] ],
+        'notion-ai-vs-microsoft-copilot'          => [ 'Notion AI vs Microsoft Copilot', 'Workplace AI', [ 'notion-ai', 'microsoft-copilot' ] ],
+    ];
+}
+
+/** Published comparison pages, optionally only those that include a tool slug. */
+function genai_flex_comparison_links( $tool_slug = '' ) {
+    $links = [];
+    foreach ( genai_flex_comparisons() as $slug => $info ) {
+        if ( $tool_slug && ! in_array( $tool_slug, $info[2], true ) ) {
+            continue;
+        }
+        $page = get_page_by_path( $slug, OBJECT, 'page' );
+        if ( $page && 'publish' === $page->post_status ) {
+            $links[] = [ 'url' => get_permalink( $page ), 'title' => $info[0], 'label' => $info[1] ];
+        }
+    }
+    return $links;
+}
