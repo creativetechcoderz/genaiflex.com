@@ -182,15 +182,9 @@ add_filter( 'aioseo_sitemap_terms', function ( $entries ) {
  * answer "noindex, follow" (inc/site-tweaks.php) and /compare/tools/ redirects to
  * /ai-tools/, so none of them belongs in a sitemap.
  * ------------------------------------------------------------------------- */
-/** IDs of every blog category and use case term (all answer "noindex, follow"). */
-function genai_flex_noindex_term_ids() {
-    $ids = get_terms( [ 'taxonomy' => [ 'category', 'use_case' ], 'fields' => 'ids', 'hide_empty' => false ] );
-    return is_array( $ids ) ? array_map( 'intval', $ids ) : [];
-}
-
-add_filter( 'aioseo_sitemap_exclude_terms', function ( $ids, $type = '' ) {
-    return array_values( array_unique( array_merge( array_map( 'intval', (array) $ids ), genai_flex_noindex_term_ids() ) ) );
-}, 20, 2 );
+// Note: do NOT use aioseo_sitemap_exclude_terms here. AIOSEO then also drops every post
+// filed under those terms, which emptied the tool and blog post sitemaps (v1.3.2 bug).
+// The category and use case sitemaps are simply left out of the index (filter below).
 
 add_filter( 'aioseo_sitemap_exclude_posts', function ( $ids, $type = '' ) {
     $ids     = array_map( 'intval', (array) $ids );
