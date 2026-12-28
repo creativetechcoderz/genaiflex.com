@@ -86,3 +86,10 @@
 @media(max-width:760px){.page-default .page-content table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.page-default .page-content th,.page-default .page-content td{min-width:140px}}
 .gaf-compare-heading{margin:26px 0 14px;font-size:clamp(1.3rem,2vw,1.6rem)}
 .gaf-compare-grid{margin-bottom:10px}
+
+/* Tables in blog posts (v1.3.8) */
+.single-post-body table{width:100%;border-collapse:collapse;margin:16px 0 22px;font-size:15px;line-height:1.5}
+.single-post-body th,.single-post-body td{border:1px solid #dfe5ee;padding:9px 12px;text-align:left;vertical-align:top;color:#344256}
+.single-post-body thead th{background:#f3f6fb;color:#17212f;font-weight:700}
+.single-post-body .gaf-checked{font-size:14px;color:#5b6b80}
+@media(max-width:760px){.single-post-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.single-post-body th,.single-post-body td{min-width:140px}}

@@ -119,6 +119,8 @@ function genai_flex_run_theme_updates() {
                     $log[] = genai_flex_update_elementor_page( $item );
                 } elseif ( isset( $item['type'] ) && 'term' === $item['type'] ) {
                     $log[] = genai_flex_update_term( $item );
+                } elseif ( isset( $item['type'] ) && 'post_edit' === $item['type'] ) {
+                    $log[] = genai_flex_update_post_edit( $item );
                 } else {
                     $log[] = wp_strip_all_tags( genai_flex_import_one( $item, false ) );
                 }
@@ -273,4 +275,67 @@ function genai_flex_update_term( array $entry ) {
     add_term_meta( $term->term_id, '_gaf_term_backup', wp_slash( $term->description ) );
     $result = wp_update_term( $term->term_id, $taxonomy, [ 'description' => wp_kses_post( (string) $entry['description'] ) ] );
     return is_wp_error( $result ) ? 'term: ' . $slug . ' failed (' . $result->get_error_message() . ').' : 'term: ' . $taxonomy . '/' . $slug . ' updated.';
+}
+
+/**
+ * "post_edit" entry: careful edits to an existing blog post, keeping everything else as it is.
+ * { "type": "post_edit", "slug", "cleanup": true, "replace": [ [ "old", "new" ], ... ],
+ *   "insert_before_h2": [ [ "Heading text", "<h2>New section</h2>..." ], ... ] }
+ * cleanup removes pasted-in data-* attributes, "?utm_source=chatgpt.com" and target="_new".
+ * Each replacement changes every copy of the old text; text that is not found is logged and skipped.
+ * New HTML is filtered; the rest of the post (including JSON-LD scripts) is kept as it was.
+ * The old title and text are saved in post meta _gaf_post_backup first.
+ */
+function genai_flex_update_post_edit( array $entry ) {
+    $slug = sanitize_title( $entry['slug'] ?? '' );
+    $post = $slug ? get_page_by_path( $slug, OBJECT, 'post' ) : null;
+    if ( ! $post ) {
+        return 'post_edit: ' . ( $slug ?: '(no slug)' ) . ' not found; skipped.';
+    }
+    if ( get_post_meta( $post->ID, '_elementor_edit_mode', true ) ) {
+        return 'post_edit: ' . $slug . ' is built with Elementor; skipped.';
+    }
+    $content = $post->post_content;
+    $notes   = [];
+    if ( ! empty( $entry['cleanup'] ) ) {
+        $before  = strlen( $content );
+        $content = preg_replace( '/\s+data-(?:start|end|section-id|is-last-node|is-only-node|col-size|path-to-node|index|offset-key|content-reference-start|content-reference-end|state)="[^"]*"/', '', $content );
+        $content = preg_replace( '/[?&](?:amp;)?utm_source=chatgpt\.com/', '', $content );
+        $content = str_replace( [ ' class="decorated-link"', ' target="_new"' ], [ '', ' target="_blank"' ], $content );
+        $notes[] = 'cleanup removed ' . ( $before - strlen( $content ) ) . ' characters';
+    }
+    foreach ( (array) ( $entry['replace'] ?? [] ) as $pair ) {
+        if ( ! is_array( $pair ) || 2 !== count( $pair ) || '' === (string) $pair[0] ) {
+            continue;
+        }
+        $n = substr_count( $content, (string) $pair[0] );
+        if ( $n ) {
+            $content = str_replace( (string) $pair[0], wp_kses_post( (string) $pair[1] ), $content );
+        } else {
+            $notes[] = 'not found: ' . mb_substr( (string) $pair[0], 0, 40 );
+        }
+    }
+    foreach ( (array) ( $entry['insert_before_h2'] ?? [] ) as $pair ) {
+        if ( ! is_array( $pair ) || 2 !== count( $pair ) ) {
+            continue;
+        }
+        $pattern = '/<h2[^>]*>\s*(?:<strong>\s*)?' . preg_quote( (string) $pair[0], '/' ) . '/u';
+        if ( preg_match( $pattern, $content, $m, PREG_OFFSET_CAPTURE ) ) {
+            $content = substr_replace( $content, wp_kses_post( (string) $pair[1] ) . "\n", $m[0][1], 0 );
+        } else {
+            $notes[] = 'heading not found: ' . mb_substr( (string) $pair[0], 0, 40 );
+        }
+    }
+    if ( $content === $post->post_content ) {
+        return 'post_edit: ' . $slug . ' unchanged (' . implode( '; ', $notes ) . ').';
+    }
+    add_post_meta( $post->ID, '_gaf_post_backup', wp_slash( wp_json_encode( [ 'saved' => current_time( 'mysql' ), 'title' => $post->post_title, 'content' => $post->post_content ] ) ) );
+    // The existing text may hold FAQ JSON-LD scripts; keep them by saving without the HTML filter.
+    kses_remove_filters();
+    $result = wp_update_post( wp_slash( [ 'ID' => $post->ID, 'post_content' => $content ] ), true );
+    kses_init_filters();
+    if ( is_wp_error( $result ) ) {
+        return 'post_edit: ' . $slug . ' failed (' . $result->get_error_message() . ').';
+    }
+    return 'post_edit: ' . $slug . ' updated (' . implode( '; ', $notes ) . ').';
 }
