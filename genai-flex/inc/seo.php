@@ -259,3 +259,60 @@ add_filter( 'wp_get_attachment_image_attributes', function ( $attr, $attachment 
     }
     return $attr;
 }, 20, 2 );
+
+/* ---------------------------------------------------------------------------
+ * Paginated tool and news listings stay indexable and followable (v1.3.4).
+ * AIOSEO marked /ai-tools/page/2/ "noindex, nofollow", so Google would not follow
+ * the links to the tools listed there. Works whether AIOSEO keys the attributes by
+ * name or by value.
+ * ------------------------------------------------------------------------- */
+add_filter( 'aioseo_robots_meta', function ( $attributes ) {
+    if ( ! is_array( $attributes ) || ! is_paged() || ! is_post_type_archive( [ 'ai_tool', 'ai_news' ] ) ) {
+        return $attributes;
+    }
+    foreach ( $attributes as $key => $value ) {
+        if ( in_array( (string) $key, [ 'noindex', 'nofollow' ], true ) || in_array( (string) $value, [ 'noindex', 'nofollow' ], true ) ) {
+            unset( $attributes[ $key ] );
+        }
+    }
+    return $attributes;
+}, 20 );
+
+/** Clearer titles for paginated listings and two short legal page titles (v1.3.4). */
+add_filter( 'aioseo_title', function ( $title ) {
+    if ( is_paged() && is_post_type_archive( [ 'ai_tool', 'ai_news' ] ) ) {
+        $base = is_post_type_archive( 'ai_tool' ) ? 'Browse All AI Tools: Plans & Pricing' : 'Latest AI News';
+        return $base . ' - Page ' . max( 2, (int) get_query_var( 'paged' ) ) . ' | Gen AI Flex';
+    }
+    if ( is_page( 'privacy-policy' ) && genai_flex_is_default_title( $title, 'Privacy Policy' ) ) {
+        return 'Privacy Policy: How Gen AI Flex Handles Your Data';
+    }
+    if ( is_page( 'disclaimer' ) && genai_flex_is_default_title( $title, 'Disclaimer' ) ) {
+        return 'Disclaimer: How to Use Gen AI Flex Tool Information';
+    }
+    return $title;
+}, 27 );
+
+/* ---------------------------------------------------------------------------
+ * Social share image for tool category and news topic pages, which had none (v1.3.4).
+ * Uses the site's default share image already set in AIOSEO.
+ * ------------------------------------------------------------------------- */
+function genai_flex_default_share_image() {
+    return 'https://genaiflex.com/wp-content/uploads/2026/10/How-to-Choose-the-Right-AI-Tool-in-2026.jpg';
+}
+
+add_filter( 'aioseo_facebook_tags', function ( $tags ) {
+    if ( is_array( $tags ) && is_tax( [ 'tool_category', 'news_topic' ] ) && empty( $tags['og:image'] ) ) {
+        $tags['og:image']        = genai_flex_default_share_image();
+        $tags['og:image:width']  = 1080;
+        $tags['og:image:height'] = 608;
+    }
+    return $tags;
+}, 20 );
+
+add_filter( 'aioseo_twitter_tags', function ( $tags ) {
+    if ( is_array( $tags ) && is_tax( [ 'tool_category', 'news_topic' ] ) && empty( $tags['twitter:image'] ) ) {
+        $tags['twitter:image'] = genai_flex_default_share_image();
+    }
+    return $tags;
+}, 20 );
