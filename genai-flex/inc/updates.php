@@ -117,6 +117,8 @@ function genai_flex_run_theme_updates() {
                     $log[] = genai_flex_update_featured_image( $item );
                 } elseif ( isset( $item['type'] ) && 'elementor_page_fix' === $item['type'] ) {
                     $log[] = genai_flex_update_elementor_page( $item );
+                } elseif ( isset( $item['type'] ) && 'term' === $item['type'] ) {
+                    $log[] = genai_flex_update_term( $item );
                 } else {
                     $log[] = wp_strip_all_tags( genai_flex_import_one( $item, false ) );
                 }
@@ -251,4 +253,24 @@ function genai_flex_update_page( array $entry ) {
     update_post_meta( $result, 'gaf_seo_title', sanitize_text_field( $entry['seo_title'] ?? '' ) );
     update_post_meta( $result, 'gaf_seo_description', sanitize_text_field( $entry['seo_description'] ?? '' ) );
     return 'page: ' . $slug . ( $existing ? ' updated.' : ' published.' );
+}
+
+/**
+ * "term" entry: sets a category, tool category, use case or news topic description.
+ * { "type": "term", "taxonomy": "tool_category", "slug": "design-ui", "description": "..." }
+ * The old description is kept in term meta _gaf_term_backup.
+ */
+function genai_flex_update_term( array $entry ) {
+    $taxonomy = sanitize_key( $entry['taxonomy'] ?? '' );
+    $slug     = sanitize_title( $entry['slug'] ?? '' );
+    if ( ! $taxonomy || ! $slug || ! taxonomy_exists( $taxonomy ) || ! isset( $entry['description'] ) ) {
+        return 'term: missing or unknown taxonomy, slug or description; skipped.';
+    }
+    $term = get_term_by( 'slug', $slug, $taxonomy );
+    if ( ! $term ) {
+        return 'term: ' . $taxonomy . '/' . $slug . ' not found; skipped.';
+    }
+    add_term_meta( $term->term_id, '_gaf_term_backup', wp_slash( $term->description ) );
+    $result = wp_update_term( $term->term_id, $taxonomy, [ 'description' => wp_kses_post( (string) $entry['description'] ) ] );
+    return is_wp_error( $result ) ? 'term: ' . $slug . ' failed (' . $result->get_error_message() . ').' : 'term: ' . $taxonomy . '/' . $slug . ' updated.';
 }

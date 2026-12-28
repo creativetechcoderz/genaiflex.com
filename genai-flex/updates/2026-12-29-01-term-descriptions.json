@@ -1,0 +1,92 @@
+[
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "audio-music",
+  "description": "Compare AI audio and music tools for songs, voiceovers, voice cloning and podcast editing, with current USD plans, key features, pros and cons."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "chatbots-assistants",
+  "description": "Compare AI chatbots and assistants such as ChatGPT, Claude and Gemini, with current USD plans, key features, limits and who each one suits best."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "coding-development",
+  "description": "Compare AI coding tools for writing, reviewing and debugging code and building apps, with current USD plans, key features, pros and cons."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "design-ui",
+  "description": "Compare AI design tools for graphics, presentations, UI mockups and brand visuals, with current USD plans, key features and who each tool suits."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "image-generation",
+  "description": "Compare AI image generators for art, product shots, logos and text in images, with current USD plans, credits, commercial use rules, pros and cons."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "productivity",
+  "description": "Compare AI productivity tools for notes, meetings, documents and workflow automation, with current USD plans, key features, pros and cons."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "research-data",
+  "description": "Compare AI research tools for cited answers, academic papers and document analysis, with current USD plans, key features, limits, pros and cons."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "video-animation",
+  "description": "Compare AI video tools for text-to-video, avatars, editing and captions, with current USD plans, credit limits, key features, pros and cons."
+ },
+ {
+  "type": "term",
+  "taxonomy": "tool_category",
+  "slug": "writing-content",
+  "description": "Compare AI writing tools for drafting, editing, grammar, translation and brand content, with current USD plans, key features, pros and cons."
+ },
+ {
+  "type": "term",
+  "taxonomy": "news_topic",
+  "slug": "funding-business",
+  "description": "AI business news: funding rounds, acquisitions, partnerships and company moves from major AI labs and tool makers, with official sources."
+ },
+ {
+  "type": "term",
+  "taxonomy": "news_topic",
+  "slug": "model-launches",
+  "description": "New AI model launches from OpenAI, Anthropic, Google, Meta and other labs: what changed, prices, who can use them and what it means for users."
+ },
+ {
+  "type": "term",
+  "taxonomy": "news_topic",
+  "slug": "policy-regulation",
+  "description": "AI policy and regulation news from around the world: new laws, government rules and AI company policies, explained with official sources."
+ },
+ {
+  "type": "term",
+  "taxonomy": "news_topic",
+  "slug": "product-updates",
+  "description": "AI product updates: new features, plans and price changes in tools like ChatGPT, Claude and Gemini, explained in plain words with sources."
+ },
+ {
+  "type": "term",
+  "taxonomy": "news_topic",
+  "slug": "research",
+  "description": "AI research news: notable papers, benchmarks, scientific results and new methods from major labs, explained in plain words with sources."
+ },
+ {
+  "type": "term",
+  "taxonomy": "news_topic",
+  "slug": "safety-security",
+  "description": "AI safety and security news: incidents, new safeguards, misuse reports and safety research from major AI labs, explained with official sources."
+ }
+]

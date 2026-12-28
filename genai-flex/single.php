@@ -51,7 +51,7 @@ get_header();
       <?php if ( $author_bio ) : ?>
         <aside class="single-post-sidebar">
           <div class="author-box gaf-author-box">
-            <?php echo get_avatar( get_the_author_meta( 'ID' ), 64, '', '', [ 'loading' => 'lazy' ] ); ?>
+            <?php echo get_avatar( get_the_author_meta( 'ID' ), 64, '', get_the_author(), [ 'loading' => 'lazy' ] ); ?>
             <div>
               <h2>About <?php the_author_posts_link(); ?></h2>
               <?php $gaf_job = genai_flex_author_job_title( get_the_author_meta( 'ID' ) ); ?>

@@ -73,7 +73,7 @@ if ( have_posts() ) :
 
           <?php if ( $author && $bio ) : ?>
             <aside class="author-box gaf-author-box">
-              <?php echo get_avatar( $author->ID, 64, '', '', [ 'loading' => 'lazy' ] ); ?>
+              <?php echo get_avatar( $author->ID, 64, '', $author->display_name, [ 'loading' => 'lazy' ] ); ?>
               <div>
                 <h2>About <a href="<?php echo esc_url( get_author_posts_url( $author->ID ) ); ?>"><?php echo esc_html( $author->display_name ); ?></a></h2>
                 <?php $gaf_job = genai_flex_author_job_title( $author->ID ); ?>

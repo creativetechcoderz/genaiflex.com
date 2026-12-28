@@ -176,3 +176,92 @@ add_filter( 'aioseo_sitemap_terms', function ( $entries ) {
     }
     return $entries;
 } );
+
+/* ---------------------------------------------------------------------------
+ * Sitemaps list only pages Google may index (v1.3.2): blog categories and use cases
+ * answer "noindex, follow" (inc/site-tweaks.php) and /compare/tools/ redirects to
+ * /ai-tools/, so none of them belongs in a sitemap.
+ * ------------------------------------------------------------------------- */
+/** IDs of every blog category and use case term (all answer "noindex, follow"). */
+function genai_flex_noindex_term_ids() {
+    $ids = get_terms( [ 'taxonomy' => [ 'category', 'use_case' ], 'fields' => 'ids', 'hide_empty' => false ] );
+    return is_array( $ids ) ? array_map( 'intval', $ids ) : [];
+}
+
+add_filter( 'aioseo_sitemap_exclude_terms', function ( $ids, $type = '' ) {
+    return array_values( array_unique( array_merge( array_map( 'intval', (array) $ids ), genai_flex_noindex_term_ids() ) ) );
+}, 20, 2 );
+
+add_filter( 'aioseo_sitemap_exclude_posts', function ( $ids, $type = '' ) {
+    $ids     = array_map( 'intval', (array) $ids );
+    $compare = get_page_by_path( 'compare/tools', OBJECT, 'page' );
+    if ( $compare ) {
+        $ids[] = (int) $compare->ID;
+    }
+    return array_values( array_unique( $ids ) );
+}, 20, 2 );
+
+add_filter( 'aioseo_sitemap_indexes', function ( $indexes ) {
+    if ( ! is_array( $indexes ) ) {
+        return $indexes;
+    }
+    foreach ( $indexes as $i => $index ) {
+        $loc = is_array( $index ) ? (string) ( $index['loc'] ?? '' ) : '';
+        if ( preg_match( '#/(category|use_case)-sitemap\d*\.xml$#', $loc ) ) {
+            unset( $indexes[ $i ] );
+        }
+    }
+    return array_values( $indexes );
+}, 20 );
+
+/* ---------------------------------------------------------------------------
+ * News topic and author titles and descriptions (v1.3.2).
+ * ------------------------------------------------------------------------- */
+add_filter( 'aioseo_title', function ( $title ) {
+    if ( is_paged() ) {
+        return $title;
+    }
+    $object = get_queried_object();
+    if ( is_tax( 'news_topic' ) && $object instanceof WP_Term && genai_flex_is_default_title( $title, $object->name ) ) {
+        return genai_flex_plain_text( $object->name ) . ': Latest AI News | Gen AI Flex';
+    }
+    if ( is_author() && $object instanceof WP_User && genai_flex_is_default_title( $title, $object->display_name ) ) {
+        $job = function_exists( 'genai_flex_author_job_title' ) ? genai_flex_author_job_title( $object->ID ) : '';
+        return $object->display_name . ( $job ? ', ' . $job . ' and Editor' : '' ) . ' | Gen AI Flex';
+    }
+    return $title;
+}, 26 );
+
+/** Author pages: a description of at most 155 characters, cut at a sentence or word. */
+add_filter( 'aioseo_description', function ( $description ) {
+    if ( ! is_author() ) {
+        return $description;
+    }
+    $text = trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( (string) $description ) ) );
+    if ( mb_strlen( $text ) <= 155 ) {
+        return $description;
+    }
+    $cut = mb_substr( $text, 0, 155 );
+    $dot = mb_strrpos( $cut, '. ' );
+    if ( false !== $dot && $dot > 80 ) {
+        return mb_substr( $cut, 0, $dot + 1 );
+    }
+    return rtrim( mb_substr( $cut, 0, (int) mb_strrpos( $cut, ' ' ) ), ' ,;:' ) . '…';
+}, 30 );
+
+/* ---------------------------------------------------------------------------
+ * Images without alt text: featured images fall back to the post title, and other
+ * attachments to their own title (v1.3.2). Owner-set alt text always wins.
+ * ------------------------------------------------------------------------- */
+add_filter( 'wp_get_attachment_image_attributes', function ( $attr, $attachment ) {
+    if ( isset( $attr['alt'] ) && '' !== trim( (string) $attr['alt'] ) ) {
+        return $attr;
+    }
+    $post = get_post();
+    if ( $post && (int) get_post_thumbnail_id( $post ) === (int) $attachment->ID ) {
+        $attr['alt'] = genai_flex_plain_text( get_the_title( $post ) );
+    } else {
+        $attr['alt'] = trim( preg_replace( '/[-_]+/', ' ', genai_flex_plain_text( $attachment->post_title ) ) );
+    }
+    return $attr;
+}, 20, 2 );
