@@ -301,18 +301,34 @@ function genai_flex_default_share_image() {
     return 'https://genaiflex.com/wp-content/uploads/2026/10/How-to-Choose-the-Right-AI-Tool-in-2026.jpg';
 }
 
-add_filter( 'aioseo_facebook_tags', function ( $tags ) {
-    if ( is_array( $tags ) && is_tax( [ 'tool_category', 'news_topic' ] ) && empty( $tags['og:image'] ) ) {
-        $tags['og:image']        = genai_flex_default_share_image();
-        $tags['og:image:width']  = 1080;
-        $tags['og:image:height'] = 608;
+/* AIOSEO prints no Open Graph or Twitter tags on taxonomy pages, so the theme adds a
+ * minimal set there (only when none exists on the page). */
+add_action( 'wp_head', function () {
+    if ( ! is_tax( [ 'tool_category', 'news_topic' ] ) ) {
+        return;
     }
-    return $tags;
-}, 20 );
-
-add_filter( 'aioseo_twitter_tags', function ( $tags ) {
-    if ( is_array( $tags ) && is_tax( [ 'tool_category', 'news_topic' ] ) && empty( $tags['twitter:image'] ) ) {
-        $tags['twitter:image'] = genai_flex_default_share_image();
+    $term = get_queried_object();
+    if ( ! $term instanceof WP_Term ) {
+        return;
     }
-    return $tags;
-}, 20 );
+    $url   = get_term_link( $term );
+    $title = function_exists( 'aioseo' ) ? wp_get_document_title() : $term->name;
+    $desc  = wp_strip_all_tags( (string) $term->description );
+    $img   = genai_flex_default_share_image();
+    $tags  = [
+        'og:type'        => 'website',
+        'og:site_name'   => 'Gen AI Flex',
+        'og:title'       => $title,
+        'og:description' => $desc,
+        'og:url'         => is_wp_error( $url ) ? '' : $url,
+        'og:image'       => $img,
+        'og:image:width' => '1080',
+        'og:image:height'=> '608',
+    ];
+    foreach ( $tags as $property => $content ) {
+        if ( '' !== (string) $content ) {
+            printf( "<meta property=\"%s\" content=\"%s\" />\n", esc_attr( $property ), esc_attr( $content ) );
+        }
+    }
+    printf( "<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:title\" content=\"%s\" />\n<meta name=\"twitter:description\" content=\"%s\" />\n<meta name=\"twitter:image\" content=\"%s\" />\n", esc_attr( $title ), esc_attr( $desc ), esc_url( $img ) );
+}, 30 );
