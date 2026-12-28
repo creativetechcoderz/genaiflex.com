@@ -1,0 +1,53 @@
+{
+ "slug": "krea",
+ "new_tool": true,
+ "title": "Krea",
+ "tool_category": "image-generation",
+ "use_cases": [
+  "image-design",
+  "video-production",
+  "content-creation"
+ ],
+ "excerpt": "Krea is an AI suite for images and video, with real-time generation, editing, upscaling and many models. Free to try; Basic from $9 a month.",
+ "content_html": "<p>Krea is an AI creative suite for generating, editing and enhancing images and video. It brings Krea's own models and many leading models from other companies into one web app, so designers and creators can switch between them without separate subscriptions. Krea says it has 30 million users.</p>\n<h3>Main tools</h3>\n<ul><li>Realtime: draw shapes or stream your camera and watch the image update live.</li>\n<li>Image and video generation with a wide choice of models.</li>\n<li>Krea Edit: change part of an image, recolour it or relight it.</li>\n<li>Enhancer: upscale images, up to 22K on paid plans, and add detail.</li>\n<li>LoRA training: teach a model your style, product or character from your own images.</li>\n<li>Nodes: build visual workflows, now with an agent that can create them from a prompt, plus 3D and lip-sync models.</li></ul>\n<h3>Models</h3><p>Krea's own models include Krea 2, a family of image models released in May 2026, and Krea 3, an image editing model announced on 15 October 2026 that edits at native 2K and takes up to six reference images. Alongside them, Krea offers third-party models such as Nano Banana, GPT Image 2, Seedream, Ideogram, Seedance, Kling and MiniMax, which makes it a practical place to compare models side by side.</p>\n<h3>Recent additions in 2026</h3><p>Krea added voice mode and a redesign in March, Generative Sliders in June, plugins for Photoshop, Illustrator, After Effects, Premiere Pro, DaVinci Resolve and Blender in October, an Ad Studio and multiplayer Nodes later that month, and Krea Bots in December. Developers can use Krea's models through its API, with no monthly minimum.</p>\n<h3>Plans and rights</h3><p>Krea uses compute units: each generation, upscale or training run costs units depending on the model. The free plan gives some units at sign-up, while Basic costs $9 a month for 5,000 units and Pro $35 for 20,000. All paid plans include a commercial licence. Krea often runs promotions, so prices on its plan cards can be lower than the list prices.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/leonardo-ai/\">Leonardo AI</a> is a close rival as a multi-model image suite. <a href=\"/ai-tools/midjourney/\">Midjourney</a> is known for its own distinctive look, and <a href=\"/ai-tools/adobe-firefly/\">Adobe Firefly</a> fits teams in Creative Cloud. Krea stands out for real-time generation and the number of models in one place.</p>",
+ "price_type": "freemium",
+ "official_url": "https://www.krea.ai/",
+ "company": "Krea",
+ "platforms": "Web, API",
+ "verdict": "Krea is one of the most flexible AI image and video tools, with real-time generation, strong editing and upscaling, and many top models in one app. Compute units make costs depend on which models you use, so video work can use a plan quickly. Commercial use needs a paid plan, which starts at a low price.",
+ "best_for": "Designers who want many image and video models in one place\nCreators who like to sketch and see results in real time\nBrands training custom styles or products with LoRAs\nEditors who need high-resolution upscaling",
+ "not_for": "Users who want a fixed number of images a month\nHeavy video users on the Basic plan\nAnyone who needs a mobile app",
+ "hands_on": "",
+ "key_features": "Realtime: live image updates as you draw or stream\nKrea 2 and Krea 3: Krea's own image and editing models\nThird-party models: Nano Banana, GPT Image 2, Seedance, Kling and more\nEnhancer: upscaling up to 22K\nLoRA training on your own images\nNodes: visual workflows with an agent\nPlugins for Photoshop, Premiere Pro, DaVinci Resolve and Blender",
+ "use_cases_text": "Creating concept art and design ideas\nEditing and relighting product photos\nUpscaling images for print\nTraining a model on a brand style\nMaking short videos with leading video models",
+ "pros": "Many leading models under one plan\nReal-time generation is quick for exploring ideas\nCommercial licence on all paid plans\nPlugins for major creative apps",
+ "cons": "Compute units make costs hard to predict\nBasic includes only selected video models\nUnits on Basic, Pro and Max do not roll over\nPlan prices change often with promotions",
+ "pricing_plans": "Free | Free | Free compute units at sign-up, then pay as you go\nBasic | $9/month; $5.25/month billed yearly | 5,000 units a month, commercial licence, LoRA training, selected video models\nPro | $35/month; $21/month billed yearly | 20,000 units a month, all video models, more concurrent jobs\nMax | From $70/month; from $42/month billed yearly | 40,000 to 100,000 units a month, unlimited LoRA training\nBusiness | From $50/month; from $40/month billed yearly | 20,000 to 1.5M units, up to 50 seats, SSO, priority support, units roll over\nEnterprise | Contact sales | SOC 2, SSO, custom terms, indemnification",
+ "pricing_detail": "List prices from Krea's pricing FAQ; plan cards often show promotional prices. Extra units cost $19.99 for 10,000 and last 90 days. A 5-second 720p Seedance 2.5 video uses about 856 units.",
+ "pricing_source": "https://www.krea.ai/pricing",
+ "tool_faq": "Is Krea free? | Yes. You get free compute units when you sign up and can pay as you go after that. Paid plans start with Basic at $9 a month.\nCan I use Krea images commercially? | Yes, on paid plans. Basic, Pro, Max, Business and Enterprise all include a commercial licence.\nWhat are Krea compute units? | Units pay for generations, upscales, edits and training. Different models cost different amounts, and video uses far more units than images.\nWhich models does Krea offer? | Krea's own Krea 2 and Krea 3 models, plus third-party models such as Nano Banana, GPT Image 2, Seedream, Ideogram, Seedance, Kling and MiniMax.\nDoes Krea have an API? | Yes. Developers can use Krea's models through its API, with no monthly minimum or seat fee.",
+ "seo_title": "Krea Review 2026: AI Image & Video Suite, Pricing",
+ "seo_description": "Krea offers real-time AI image generation, editing, upscaling and many video models. See Krea 3, compute units, plan prices from $9, pros and cons.",
+ "pricing_checked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://www.krea.ai/pricing"
+  },
+  {
+   "url": "https://www.krea.ai/"
+  },
+  {
+   "url": "https://www.krea.ai/blog"
+  },
+  {
+   "url": "https://www.krea.ai/blog/introducing-krea-3"
+  },
+  {
+   "url": "https://www.krea.ai/blog/krea-2-api-launch"
+  },
+  {
+   "url": "https://www.krea.ai/docs/"
+  }
+ ],
+ "notes_for_owner": "Krea's plan cards show promotional prices that differ from the FAQ list prices; the FAQ list prices are used. The free plan's unit amount is not published."
+}

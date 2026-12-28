@@ -1,0 +1,50 @@
+{
+ "slug": "copy-ai",
+ "new_tool": true,
+ "title": "Copy.ai",
+ "tool_category": "marketing-seo",
+ "use_cases": [
+  "marketing",
+  "content-creation",
+  "productivity"
+ ],
+ "excerpt": "Copy.ai is an AI platform for sales and marketing teams, with workflows, agents and chat. Chat starts at $29 a month for five seats.",
+ "content_html": "<p>Copy.ai started as an AI copywriting tool and now presents itself as an AI-native go-to-market (GTM) platform. Instead of only writing ad copy and blog posts, it helps sales, marketing and operations teams automate the repetitive work around winning customers, from researching prospects to producing content at scale. It says more than 17 million people have used it.</p>\n<h3>The main parts</h3>\n<ul><li>Chat for one-off tasks, with unlimited words on every plan.</li>\n<li>Workflows that turn a team's process into repeatable, multi-step AI automations.</li>\n<li>Actions, the building blocks of workflows, which need no AI expertise.</li>\n<li>Copy Agents, AI agents that make small decisions toward a goal within set limits, such as finding prospects or researching a topic.</li>\n<li>Tables, a data layer that brings different sources together to feed automations.</li>\n<li>Infobase and Brand Voice, which store company facts and tone so output stays on brand.</li></ul>\n<h3>Models and integrations</h3><p>Copy.ai does not tie you to one AI provider: it offers models from OpenAI, Anthropic and Google, and uses Perplexity for some research tasks. It connects to sales and work tools such as Salesforce, HubSpot, Gong, Outreach, Salesloft, Zapier, Google Docs and Microsoft OneDrive, and Enterprise customers get API access with bulk workflow runs.</p>\n<h3>Who it is for</h3><p>The pricing makes the focus clear. The Chat plan, at $29 a month or $24 billed yearly, covers five seats and suits small teams that mainly want an AI writing assistant with access to several models. The workflow plans start at $1,000 a month billed yearly and are aimed at larger sales and marketing organisations that want to automate whole processes. Workflow credits depend on the number of steps and the amount of content in each run.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/jasper-ai/\">Jasper</a> is its closest rival for brand-aware marketing content. Teams that only need a general writing assistant may get more for less from <a href=\"/ai-tools/chatgpt/\">ChatGPT</a> or <a href=\"/ai-tools/claude/\">Claude</a>, and <a href=\"/ai-tools/zapier/\">Zapier</a> is an alternative for automating tasks across apps. Copy.ai stands out when the goal is to automate sales and marketing workflows end to end.</p>",
+ "price_type": "paid",
+ "official_url": "https://www.copy.ai/",
+ "company": "CopyAI, Inc.",
+ "platforms": "Web",
+ "verdict": "Copy.ai has moved from a simple copywriting tool to a platform for automating sales and marketing work. The Chat plan is good value for a small team that wants several AI models in one place. The workflow plans are a big step up in price and make sense only for larger teams with processes to automate.",
+ "best_for": "Small marketing teams sharing an AI writing assistant\nSales teams automating prospect research\nMarketing teams producing content at scale\nCompanies wanting AI connected to Salesforce or HubSpot",
+ "not_for": "Solo writers who need only one seat\nSmall teams that want workflow automation on a small budget\nAnyone who needs a mobile or desktop app",
+ "hands_on": "",
+ "key_features": "Chat: unlimited words with OpenAI, Anthropic and Google models\nWorkflows: multi-step AI automations of team processes\nCopy Agents: goal-driven agents working within limits\nInfobase and Brand Voice: company facts and tone\nTables: data from several sources in one place\nIntegrations with Salesforce, HubSpot, Gong, Outreach and Zapier",
+ "use_cases_text": "Writing marketing copy, emails and social posts\nResearching prospects and accounts\nCreating content at scale from templates\nAutomating sales outreach preparation\nKeeping content consistent with brand guidelines",
+ "pros": "Chat plan includes five seats\nUnlimited words in chat on every plan\nChoice of models from several AI companies\nStrong integrations with sales tools",
+ "cons": "Workflow plans start at $1,000 a month\nGrowth and higher plans are billed yearly\nNo mobile or desktop apps\nWorkflow credit use varies by task",
+ "pricing_plans": "Chat | $29/month; $24/month billed yearly | 5 seats, unlimited words in chat, unlimited projects, models from OpenAI, Anthropic and Google\nGrowth | $1,000/month billed yearly ($12,000/year) | 75 seats, unlimited chat words, 20,000 workflow credits a month\nExpansion | $2,000/month billed yearly ($24,000/year) | 150 seats, 45,000 workflow credits a month\nScale | $3,000/month billed yearly ($36,000/year) | 200 seats, 75,000 workflow credits a month\nEnterprise | Contact sales | Guided setup, API access and bulk runs, unlimited custom workflows, dedicated support",
+ "pricing_detail": "Yearly billing saves 20% on Chat. Credits measure computing power, and the number a workflow uses depends on its steps and content. Self-serve plans can be changed at any time with prorated billing.",
+ "pricing_source": "https://www.copy.ai/prices",
+ "tool_faq": "How much does Copy.ai cost? | The Chat plan costs $29 a month, or $24 a month billed yearly, for five seats. Workflow plans start at $1,000 a month billed yearly.\nWhat is Copy.ai used for? | Copy.ai is used by sales and marketing teams to write content, research prospects and automate repeated go-to-market tasks with workflows and agents.\nWhich AI models does Copy.ai use? | Copy.ai offers models from OpenAI, Anthropic and Google, and uses Perplexity for some research tasks.\nWhat are workflow credits? | Credits measure the computing power used when workflows run. The number used depends on how many steps a workflow has and how much content it handles.\nDoes Copy.ai integrate with Salesforce? | Yes. Copy.ai connects to Salesforce and HubSpot, as well as Gong, Outreach, Salesloft, Zapier, Google Docs and OneDrive.",
+ "seo_title": "Copy.ai Review 2026: GTM AI Platform, Plans & Pricing",
+ "seo_description": "Copy.ai is an AI platform for sales and marketing teams, with chat, workflows and agents. See Chat and workflow plan prices, features, pros and cons.",
+ "pricing_checked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://www.copy.ai/prices"
+  },
+  {
+   "url": "https://www.copy.ai/"
+  },
+  {
+   "url": "https://www.copy.ai/platform/copy-agents"
+  },
+  {
+   "url": "https://www.copy.ai/changelog"
+  },
+  {
+   "url": "https://www.copy.ai/blog/the-worlds-first-gtm-ai-platform"
+  }
+ ],
+ "notes_for_owner": "Copy.ai's support pages sit on fullcast.com, but no official page states a merger or acquisition, so none is mentioned. A blog banner mentions 2,000 free words a month, but the pricing page shows no free plan, so price_type is paid."
+}

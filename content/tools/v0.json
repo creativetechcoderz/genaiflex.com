@@ -1,0 +1,55 @@
+{
+ "slug": "v0",
+ "new_tool": true,
+ "title": "v0",
+ "tool_category": "coding-development",
+ "use_cases": [
+  "coding-development",
+  "image-design"
+ ],
+ "excerpt": "v0 by Vercel builds full-stack Next.js apps from prompts and publishes them to Vercel. Free with 7 messages a day; Plus is $30 a user a month.",
+ "content_html": "<p>v0 is Vercel's AI agent for building websites, apps and AI agents from a chat. You describe what you need and v0 writes real code, shows a live preview and can publish the app to Vercel or open a pull request on GitHub. It started as a tool for generating user interfaces and now builds full-stack apps with databases, API routes and sign-in.</p>\n<h3>What it produces</h3><p>v0 writes apps with Next.js, React, TypeScript, Tailwind CSS and shadcn/ui, so the output fits a common, modern stack that developers can keep working on. Previews run in a Vercel Sandbox virtual machine, which means back-end code and environment variables work before you publish. The agent can search the web, open its own app in a browser to check its work, fix errors and run terminal commands with your permission.</p>\n<h3>Design and collaboration</h3>\n<ul><li>Design Mode lets you change the preview visually, and Annotations let you point at the part to change.</li>\n<li>Figma designs can be inspected directly, and design systems keep output on brand.</li>\n<li>GitHub sync works on branches and pull requests and never pushes straight to your main branch.</li>\n<li>Integrations include Neon, Supabase, Upstash, Stripe, Shopify and Snowflake, plus MCP servers such as Linear, Notion, Sentry and Slack.</li></ul>\n<h3>Models and credits</h3><p>v0 runs its own model tiers: v0 Mini for speed, v0 Pro for balance, v0 Max for the hardest work and v0 Max Fast for quicker output. Paid plans include monthly credits, and each message costs credits depending on the model. Monthly credits roll over for 65 days. Since September 2026 you can also connect a ChatGPT Plus or Pro plan.</p>\n<h3>Plans, privacy and rights</h3><p>The free plan allows 7 messages a day, and new users get a one-time $5 credit. Plus costs $30 per user a month and Business $100 per user a month. Vercel says it does not own the code v0 generates. Prompts from Free and Plus users may be used to improve models; Business has training turned off by default and Enterprise data is never used.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/bolt/\">Bolt</a> and <a href=\"/ai-tools/lovable/\">Lovable</a> also build apps from prompts with hosting included, while <a href=\"/ai-tools/replit/\">Replit</a> runs everything on its own cloud. v0 suits teams already on Vercel and Next.js, and anyone who wants a polished interface fast.</p>",
+ "price_type": "freemium",
+ "official_url": "https://v0.app/",
+ "company": "Vercel",
+ "platforms": "Web, iOS",
+ "verdict": "v0 is a strong choice for building polished web apps on a modern stack, especially for teams already using Vercel. The free plan is fine for trying it, but 7 messages a day runs out quickly. Plus is priced per user, so solo builders should compare it with Bolt and Lovable first.",
+ "best_for": "Developers and teams already on Vercel and Next.js\nDesigners turning ideas or Figma files into working interfaces\nProduct teams prototyping full-stack apps\nStartups that want GitHub pull requests rather than locked-in code",
+ "not_for": "Free users who need more than 7 messages a day\nTeams that need a stack other than Next.js and React\nAnyone who wants training excluded on Free or Plus",
+ "hands_on": "",
+ "key_features": "Prompt to full-stack app: UI, API routes, database and sign-in\nLive previews in a Vercel Sandbox VM\nOne-click publish to Vercel with custom domains\nGitHub branches and pull requests\nDesign Mode and Annotations for visual changes\nv0 Mini, Pro, Max and Max Fast models\niOS app for prompting and previews on the go",
+ "use_cases_text": "Building landing pages and marketing sites\nPrototyping SaaS products and dashboards\nCreating AI chat apps and agents\nTurning Figma designs into React code\nAdding features to an existing GitHub repository",
+ "pros": "Clean, standard code you can keep and extend\nDeploys straight to Vercel\nWorks with existing GitHub repositories\nMonthly credits roll over for 65 days",
+ "cons": "Free plan limited to 7 messages a day\nPaid plans are priced per user\nPrompts may be used for training on Free and Plus\nTied mainly to the Next.js and React stack",
+ "pricing_plans": "Free | Free | 7 messages a day, Design Mode, GitHub sync, deploy to Vercel; one-time $5 credit for new users\nPlus | $30/user/month | $30 monthly credits per user, $2 daily login credits, extra credits, team sharing and shared credit pool\nBusiness | $100/user/month | Plus features with training opt-out by default\nEnterprise | Contact sales | SAML SSO, role-based access, priority access, SLAs, spend caps, data never used for training",
+ "pricing_detail": "Prices exclude tax. Credit cost per message depends on the model. Monthly credits expire after 65 days and bought credits after one year. The older Premium plan is no longer offered to new users.",
+ "pricing_source": "https://v0.app/pricing",
+ "tool_faq": "Is v0 free? | Yes. The free plan allows 7 messages a day and includes Design Mode, GitHub sync and publishing to Vercel. New users also get a one-time $5 credit.\nHow much does v0 cost? | Plus costs $30 per user a month and Business $100 per user a month. Enterprise is priced on request.\nWho owns code generated by v0? | Vercel says it does not own the code v0 generates from your prompts. You are responsible for checking it is suitable for commercial use.\nDoes v0 use my prompts for training? | On Free and Plus, prompts may be used to improve models. Business has training off by default, and Enterprise data is never used.\nWhat does v0 build with? | Next.js, React, TypeScript, Tailwind CSS and shadcn/ui, with the AI SDK for AI features.",
+ "seo_title": "v0 by Vercel Review 2026: AI App Builder & Pricing",
+ "seo_description": "v0 by Vercel builds full-stack Next.js apps from prompts and deploys them to Vercel. See free limits, Plus and Business prices, models, pros and cons.",
+ "pricing_checked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://v0.app/pricing"
+  },
+  {
+   "url": "https://v0.app/"
+  },
+  {
+   "url": "https://v0.app/docs/faqs"
+  },
+  {
+   "url": "https://v0.app/docs/pricing"
+  },
+  {
+   "url": "https://v0.app/ios"
+  },
+  {
+   "url": "https://v0.app/changelog"
+  },
+  {
+   "url": "https://v0.app/docs/teams"
+  }
+ ],
+ "notes_for_owner": "Yearly prices were not shown on v0's pages. The pricing page also showed '$90' next to Plus, likely a struck-through price; the docs say $30."
+}

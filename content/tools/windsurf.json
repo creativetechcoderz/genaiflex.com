@@ -1,0 +1,45 @@
+{
+ "slug": "windsurf",
+ "new_tool": true,
+ "title": "Devin Desktop (formerly Windsurf)",
+ "tool_category": "coding-development",
+ "use_cases": [
+  "coding-development"
+ ],
+ "excerpt": "Devin Desktop, formerly Windsurf, is Cognition's AI code editor and agent command center. Free plan available; Pro costs $20 a month.",
+ "content_html": "<p>Devin Desktop is the new name for Windsurf, the AI code editor. It is made by Cognition, the company behind the Devin coding agent, and windsurf.com now redirects to Devin's site. The product combines a full code editor based on VS Code with a command center for running AI coding agents, both on your own computer and in the cloud.</p>\n<h3>Agents in one place</h3><p>Devin Local is the agent that works inside the editor on your machine, and Devin Cloud runs agents on remote machines so they can work in parallel while you do something else. The Agent Command Center shows all of these sessions in tabs. Devin Review handles code review, and Devin Bots can respond to requests from team tools on higher plans. Tab completions and inline edits remain unlimited, even on the free plan.</p>\n<h3>Models</h3><p>Pro gives access to frontier models from OpenAI, Anthropic, Google and SpaceXAI, alongside Cognition's own SWE models, one of which is free to use on Pro. Fusion pairs a lead model with a faster helper model to split up the work. You can also sign in with ChatGPT so that GPT usage is billed to a ChatGPT Plus or Pro plan.</p>\n<h3>Recent additions</h3>\n<ul><li>A built-in browser tab, which admins can limit to approved sites (November and December 2026).</li>\n<li>Devin Bots on Max, Teams and Enterprise (November 2026).</li>\n<li>Computer use for Devin Local sessions on macOS, Windows and Linux (21 December 2026).</li>\n<li>Remote SSH agent hosts, including Windows machines.</li></ul>\n<h3>Plans</h3><p>The free plan has a light agent quota and limited models. Pro costs $20 a month with full model access and cloud agents, and Max costs $200 a month for much higher quotas. Teams is a flat $80 a month for shared credits across up to 100 members, with single sign-on and usage controls. Extra usage on Pro is charged at API prices.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/cursor/\">Grok Build (formerly Cursor)</a> is its closest rival as an AI-first editor. <a href=\"/ai-tools/github-copilot/\">GitHub Copilot</a> works inside editors you already use, and <a href=\"/ai-tools/openai-codex/\">OpenAI Codex</a> suits people who already pay for ChatGPT. Devin Desktop stands out for managing local and cloud agents from one window.</p>",
+ "price_type": "freemium",
+ "official_url": "https://devin.ai/desktop",
+ "company": "Cognition",
+ "platforms": "macOS, Windows, Linux",
+ "verdict": "Devin Desktop keeps what made Windsurf popular, a capable AI editor with unlimited completions, and adds Cognition's local and cloud agents on top. The $20 Pro plan is competitive, but quotas are not published as numbers, so heavy users should watch usage. Former Windsurf users will find a familiar editor under a new name.",
+ "best_for": "Developers who want an AI-first code editor\nTeams running several coding agents in parallel\nFormer Windsurf users continuing with the same editor\nCompanies that want flat team pricing with shared credits",
+ "not_for": "Developers who want to stay in JetBrains or another editor\nAnyone who needs exact, published usage quotas\nUsers who want a free plan with full model access",
+ "hands_on": "",
+ "key_features": "Devin Local: an agent working in the editor on your machine\nDevin Cloud: agents running in parallel on remote machines\nAgent Command Center: every session in one window\nUnlimited Tab completions and inline edits on all plans\nFusion: a lead model paired with a faster helper model\nComputer use, built-in browser and remote SSH hosts\nIntegrations with Slack, Linear, Jira, Notion, Sentry and Figma",
+ "use_cases_text": "Writing and refactoring code with an AI agent\nRunning background agents on separate tasks\nReviewing pull requests with Devin Review\nWorking on remote machines over SSH\nAutomating requests from team tools with Devin Bots",
+ "pros": "Free plan with unlimited completions\nLocal and cloud agents in one app\nApps for macOS, Windows and Linux\nFlat $80 Teams price for up to 100 members",
+ "cons": "Quotas are described but not given as numbers\nThe Windsurf name change may confuse existing users\nExtra Pro usage is charged at API prices\nMax costs $200 a month",
+ "pricing_plans": "Free | Free | Light agent quota, limited models, unlimited Tab completions and inline edits\nPro | $20/month | Full model access, cloud agents, free SWE model, higher quotas; extra usage at API prices\nMax | $200/month | Much higher quotas, more concurrent sessions, Devin Bots\nTeams | $80/month (flat) | Shared credits for up to 100 members, SSO, usage tiers, centralized billing, Devin Bots\nEnterprise | Contact sales | Unlimited seats, SCIM, role-based access, dedicated deployment and support",
+ "pricing_detail": "Prices are in USD. Pro allowances refresh daily and weekly, Max weekly. Cognition does not publish numeric quotas or yearly prices on its pricing page.",
+ "pricing_source": "https://devin.ai/pricing",
+ "tool_faq": "What happened to Windsurf? | Windsurf has been renamed Devin Desktop. It is made by Cognition, and windsurf.com now redirects to Devin's website.\nIs Devin Desktop free? | Yes. The free plan includes a light agent quota, limited models and unlimited Tab completions and inline edits.\nHow much does Devin Desktop cost? | Pro costs $20 a month and Max $200 a month. Teams is a flat $80 a month for shared credits across up to 100 members.\nWhich models does Devin Desktop use? | Pro includes frontier models from OpenAI, Anthropic, Google and SpaceXAI, plus Cognition's own SWE models. You can also link a ChatGPT plan for GPT usage.\nDoes it run on Windows and Linux? | Yes. Devin Desktop runs on macOS, Windows and Linux, and supports remote SSH and WSL hosts.",
+ "seo_title": "Devin Desktop (Windsurf) Review 2026: Plans & Pricing",
+ "seo_description": "Windsurf is now Devin Desktop, Cognition's AI code editor with local and cloud agents. See Free, Pro, Max and Teams prices, models, pros and cons.",
+ "pricing_checked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://devin.ai/pricing"
+  },
+  {
+   "url": "https://devin.ai/desktop"
+  },
+  {
+   "url": "https://docs.devin.ai/desktop/changelog"
+  },
+  {
+   "url": "https://windsurf.com/"
+  }
+ ],
+ "notes_for_owner": "Slug kept as 'windsurf' because people still search for that name. Cognition's pages do not say when or how it took over Windsurf, so the page only says Cognition makes it."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "meta-ai",
+ "new_tool": true,
+ "title": "Meta AI",
+ "tool_category": "chatbots-assistants",
+ "use_cases": [
+  "productivity",
+  "content-creation",
+  "research-fact-checking"
+ ],
+ "excerpt": "Meta AI is Meta's free AI assistant in WhatsApp, Instagram, Facebook, Messenger, its own app and AI glasses, powered by Muse Spark.",
+ "content_html": "<p>Meta AI is the AI assistant built into Meta's apps. You can chat with it in WhatsApp, Instagram, Facebook and Messenger, use the standalone Meta AI app on iPhone, Android and the web, or talk to it through Meta's AI glasses. For most people it is free, and because it lives inside apps they already use, it is one of the most widely available assistants in the world.</p>\n<h3>Models</h3><p>Meta AI runs on Meta's Muse family of models, led by Muse Spark, which Meta calls its most capable model so far. Newer versions such as Muse Spark 1.3 improve agent and coding tasks. On 16 December 2026 Meta announced Muse Image 2 for creating and editing images and Muse Video 2 for clips of up to 30 seconds with sound. Images and videos carry Meta's invisible Content Seal watermark.</p>\n<h3>What it can do</h3>\n<ul><li>Answer questions in an Instant mode or think through harder problems in a Thinking mode.</li>\n<li>Hold voice conversations in 13 languages, and answer questions about what your camera sees with Live AI.</li>\n<li>Read photos, files and documents, and show charts and tables.</li>\n<li>Create and edit images, for example changing a background, lighting or outfit.</li>\n<li>Run deep research with cited reports, scheduled tasks and daily briefings from your email and calendar.</li>\n<li>Help businesses through connected Instagram professional accounts, Meta Ads Manager and Google Workspace.</li></ul>\n<h3>Where it works</h3><p>The Meta AI app is on iPhone and Android, with a Mac version in beta that can look at any window on your desktop. It also works on the web, inside Meta's social and messaging apps, and on Ray-Ban Meta, Oakley Meta and Meta Ray-Ban Display glasses. Availability of features varies by country.</p>\n<h3>Privacy</h3><p>Meta offers Incognito Chats, which it says are processed in a secure environment that no one, including Meta, can access. Meta AI can cite public posts from Instagram, Facebook and Threads. Parents using Teen Account supervision can see the topics their teen has asked Meta AI about in the past seven days.</p>\n<h3>Meta AI and Muse</h3><p>Meta also runs Muse, a separate personal AI agent app launched in September 2026 that can carry out tasks for you. Both share the same models. Meta One, a subscription, offers higher AI usage and extra tools for creators and businesses.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/chatgpt/\">ChatGPT</a>, <a href=\"/ai-tools/google-gemini/\">Google Gemini</a> and <a href=\"/ai-tools/claude/\">Claude</a> offer deeper paid plans for work. <a href=\"/ai-tools/grok/\">Grok</a> is built into X in a similar way. Meta AI's strength is convenience: it is already in the apps billions of people use every day.</p>",
+ "price_type": "free",
+ "official_url": "https://ai.meta.com/meta-ai/",
+ "company": "Meta",
+ "platforms": "Web, iOS, Android, macOS (beta), WhatsApp, Instagram, Facebook, Messenger, AI glasses",
+ "verdict": "Meta AI is the easiest assistant to reach for anyone already on WhatsApp, Instagram or Facebook, and it is free for everyday use. It covers chat, voice, images and research well. People who need advanced work features or clear limits may prefer a dedicated paid assistant.",
+ "best_for": "People who want AI inside WhatsApp, Instagram and Messenger\nOwners of Ray-Ban Meta and other Meta glasses\nCasual users who want a free assistant\nSmall businesses managing Instagram and ads",
+ "not_for": "Teams that need admin controls and data agreements\nUsers who want to avoid Meta's apps\nPeople who need guaranteed features in every country",
+ "hands_on": "",
+ "key_features": "Muse Spark models with Instant and Thinking modes\nVoice conversations in 13 languages and Live AI\nImage creation and editing with Muse Image 2\nDeep research with cited reports\nScheduled tasks and daily briefings\nIncognito Chats\nWorks in WhatsApp, Instagram, Facebook, Messenger and glasses",
+ "use_cases_text": "Getting quick answers inside messaging apps\nCreating and editing images for social posts\nPlanning trips and finding local recommendations\nResearching topics with cited reports\nAsking about what you see through Meta glasses",
+ "pros": "Free for everyday use\nBuilt into apps billions of people already use\nApps for iPhone, Android, web and Mac (beta)\nStrong voice and camera features with glasses",
+ "cons": "Features vary by country\nNo published price for Meta One\nFewer workplace controls than business assistants\nRelies on accounts in Meta's apps",
+ "pricing_plans": "Meta AI | Free | Chat, voice, image creation and editing, deep research in Meta's apps, the Meta AI app and glasses\nMeta One | Price not published on Meta's pages | Subscription with higher AI usage and tools for creators and businesses",
+ "pricing_detail": "Meta AI is free. Meta One is a paid subscription for higher usage; Meta's announcements do not list a USD price, so check the app in your country.",
+ "pricing_source": "https://ai.meta.com/meta-ai/assistant/",
+ "tool_faq": "Is Meta AI free? | Yes. Meta AI is free in WhatsApp, Instagram, Facebook, Messenger, the Meta AI app and on Meta's AI glasses. Meta One offers higher usage for a fee.\nWhat model powers Meta AI? | Meta AI runs on Meta's Muse family of models, led by Muse Spark. Muse Image 2 and Muse Video 2 handle images and video.\nWhere can I use Meta AI? | In WhatsApp, Instagram, Facebook and Messenger, in the Meta AI app for iPhone, Android and the web, in a Mac beta, and on Ray-Ban Meta and Oakley Meta glasses.\nCan Meta AI create images? | Yes. Meta AI can create and edit images, for example changing a background or lighting. Meta marks them with an invisible Content Seal watermark.\nWhat is the difference between Meta AI and Muse? | Meta AI is the assistant in Meta's apps. Muse is a separate personal AI agent app launched in September 2026. Both use the same Muse models.",
+ "seo_title": "Meta AI Review 2026: Features, Models & Where to Use It",
+ "seo_description": "Meta AI is Meta's free assistant in WhatsApp, Instagram, Facebook, its own app and AI glasses. See Muse Spark, features, privacy, pros and cons.",
+ "pricing_checked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://ai.meta.com/"
+  },
+  {
+   "url": "https://ai.meta.com/meta-ai/assistant/"
+  },
+  {
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+  },
+  {
+   "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent"
+  },
+  {
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+  }
+ ],
+ "notes_for_owner": "meta.ai blocks automated reading, so facts come from ai.meta.com and Meta's newsroom. No Meta One price was published. Muse could be added later as a separate tool page."
+}

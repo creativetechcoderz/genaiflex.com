@@ -1,0 +1,52 @@
+{
+ "slug": "bolt",
+ "new_tool": true,
+ "title": "Bolt",
+ "tool_category": "coding-development",
+ "use_cases": [
+  "coding-development",
+  "productivity"
+ ],
+ "excerpt": "Bolt builds web and mobile apps from a chat prompt, with hosting and a database built in. Free to start, Pro from $25 a month.",
+ "content_html": "<p>Bolt, made by StackBlitz, is an AI app builder that runs in your browser. You describe what you want, such as a website, dashboard, online shop or internal tool, and Bolt writes the code, shows a live preview and publishes the result. It is built for founders, designers and product teams as much as for developers, and nothing needs to be installed.</p>\n<h3>How it builds</h3><p>Bolt chooses the AI model for each task itself. You pick between two agents: Standard, available to everyone, and Max, which is reserved for Pro users and meant for harder builds. Bolt's release notes list Anthropic's Claude Sonnet 4.6 as the default model and Claude Opus 4.7 as its most capable option. Plan Mode lets you agree on an approach before any code is written, and you can queue up to 20 prompts.</p>\n<h3>Backend and publishing</h3><p>Bolt Cloud supplies the parts an app needs behind the scenes: hosting on a bolt.host address, custom domains, and Bolt Database, a Postgres database with sign-in, file storage and server functions. You can use Supabase as the database instead or publish to Netlify. For phones, Bolt works with Expo to build native iPhone and Android apps that can go to the app stores.</p>\n<h3>Recent additions in 2026</h3>\n<ul><li>Real-time multiplayer editing with Viewer, Editor and Co-owner roles (April).</li>\n<li>Bolt Slides for building presentations, with PDF export (July and September).</li>\n<li>A security audit for paid plans, and Safari support (July to August).</li>\n<li>Visual edits in the preview, and comments that are sent to Bolt as changes (September to October).</li>\n<li>Phone browser support for previews, publishing and version history (October).</li></ul>\n<h3>Plans and ownership</h3><p>Bolt measures work in tokens. The free plan gives 1 million tokens a month with a 300,000 daily cap, while Pro starts at $25 a month for 10 million tokens with no daily cap. Unused paid tokens stay valid for two months. Bolt says the code you create is yours to use for any legal purpose, including commercial work. Model training on your content is on by default outside the EU, UK and Switzerland, and you can switch it off in settings.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/lovable/\">Lovable</a> and <a href=\"/ai-tools/v0/\">v0</a> are its closest rivals for building apps from a prompt, and <a href=\"/ai-tools/replit/\">Replit</a> adds its own agent and cloud. Developers who prefer AI help inside their own editor usually choose <a href=\"/ai-tools/github-copilot/\">GitHub Copilot</a> or <a href=\"/ai-tools/windsurf/\">Devin Desktop</a>.</p>",
+ "price_type": "freemium",
+ "official_url": "https://bolt.new/",
+ "company": "StackBlitz",
+ "platforms": "Web (desktop and phone browsers)",
+ "verdict": "Bolt is one of the quickest ways to turn an idea into a published web or mobile app, with hosting and a database included from the free plan. Token use grows with project size, so larger apps need Pro. Teams that want to keep their own editor and infrastructure may prefer an AI coding assistant instead.",
+ "best_for": "Founders building a first product or prototype\nDesigners turning Figma frames into working apps\nSmall businesses making websites, shops and internal tools\nTeams that want shared projects with real-time editing",
+ "not_for": "Developers who want AI inside their own editor\nLarge apps on the free plan, which caps tokens daily\nAnyone who needs refunds, as subscriptions are non-refundable",
+ "hands_on": "",
+ "key_features": "Prompt to app: web apps, sites, stores and dashboards from a description\nStandard and Max agents: Bolt picks the model for each task\nBolt Cloud: hosting, custom domains and a built-in Postgres database\nMobile apps: native iPhone and Android apps through Expo\nIntegrations: GitHub, Figma, Supabase, Netlify, Stripe and MCP servers\nBolt Slides: build presentations by prompt\nMultiplayer editing and team templates",
+ "use_cases_text": "Building a minimum viable product to test with users\nCreating marketing websites and online stores\nMaking dashboards and internal tools\nTurning Figma designs into working apps\nBuilding slide decks with Bolt Slides",
+ "pros": "Free plan includes hosting and databases\nNothing to install; works in the browser\nYou own the code, including for commercial use\nUnused paid tokens roll over for two months",
+ "cons": "Free plan has a 300,000 daily token cap\nThe Max agent needs a Pro plan\nBigger projects use more tokens per message\nSubscriptions are non-refundable",
+ "pricing_plans": "Free | Free | 1M tokens a month (300K a day), public and private projects, up to 3 collaborators, hosting and databases\nPro | From $25/month; $216/year for 10M tokens | 10M+ tokens a month with rollover, no daily limit, custom domains, Max agent, branding removed\nTeams | $30/user/month | Everything in Pro with 10M tokens per seat, admin controls, SSO, design systems and private NPM registries\nEnterprise | Contact sales | Usage-based tokens, audit logs, dedicated infrastructure and account manager",
+ "pricing_detail": "Yearly billing saves up to 28%. Larger Pro token tiers cost more; check the in-app billing page for exact tier prices. Unused paid tokens last two months; free tokens do not roll over.",
+ "pricing_source": "https://bolt.new/pricing",
+ "tool_faq": "Is Bolt free? | Yes. The free plan gives 1 million tokens a month, up to 300,000 a day, with hosting and databases included. Custom domains and the Max agent need a paid plan.\nHow much does Bolt Pro cost? | Pro starts at $25 a month for 10 million tokens, or $216 a year. Higher token tiers cost more.\nWho owns the code Bolt creates? | You do. Bolt says code made with Bolt is your own and can be used for any legal purpose, including commercial use.\nCan Bolt build mobile apps? | Yes. Bolt works with Expo to build native iPhone and Android apps from a prompt, which can then be published to the app stores.\nWhich AI models does Bolt use? | Bolt routes tasks to models automatically. Its release notes name Claude Sonnet 4.6 as the default and Claude Opus 4.7 as the most capable option.",
+ "seo_title": "Bolt Review 2026: AI App Builder, Tokens & Pricing",
+ "seo_description": "Bolt builds web and mobile apps from a prompt, with hosting and a database included. See the free plan, Pro and Teams prices, tokens, pros and cons.",
+ "pricing_checked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://bolt.new/pricing"
+  },
+  {
+   "url": "https://bolt.new/"
+  },
+  {
+   "url": "https://support.bolt.new/account/tokens.md"
+  },
+  {
+   "url": "https://support.bolt.new/account/billing.md"
+  },
+  {
+   "url": "https://support.bolt.new/account/corporate-commercial.md"
+  },
+  {
+   "url": "https://support.bolt.new/release-notes.md"
+  }
+ ],
+ "notes_for_owner": "Pro token tiers above 10M are described inconsistently in Bolt's help examples, so only the 10M tier price is given. Teams yearly price was not shown."
+}

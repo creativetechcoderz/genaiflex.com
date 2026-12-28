@@ -1,0 +1,55 @@
+{
+ "slug": "openai-codex",
+ "new_tool": true,
+ "title": "OpenAI Codex",
+ "tool_category": "coding-development",
+ "use_cases": [
+  "coding-development",
+  "productivity"
+ ],
+ "excerpt": "OpenAI Codex is a coding agent included with ChatGPT plans, working in the desktop app, CLI, IDE, web and iOS. Plus costs $20 a month.",
+ "content_html": "<p>Codex is OpenAI's coding agent. It reads your code, writes and edits files, runs commands and tests, and can work on several tasks in parallel. Codex is part of ChatGPT rather than a separate subscription: every ChatGPT plan includes it in some form, from Free and Go upwards, with more usage and features on paid plans.</p>\n<h3>Where you can use it</h3>\n<ul><li>The ChatGPT desktop app, where Codex has its own mode, on macOS and Windows, with a Linux version in preview.</li>\n<li>The Codex CLI in your terminal, signed in with your ChatGPT account.</li>\n<li>An extension for VS Code and most editors built on it, plus integrations for JetBrains IDEs and Xcode.</li>\n<li>Codex Cloud, which runs tasks on OpenAI-managed machines, available on Plus, Pro, Business, Enterprise and Education plans.</li>\n<li>ChatGPT on the web and the iOS app, for starting and following tasks away from your desk.</li></ul>\n<h3>Models</h3><p>Codex runs on OpenAI's GPT-6 family. GPT-6.3 Astra, released on 11 December 2026, is the newest, and lighter models such as GPT-6 Luna serve free users. Older GPT-5.6 models are being switched over to newer ones from 23 December 2026. With an API key instead of a ChatGPT sign-in, Codex is billed at standard API rates.</p>\n<h3>What changed in 2026</h3><p>Codex gained native Windows support in March, a Chrome extension in May, Codex chats on iOS in June and a merged Codex mode inside the ChatGPT desktop app in July. Reusable cloud environments and GitLab projects followed in the autumn. On 23 December 2026 OpenAI added sound generation, so Codex can now create sound effects, ambience, instrumental music and speech for projects on paid plans.</p>\n<h3>Usage and plans</h3><p>Plus costs $20 a month and Pro starts at $100 a month. On Plus and Business Standard, Codex usage is shared with ChatGPT and has both a five-hour limit and a weekly limit; Pro plans have only a weekly limit. OpenAI gives usage as estimated ranges per model rather than fixed numbers, and you can check what is left in settings or with /status in the CLI.</p>\n<h3>How it compares</h3><p><a href=\"/ai-tools/claude/\">Claude</a> offers Claude Code as a similar agent, and <a href=\"/ai-tools/github-copilot/\">GitHub Copilot</a> fits teams living in GitHub. <a href=\"/ai-tools/windsurf/\">Devin Desktop</a> and <a href=\"/ai-tools/cursor/\">Grok Build</a> are editor-first alternatives. Codex is the natural pick if you already pay for <a href=\"/ai-tools/chatgpt/\">ChatGPT</a>.</p>",
+ "price_type": "freemium",
+ "official_url": "https://openai.com/codex/",
+ "company": "OpenAI",
+ "platforms": "macOS, Windows, Linux (preview), Web, iOS, VS Code, JetBrains, Xcode, CLI",
+ "verdict": "Codex is one of the most complete coding agents available, and it comes with ChatGPT plans many people already have. Plus is enough to try it seriously, while heavy daily use points to Pro. Limits are given as ranges, so expect some variation in how far your plan goes.",
+ "best_for": "Developers who already pay for ChatGPT\nTeams wanting agents in the terminal, editor and cloud\nEngineers who delegate tasks to run in parallel\nWindows, macOS and Linux users alike",
+ "not_for": "Users who need fixed, published usage numbers\nFree users who need Codex Cloud\nTeams that want a coding tool separate from ChatGPT",
+ "hands_on": "",
+ "key_features": "Coding agent that edits files, runs commands and tests\nCodex CLI, IDE extension and ChatGPT desktop app\nCodex Cloud: tasks on OpenAI-managed machines\nGPT-6 models, including GPT-6.3 Astra\nPull request review and shipping in the app\nSound generation for projects on paid plans\nStart and follow tasks from the web and iOS",
+ "use_cases_text": "Building and refactoring features across a codebase\nFixing bugs and writing tests\nReviewing pull requests\nRunning several coding tasks in parallel in the cloud\nAdding sound to games and animations",
+ "pros": "Included with ChatGPT plans, even Free\nWorks in the terminal, editor, desktop, web and iOS\nNative apps for Windows, macOS and Linux\nCloud tasks run while you work on other things",
+ "cons": "Usage limits are shared with ChatGPT\nLimits are given as estimated ranges\nCodex Cloud is not on Free or Go\nHeavy use points to Pro at $100 a month or more",
+ "pricing_plans": "Free | Free | Codex with GPT-6 Luna in the desktop app, subject to rollout; no Codex Cloud\nGo | $8/month (US price; varies by region) | Same Codex model access as Free; no Codex Cloud\nPlus | $20/month | Codex in the app, CLI, IDE, web and iOS, Codex Cloud, five-hour and weekly limits\nPro | From $100/month ($100, $200 or $500 tiers) | Much more usage, weekly limit only, Ultrafast on eligible tiers\nBusiness | $25/user/month, or $20/user/month billed annually | Codex for teams with admin controls\nEnterprise and Edu | Contact sales | Flexible credit-based usage",
+ "pricing_detail": "Codex has no separate subscription: it uses your ChatGPT plan's shared allowance. Using Codex with an API key is billed at OpenAI API rates instead.",
+ "pricing_source": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+ "tool_faq": "Is OpenAI Codex free? | Yes, in a limited form. Codex is included on ChatGPT Free and Go with GPT-6 Luna in the desktop app. Codex Cloud needs Plus or higher.\nHow much does Codex cost? | Codex comes with ChatGPT plans: Plus costs $20 a month and Pro starts at $100 a month. Business costs $25 per user a month, or $20 billed annually.\nWhere can I use Codex? | In the ChatGPT desktop app on macOS, Windows and Linux (preview), the Codex CLI, VS Code and similar editors, JetBrains IDEs, Xcode, the web and iOS.\nWhich model does Codex use? | Codex runs on OpenAI's GPT-6 models. GPT-6.3 Astra, released on 11 December 2026, is the newest.\nWhat are the Codex usage limits? | On Plus and Business Standard, usage has a five-hour limit and a weekly limit shared with ChatGPT. Pro plans have only a weekly limit.",
+ "seo_title": "OpenAI Codex Review 2026: Plans, Limits & Pricing",
+ "seo_description": "OpenAI Codex is a coding agent included with ChatGPT plans. See where it works, GPT-6 models, usage limits, Plus and Pro prices, pros and cons.",
+ "pricing_checked": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://openai.com/codex/"
+  },
+  {
+   "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+  },
+  {
+   "url": "https://learn.chatgpt.com/docs/pricing"
+  },
+  {
+   "url": "https://learn.chatgpt.com/codex/models"
+  },
+  {
+   "url": "https://learn.chatgpt.com/codex/whats-new"
+  },
+  {
+   "url": "https://learn.chatgpt.com/codex/ide"
+  },
+  {
+   "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+  }
+ ],
+ "notes_for_owner": "Plan prices match the ChatGPT page checked on 28 Dec 2026. Per-model usage ranges are not listed because they were read only from summaries of OpenAI's docs."
+}

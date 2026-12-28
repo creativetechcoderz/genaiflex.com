@@ -44,6 +44,7 @@ function genai_flex_term_heading( $term = null ) {
             'video-animation'     => 'AI Video & Animation Tools',
             'writing-content'     => 'AI Writing & Content Tools',
             'audio-music'         => 'AI Audio & Music Tools',
+            'marketing-seo'       => 'AI Marketing & SEO Tools',
         ];
         return $labels[ $term->slug ] ?? $name . ' AI Tools';
     }
