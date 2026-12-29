@@ -91,6 +91,15 @@ function genai_flex_page_has_form() {
 
 function genai_flex_trim_assets() {
     if ( ! genai_flex_is_lean_page() ) {
+        // Blog posts never use the slider or the carousel widgets, even when Elementor is on.
+        if ( is_singular( 'post' ) ) {
+            foreach ( [ 'rs-plugin-settings', 'aimentor-widgets-css' ] as $handle ) {
+                wp_dequeue_style( $handle );
+            }
+            foreach ( [ 'tp-tools', 'revmin', 'aimentor-widgets-js' ] as $handle ) {
+                wp_dequeue_script( $handle );
+            }
+        }
         return;
     }
     $styles  = [ 'rs-plugin-settings', 'aimentor-widgets-css', 'elementor-frontend', 'elementor-post-7', 'elementor-icons', 'swiper', 'e-swiper' ];
