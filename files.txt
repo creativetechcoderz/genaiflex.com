@@ -1,0 +1,2 @@
+content/news/2026-12-30-chatgpt-retires-gpt-5-6-sol-terra.json
+genai-flex/updates/2026-12-30-01-news-chatgpt-retires-gpt-5-6-sol-terra.json
