@@ -1,0 +1,32 @@
+[
+ {
+  "type": "elementor_page_fix",
+  "page_id": 4864,
+  "accordion_tag": "h2"
+ },
+ {
+  "type": "elementor_page_fix",
+  "page_id": 2972,
+  "headings": {
+   "a1000003": {
+    "header_size": "p"
+   },
+   "a1000011": {
+    "header_size": "h3",
+    "font_size": 18
+   },
+   "a1000014": {
+    "header_size": "h3",
+    "font_size": 18
+   },
+   "a1000018": {
+    "header_size": "h3",
+    "font_size": 18
+   },
+   "a1000020": {
+    "header_size": "h3",
+    "font_size": 18
+   }
+  }
+ }
+]

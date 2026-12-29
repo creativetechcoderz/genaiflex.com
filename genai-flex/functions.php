@@ -681,7 +681,7 @@ add_action( 'pre_get_posts', function ( $query ) {
  * Runs on the first request after upload; nothing to do in Settings > Permalinks.
  */
 function genai_flex_maybe_flush_rewrites() {
-    $version = '1.1.0';
+    $version = '1.3.9';
     if ( get_option( 'genai_flex_rewrite_version' ) !== $version ) {
         flush_rewrite_rules( false );
         update_option( 'genai_flex_rewrite_version', $version );

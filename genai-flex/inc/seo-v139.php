@@ -191,21 +191,66 @@ function genai_flex_author_bio_box() {
     echo '</div></div>';
 }
 
-/** Author pages in the sitemap (AIOSEO's author sitemap is off). */
-add_filter( 'aioseo_sitemap_additional_pages', function ( $pages ) {
-    $pages = is_array( $pages ) ? $pages : [];
-    $ids   = get_users( [ 'has_published_posts' => [ 'post', 'ai_news' ], 'fields' => 'ID' ] );
-    foreach ( $ids as $id ) {
+/** Author pages: /sitemap-authors.xml, listed in AIOSEO's sitemap index (its author sitemap is off). */
+function genai_flex_sitemap_authors() {
+    $out = [];
+    foreach ( get_users( [ 'has_published_posts' => [ 'post', 'ai_news' ], 'fields' => 'ID' ] ) as $id ) {
         $latest = get_posts( [ 'author' => $id, 'post_type' => [ 'post', 'ai_news' ], 'posts_per_page' => 1, 'no_found_rows' => true ] );
-        $pages[] = [
-            'loc'        => get_author_posts_url( $id ),
-            'lastmod'    => $latest ? get_post_modified_time( 'c', true, $latest[0] ) : '',
-            'changefreq' => 'weekly',
-            'priority'   => 0.5,
-        ];
+        $out[]  = [ get_author_posts_url( $id ), $latest ? get_post_modified_time( 'c', true, $latest[0] ) : '' ];
     }
-    return $pages;
+    return $out;
+}
+
+add_action( 'init', function () {
+    add_rewrite_rule( '^sitemap-authors\.xml$', 'index.php?genai_author_sitemap=1', 'top' );
 } );
+add_filter( 'query_vars', function ( $vars ) {
+    $vars[] = 'genai_author_sitemap';
+    return $vars;
+} );
+add_action( 'template_redirect', function () {
+    if ( ! get_query_var( 'genai_author_sitemap' ) ) {
+        return;
+    }
+    status_header( 200 );
+    header( 'Content-Type: application/xml; charset=UTF-8' );
+    header( 'X-Robots-Tag: noindex, follow', true );
+    echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n" . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+    foreach ( genai_flex_sitemap_authors() as $row ) {
+        echo '  <url><loc>' . esc_url( $row[0] ) . '</loc>' . ( $row[1] ? '<lastmod>' . esc_html( $row[1] ) . '</lastmod>' : '' ) . "</url>\n";
+    }
+    echo "</urlset>\n";
+    exit;
+}, 0 );
+
+add_filter( 'aioseo_sitemap_indexes', function ( $indexes ) {
+    if ( ! is_array( $indexes ) ) {
+        return $indexes;
+    }
+    $rows      = genai_flex_sitemap_authors();
+    $lastmod   = $rows ? max( array_column( $rows, 1 ) ) : '';
+    $indexes[] = [ 'loc' => home_url( '/sitemap-authors.xml' ), 'lastmod' => $lastmod, 'count' => count( $rows ) ];
+    return $indexes;
+}, 30 );
+
+/** Author pages get the same minimal share tags as category pages. */
+add_action( 'wp_head', function () {
+    if ( ! is_author() ) {
+        return;
+    }
+    $user = get_queried_object();
+    if ( ! $user instanceof WP_User ) {
+        return;
+    }
+    $img  = genai_flex_default_card_url();
+    $desc = wp_trim_words( (string) get_the_author_meta( 'description', $user->ID ), 30, '…' );
+    foreach ( [ 'og:type' => 'profile', 'og:site_name' => 'Gen AI Flex', 'og:title' => wp_get_document_title(), 'og:description' => $desc, 'og:url' => get_author_posts_url( $user->ID ), 'og:image' => $img, 'og:image:width' => '1200', 'og:image:height' => '675' ] as $property => $content ) {
+        if ( '' !== (string) $content ) {
+            printf( "<meta property=\"%s\" content=\"%s\" />\n", esc_attr( $property ), esc_attr( $content ) );
+        }
+    }
+    printf( "<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:image\" content=\"%s\" />\n", esc_url( $img ) );
+}, 30 );
 
 /** The author's old address /author/admin/ moved when the author slug changed. */
 add_action( 'template_redirect', function () {
