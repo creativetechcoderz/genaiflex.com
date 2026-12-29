@@ -233,7 +233,10 @@ function genai_flex_news_schema() {
             $schema['author']['jobTitle'] = $job_title;
         }
     }
-    if ( has_post_thumbnail( $post ) ) {
+    $card = function_exists( 'genai_flex_card_url' ) ? genai_flex_card_url( $post ) : '';
+    if ( $card ) {
+        $schema['image'] = [ '@type' => 'ImageObject', 'url' => $card, 'width' => 1200, 'height' => 675 ];
+    } elseif ( has_post_thumbnail( $post ) ) {
         $image = wp_get_attachment_image_src( get_post_thumbnail_id( $post ), 'full' );
         if ( $image ) {
             $schema['image'] = [ '@type' => 'ImageObject', 'url' => $image[0], 'width' => $image[1], 'height' => $image[2] ];

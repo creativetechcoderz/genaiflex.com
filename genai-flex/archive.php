@@ -10,9 +10,11 @@ $archive_description = get_the_archive_description();
 <section class="section archive-default">
   <div class="container">
     <header class="section-header">
-      <p class="section-eyebrow">EXPLORE THE LATEST</p>
+      <p class="section-eyebrow"><?php echo is_author() ? 'AUTHOR' : 'EXPLORE THE LATEST'; ?></p>
       <h1><?php the_archive_title(); ?></h1>
-      <?php if ( $archive_description ) : ?>
+      <?php if ( is_author() ) : ?>
+        <?php genai_flex_author_bio_box(); ?>
+      <?php elseif ( $archive_description ) : ?>
         <div class="archive-description"><?php echo wp_kses_post( $archive_description ); ?></div>
       <?php endif; ?>
     </header>

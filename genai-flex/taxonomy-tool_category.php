@@ -42,6 +42,8 @@ get_header();
         ?>
       </nav>
     <?php endif; ?>
+
+    <?php genai_flex_category_reading_box( get_queried_object() ); ?>
   </div>
 </section>
 

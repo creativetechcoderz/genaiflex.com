@@ -60,15 +60,52 @@ add_action( 'template_redirect', function () {
 
 add_action( 'wp_enqueue_scripts', 'genai_flex_trim_assets', 999 );
 add_action( 'wp_footer', 'genai_flex_trim_assets', 1 );
+add_action( 'wp_footer', 'genai_flex_trim_assets', 19 );
+
+/**
+ * True when the page is drawn by the theme alone (v1.3.9): the home page, directory and news
+ * pages, and any post or page not built with Elementor. Elementor, the slider, the carousel
+ * widgets and the contact form are not used there; loading them only slowed the page and
+ * threw console errors (elementorFrontendConfig, owlCarousel).
+ */
+function genai_flex_is_lean_page() {
+    if ( is_front_page() || is_singular( [ 'ai_tool', 'ai_news' ] ) || is_post_type_archive( [ 'ai_tool', 'ai_news' ] )
+        || is_tax( [ 'tool_category', 'use_case', 'news_topic' ] ) || is_author() || is_search() || is_category() || is_tag() || is_home() ) {
+        return true;
+    }
+    if ( is_singular( [ 'post', 'page' ] ) ) {
+        $id = get_queried_object_id();
+        return 'builder' !== get_post_meta( $id, '_elementor_edit_mode', true ) && ! is_page( 'submit-tool' );
+    }
+    return false;
+}
+
+/** True when the page shows a Contact Form 7 form. */
+function genai_flex_page_has_form() {
+    if ( ! is_singular() ) {
+        return false;
+    }
+    $content = (string) get_post_field( 'post_content', get_queried_object_id() );
+    return false !== strpos( $content, 'contact-form-7' ) || false !== strpos( $content, 'wpcf7' );
+}
+
 function genai_flex_trim_assets() {
-    $lean = is_singular( [ 'ai_tool', 'ai_news' ] ) || is_post_type_archive( [ 'ai_tool', 'ai_news' ] ) || is_tax( [ 'tool_category', 'use_case', 'news_topic' ] );
-    if ( ! $lean ) {
+    if ( ! genai_flex_is_lean_page() ) {
         return;
     }
-    foreach ( [ 'contact-form-7', 'rs-plugin-settings', 'aimentor-widgets-css' ] as $handle ) {
+    $styles  = [ 'rs-plugin-settings', 'aimentor-widgets-css', 'elementor-frontend', 'elementor-post-7', 'elementor-icons', 'swiper', 'e-swiper' ];
+    $scripts = [ 'tp-tools', 'revmin', 'aimentor-widgets-js', 'elementor-webpack-runtime', 'elementor-frontend-modules', 'elementor-frontend', 'elementor-waypoints', 'swiper' ];
+    if ( ! genai_flex_page_has_form() ) {
+        $styles  = array_merge( $styles, [ 'contact-form-7' ] );
+        $scripts = array_merge( $scripts, [ 'contact-form-7', 'swv', 'googlesitekit-events-provider-contact-form-7', 'googlesitekit-events-provider-wpforms' ] );
+    }
+    if ( is_front_page() ) {
+        $styles[] = 'elementor-post-' . (int) get_option( 'page_on_front' );
+    }
+    foreach ( $styles as $handle ) {
         wp_dequeue_style( $handle );
     }
-    foreach ( [ 'contact-form-7', 'swv', 'tp-tools', 'revmin', 'aimentor-widgets-js', 'googlesitekit-events-provider-contact-form-7', 'googlesitekit-events-provider-wpforms' ] as $handle ) {
+    foreach ( $scripts as $handle ) {
         wp_dequeue_script( $handle );
     }
 }

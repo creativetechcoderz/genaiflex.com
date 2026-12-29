@@ -74,6 +74,8 @@ jobs:
           branch_sha=$(git rev-parse HEAD)
           git checkout -B main origin/main
           xargs -a files.txt git checkout "$branch_sha" --
+          # Share image for the new story (genai-flex/assets/cards/news/<slug>.jpg).
+          python3 -m pip install --quiet pillow && python3 content/make_cards.py --news || echo "::warning::Card not made; the story keeps its featured image."
           git add -A
           git commit -m "AI news: ${GITHUB_REF_NAME#claude/}"
           git push origin main

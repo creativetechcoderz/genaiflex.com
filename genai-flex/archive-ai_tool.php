@@ -67,9 +67,11 @@ $query = new WP_Query( array_merge( [
 <section class="section section-tools-archive">
   <div class="container">
     <header class="section-header">
-      <h1>AI Tools Directory</h1>
+      <h1>AI Tools Directory<?php echo $paged > 1 ? ' &ndash; Page ' . (int) $paged : ''; ?></h1>
       <p>Filter by category, pricing, and use case to find the right AI tool.</p>
     </header>
+
+    <?php if ( 1 === $paged ) { genai_flex_category_nav(); } ?>
 
     <?php get_template_part( 'template-parts/filters', 'tools' ); ?>
 

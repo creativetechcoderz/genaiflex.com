@@ -72,7 +72,7 @@ if ( have_posts() ) :
         ] ) );
     }
 
-    $related_news   = genai_flex_news_for_tool( get_post_field( 'post_name', $id ), 3 );
+    $related_news   = genai_flex_news_for_tool( get_post_field( 'post_name', $id ), 6 );
     $related_guides = genai_flex_guides_for_tool( $id, 3 );
     $author_id      = (int) get_post_field( 'post_author', $id );
     $author_bio     = $author_id ? trim( (string) get_the_author_meta( 'description', $author_id ) ) : '';

@@ -155,7 +155,7 @@ $tool_categories = get_terms( [
       <div class="submit-success" role="status" aria-live="polite">
         <h2>Submission received</h2>
         <p>Thank you for submitting your AI tool. It has been saved for editorial review and is not yet public. If it meets our directory criteria, our team may publish or edit the listing for clarity.</p>
-        <p><a href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Browse the AI tools directory</a></p>
+        <p><a href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Browse the AI tools directory</a></p>
       </div>
     <?php else : ?>
       <?php if ( $submit_errors ) : ?>

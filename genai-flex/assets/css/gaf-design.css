@@ -93,3 +93,23 @@
 .single-post-body thead th{background:#f3f6fb;color:#17212f;font-weight:700}
 .single-post-body .gaf-checked{font-size:14px;color:#5b6b80}
 @media(max-width:760px){.single-post-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.single-post-body th,.single-post-body td{min-width:140px}}
+
+/* v1.3.9: links inside body text are underlined, so they do not rely on colour alone (WCAG 1.4.1). */
+.single-tool-main p a,.single-tool-main li a,.single-post-body p a,.single-post-body li a,.page-content p a,.page-content li a,.single-tool-disclaimer a,.gaf-author-box p a,.archive-description a{text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.single-tool-main p a:hover,.single-post-body p a:hover,.page-content p a:hover{text-decoration-thickness:2px}
+
+/* v1.3.9: category menu, guides box, comparison byline, author page bio */
+.gaf-cat-nav{margin:0 0 28px}
+.gaf-cat-nav h2{font-size:18px;margin:0 0 12px}
+.gaf-cat-nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.gaf-cat-nav a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #e2e8f0;border-radius:999px;background:#fff;color:#1e293b;font-size:14px;font-weight:600;text-decoration:none}
+.gaf-cat-nav a:hover{border-color:#6a61d6;color:#4f46e5}
+.gaf-cat-nav a span{color:#596579;font-weight:500}
+.gaf-cat-reading{margin:40px 0 0;padding:24px;border:1px solid #e2e8f0;border-radius:16px;background:#fff}
+.gaf-cat-reading h2{font-size:20px;margin:0 0 12px}
+.gaf-cat-reading ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.gaf-cat-reading li span{display:inline-block;min-width:92px;color:#596579;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.gaf-cat-backlinks{margin:28px 0 0;padding:14px 18px;border-left:3px solid #6a61d6;background:#f8fafc;border-radius:8px}
+.gaf-compare-meta{margin:-6px 0 22px}
+.gaf-author-page-box{margin:20px auto 0;max-width:760px;text-align:left}
+.gaf-news-card-image img{width:100%;height:auto;border-radius:14px;display:block}

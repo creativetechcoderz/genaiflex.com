@@ -9,7 +9,7 @@ $total_tools = 0;
 $counts = wp_count_posts('ai_tool');
 if ($counts && isset($counts->publish)) $total_tools = (int) $counts->publish;
 
-$categories = get_terms(['taxonomy' => 'tool_category', 'hide_empty' => true, 'number' => 9]);
+$categories = get_terms(['taxonomy' => 'tool_category', 'hide_empty' => true]);
 $category_count = (!is_wp_error($categories) && is_array($categories)) ? count($categories) : 0;
 
 $free_query = new WP_Query([

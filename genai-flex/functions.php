@@ -8,6 +8,7 @@ require_once get_template_directory() . '/inc/maintenance.php';
 require_once get_template_directory() . '/inc/rest-auth.php';
 require_once get_template_directory() . '/inc/importer.php';
 require_once get_template_directory() . '/inc/updates.php';
+require_once get_template_directory() . '/inc/seo-v139.php';
 
 // Theme setup
 function genai_flex_theme_setup() {

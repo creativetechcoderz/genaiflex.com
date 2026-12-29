@@ -119,6 +119,8 @@ function genai_flex_run_theme_updates() {
                     $log[] = genai_flex_update_elementor_page( $item );
                 } elseif ( isset( $item['type'] ) && 'term' === $item['type'] ) {
                     $log[] = genai_flex_update_term( $item );
+                } elseif ( isset( $item['type'] ) && 'add_terms' === $item['type'] ) {
+                    $log[] = genai_flex_update_add_terms( $item );
                 } elseif ( isset( $item['type'] ) && 'post_edit' === $item['type'] ) {
                     $log[] = genai_flex_update_post_edit( $item );
                 } else {
@@ -338,4 +340,33 @@ function genai_flex_update_post_edit( array $entry ) {
         return 'post_edit: ' . $slug . ' failed (' . $result->get_error_message() . ').';
     }
     return 'post_edit: ' . $slug . ' updated (' . implode( '; ', $notes ) . ').';
+}
+
+/**
+ * "add_terms" entry: files a published post under more terms, keeping its current ones.
+ * { "type": "add_terms", "post_type": "ai_tool", "slug": "jasper-ai", "taxonomy": "tool_category", "terms": [ "marketing-seo" ] }
+ */
+function genai_flex_update_add_terms( array $entry ) {
+    $type     = sanitize_key( $entry['post_type'] ?? 'post' );
+    $slug     = sanitize_title( $entry['slug'] ?? '' );
+    $taxonomy = sanitize_key( $entry['taxonomy'] ?? '' );
+    if ( ! $slug || ! taxonomy_exists( $taxonomy ) ) {
+        return 'add_terms: missing slug or unknown taxonomy; skipped.';
+    }
+    $post = get_page_by_path( $slug, OBJECT, $type );
+    if ( ! $post ) {
+        return 'add_terms: ' . $slug . ' not found; skipped.';
+    }
+    $ids = [];
+    foreach ( (array) ( $entry['terms'] ?? [] ) as $term_slug ) {
+        $term = get_term_by( 'slug', sanitize_title( $term_slug ), $taxonomy );
+        if ( $term ) {
+            $ids[] = (int) $term->term_id;
+        }
+    }
+    if ( ! $ids ) {
+        return 'add_terms: no matching terms for ' . $slug . '; skipped.';
+    }
+    $result = wp_set_object_terms( $post->ID, $ids, $taxonomy, true );
+    return is_wp_error( $result ) ? 'add_terms: ' . $slug . ' failed.' : 'add_terms: ' . $slug . ' filed under ' . count( $ids ) . ' more term(s).';
 }

@@ -1,0 +1,86 @@
+[
+ {
+  "type": "add_terms",
+  "post_type": "ai_tool",
+  "slug": "jasper-ai",
+  "taxonomy": "tool_category",
+  "terms": [
+   "marketing-seo"
+  ]
+ },
+ {
+  "type": "add_terms",
+  "post_type": "ai_tool",
+  "slug": "canva-ai",
+  "taxonomy": "tool_category",
+  "terms": [
+   "marketing-seo"
+  ]
+ },
+ {
+  "slug": "cursor",
+  "title": "Grok Build (formerly Cursor)",
+  "replace_text": [
+   [
+    "the Grok assistant",
+    "the <a href=\"/ai-tools/grok/\">Grok assistant</a>"
+   ]
+  ]
+ },
+ {
+  "slug": "grok",
+  "title": "Grok",
+  "replace_text": [
+   [
+    "The same subscription covers Grok Build, a coding product",
+    "The same subscription covers <a href=\"/ai-tools/cursor/\">Grok Build</a>, a coding product"
+   ]
+  ]
+ },
+ {
+  "type": "post_edit",
+  "slug": "ai-tools-for-content-creators-guide",
+  "replace": [
+   [
+    "href=\"https://genaiflex.com/compare/tools/\"",
+    "href=\"https://genaiflex.com/ai-tools/\""
+   ]
+  ],
+  "insert_before_h2": [
+   [
+    "Frequently Asked Questions",
+    "<p>This guide covers the whole creator workflow: writing, images, video and audio. If you only need a writing assistant, our <a href=\"/best-ai-writing-tools-2026/\">best AI writing tools guide</a> compares them in more depth.</p>"
+   ]
+  ]
+ },
+ {
+  "type": "post_edit",
+  "slug": "best-ai-writing-tools-2026",
+  "insert_before_h2": [
+   [
+    "Frequently Asked Questions",
+    "<p>This guide focuses on writing. If you also make videos, images or podcasts, our <a href=\"/ai-tools-for-content-creators-guide/\">AI tools for content creators guide</a> covers the full workflow. To see every writing tool we list, browse <a href=\"/tool-category/writing-content/\">AI writing and content tools</a>.</p>"
+   ]
+  ]
+ },
+ {
+  "type": "post_edit",
+  "slug": "best-ai-marketing-tools-to-boost-digital-growth-in-2025",
+  "insert_before_h2": [
+   [
+    "Frequently Asked Questions About AI Marketing Tools",
+    "<p>This guide covers marketing tools across content, social media, email and video. For tools and workflows that focus on search, read our <a href=\"/best-ai-seo-tools-2026/\">AI SEO tools guide</a>, and browse <a href=\"/tool-category/marketing-seo/\">AI marketing and SEO tools</a> in the directory.</p>"
+   ]
+  ]
+ },
+ {
+  "type": "post_edit",
+  "slug": "best-ai-seo-tools-2026",
+  "insert_before_h2": [
+   [
+    "Frequently asked questions",
+    "<p>This guide focuses on search. For marketing tools beyond SEO, such as social media, email and ad creative, see our <a href=\"/best-ai-marketing-tools-to-boost-digital-growth-in-2025/\">best AI marketing tools guide</a>.</p>"
+   ]
+  ]
+ }
+]

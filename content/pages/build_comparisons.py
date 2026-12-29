@@ -70,7 +70,7 @@ PAGES.append(dict(
     slug="chatgpt-vs-claude-vs-gemini",
     title="ChatGPT vs Claude vs Gemini: Which AI Assistant Should You Use?",
     seo_title="ChatGPT vs Claude vs Gemini (2026): Plans and Prices",
-    seo_description="ChatGPT, Claude and Gemini compared: free plans, paid plans from $4.99 to $200 a month, strengths, limits and which AI assistant suits your work best.",
+    seo_description="ChatGPT, Claude and Gemini compared: free plans, paid plans from $4.99 to $500 a month, strengths, limits and which AI assistant suits your work best.",
     tools=s1,
     intro="""<p>ChatGPT, Claude and Google Gemini are the three most used general AI assistants. All three have a free plan, a main paid plan at about $20 a month and premium tiers for heavy users. The right choice depends less on raw quality, which is close at the top, and more on where you work, how you use AI every day and how much usage you need.</p>""",
     summary=summary_table(s1, [

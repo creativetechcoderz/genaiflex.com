@@ -299,7 +299,8 @@ add_filter( 'aioseo_title', function ( $title ) {
  * Uses the site's default share image already set in AIOSEO.
  * ------------------------------------------------------------------------- */
 function genai_flex_default_share_image() {
-    return 'https://genaiflex.com/wp-content/uploads/2026/10/How-to-Choose-the-Right-AI-Tool-in-2026.jpg';
+    $card = function_exists( 'genai_flex_default_card_url' ) ? genai_flex_default_card_url() : '';
+    return $card ?: 'https://genaiflex.com/wp-content/uploads/2026/10/How-to-Choose-the-Right-AI-Tool-in-2026.jpg';
 }
 
 /* AIOSEO prints no Open Graph or Twitter tags on taxonomy pages, so the theme adds a
@@ -323,8 +324,8 @@ add_action( 'wp_head', function () {
         'og:description' => $desc,
         'og:url'         => is_wp_error( $url ) ? '' : $url,
         'og:image'       => $img,
-        'og:image:width' => '1080',
-        'og:image:height'=> '608',
+        'og:image:width' => '1200',
+        'og:image:height'=> '675',
     ];
     foreach ( $tags as $property => $content ) {
         if ( '' !== (string) $content ) {

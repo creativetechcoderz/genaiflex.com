@@ -25,6 +25,7 @@ get_header();
             </div>
           <?php endif; ?>
           <?php the_content(); ?>
+          <?php genai_flex_category_backlinks(); ?>
 
           <?php $gaf_guide_tools = genai_flex_tools_in_text( get_post_field( 'post_content', get_the_ID() ), 12 ); ?>
           <?php if ( $gaf_guide_tools ) : ?>

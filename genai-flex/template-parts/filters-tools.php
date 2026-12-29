@@ -67,7 +67,7 @@ $current_uc  = isset( $_GET['use_case'] ) ? (int) $_GET['use_case'] : 0;
 
     <div class="filter-group filter-actions">
       <button type="submit">Apply Filters</button>
-      <a class="btn-reset" href="<?php echo esc_url( home_url( '/compare/tools/' ) ); ?>">Reset filters</a>
+      <a class="btn-reset" href="<?php echo esc_url( genai_flex_tools_url() ); ?>">Reset filters</a>
     </div>
   </div>
 </form>

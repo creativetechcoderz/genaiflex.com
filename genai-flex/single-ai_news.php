@@ -46,7 +46,12 @@ if ( have_posts() ) :
           </header>
 
           <div class="single-post-body">
-            <?php if ( has_post_thumbnail() ) : ?>
+            <?php $gaf_card = genai_flex_card_url( $id ); ?>
+            <?php if ( $gaf_card ) : ?>
+              <figure class="single-post-thumb gaf-news-card-image">
+                <img src="<?php echo esc_url( $gaf_card ); ?>" alt="<?php echo esc_attr( genai_flex_plain_text( get_the_title() ) ); ?>" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
+              </figure>
+            <?php elseif ( has_post_thumbnail() ) : ?>
               <figure class="single-post-thumb">
                 <?php the_post_thumbnail( 'large', [ 'loading' => 'eager', 'fetchpriority' => 'high' ] ); ?>
                 <?php $caption = get_the_post_thumbnail_caption(); ?>
@@ -108,6 +113,20 @@ if ( have_posts() ) :
               'no_found_rows'  => true,
           ] );
           ?>
+          <?php $gaf_related = genai_flex_related_news( $id, 4 ); ?>
+          <?php if ( $gaf_related ) : ?>
+            <section class="gaf-side-box gaf-news-latest gaf-news-related" aria-labelledby="gaf-related-title">
+              <h2 id="gaf-related-title">Related Stories</h2>
+              <ul>
+                <?php foreach ( $gaf_related as $gaf_story ) : ?>
+                  <li>
+                    <a href="<?php echo esc_url( get_permalink( $gaf_story ) ); ?>"><?php echo esc_html( get_the_title( $gaf_story ) ); ?></a>
+                    <time datetime="<?php echo esc_attr( get_the_date( 'c', $gaf_story ) ); ?>"><?php echo esc_html( get_the_date( 'M j, Y', $gaf_story ) ); ?></time>
+                  </li>
+                <?php endforeach; ?>
+              </ul>
+            </section>
+          <?php endif; ?>
           <section class="gaf-side-box gaf-news-latest" aria-labelledby="gaf-latest-title">
             <h2 id="gaf-latest-title">Latest AI News</h2>
             <?php if ( $gaf_more_news->have_posts() ) : ?>
