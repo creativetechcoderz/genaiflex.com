@@ -328,8 +328,16 @@ function genai_flex_update_post_edit( array $entry ) {
             $notes[] = 'heading not found: ' . mb_substr( (string) $pair[0], 0, 40 );
         }
     }
+    // Optional "seo_title" / "seo_description": stored with the post, they override AIOSEO.
+    foreach ( [ 'seo_title' => 'gaf_seo_title', 'seo_description' => 'gaf_seo_description' ] as $in => $key ) {
+        $value = sanitize_text_field( (string) ( $entry[ $in ] ?? '' ) );
+        if ( '' !== $value ) {
+            update_post_meta( $post->ID, $key, $value );
+            $notes[] = $in . ' set';
+        }
+    }
     if ( $content === $post->post_content ) {
-        return 'post_edit: ' . $slug . ' unchanged (' . implode( '; ', $notes ) . ').';
+        return 'post_edit: ' . $slug . ' text unchanged (' . implode( '; ', $notes ) . ').';
     }
     add_post_meta( $post->ID, '_gaf_post_backup', wp_slash( wp_json_encode( [ 'saved' => current_time( 'mysql' ), 'title' => $post->post_title, 'content' => $post->post_content ] ) ) );
     // The existing text may hold FAQ JSON-LD scripts; keep them by saving without the HTML filter.

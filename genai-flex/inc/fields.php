@@ -247,7 +247,7 @@ function genai_flex_register_seo_meta() {
 add_action( 'init', 'genai_flex_register_seo_meta' );
 
 function genai_flex_seo_override( $key, $value ) {
-    if ( is_singular( [ 'ai_tool', 'ai_news', 'page' ] ) ) {
+    if ( is_singular( [ 'ai_tool', 'ai_news', 'page', 'post' ] ) ) {
         $own = trim( (string) get_post_meta( get_queried_object_id(), $key, true ) );
         if ( '' !== $own ) {
             return $own;

@@ -265,7 +265,31 @@ add_action( 'template_redirect', function () {
             exit;
         }
     }
+    // Old article addresses Google still requests (Search Console, 30 Dec 2026).
+    $moved = [
+        '/chatgpt-vs-claude-vs-gemini-2025'   => '/chatgpt-vs-claude-vs-gemini/',
+        '/best-ai-coding-assistants-compared' => '/cursor-vs-github-copilot-vs-replit/',
+    ];
+    $key = untrailingslashit( $path );
+    if ( isset( $moved[ $key ] ) ) {
+        wp_safe_redirect( home_url( $moved[ $key ] ), 301, 'Gen AI Flex' );
+        exit;
+    }
 }, 2 );
+
+/** A real /favicon.ico at the site root (the server answered 404 for it). Copied once per theme version. */
+add_action( 'init', function () {
+    $version = (string) wp_get_theme( get_template() )->get( 'Version' );
+    if ( get_option( 'genai_flex_favicon_version' ) === $version ) {
+        return;
+    }
+    update_option( 'genai_flex_favicon_version', $version, false );
+    $source = get_template_directory() . '/assets/favicon.ico';
+    $target = ABSPATH . 'favicon.ico';
+    if ( file_exists( $source ) && ! file_exists( $target ) && wp_is_writable( ABSPATH ) ) {
+        @copy( $source, $target ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
+    }
+}, 110 );
 
 /* ---------------------------------------------------------------------------
  * Categories, guides and comparisons link to each other.
