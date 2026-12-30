@@ -32,7 +32,6 @@
                     width="167"
                     height="195"
                     decoding="async"
-                    fetchpriority="high"
                 >
             </picture>
         </a>

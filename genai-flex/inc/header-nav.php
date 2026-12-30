@@ -28,15 +28,15 @@ function genai_flex_primary_menu_objects( $items, $args ) {
     ];
 
     $news_url  = get_post_type_archive_link( 'ai_news' );
-    $tools_url = get_post_type_archive_link( 'ai_tool' );
+    $tools_url  = get_post_type_archive_link( 'ai_tool' );
+    $tools_path = $tools_url ? untrailingslashit( (string) wp_parse_url( $tools_url, PHP_URL_PATH ) ) : '';
     $has_news  = false;
     $out       = [];
 
     foreach ( $items as $item ) {
         $key = strtolower( trim( wp_strip_all_tags( $item->title ) ) );
         if ( isset( $short[ $key ] ) ) {
-            $item->attr_title = $item->attr_title ? $item->attr_title : $item->title;
-            $item->title      = $short[ $key ];
+            $item->title = $short[ $key ];
         }
 
         $path = (string) wp_parse_url( $item->url, PHP_URL_PATH );
@@ -52,7 +52,7 @@ function genai_flex_primary_menu_objects( $items, $args ) {
 
         // Highlight the section the visitor is in.
         $active = false;
-        if ( $tools_url && $item->url === $tools_url && ( is_singular( 'ai_tool' ) || is_tax( [ 'tool_category', 'use_case' ] ) ) ) {
+        if ( $tools_path && untrailingslashit( $path ) === $tools_path && ( is_singular( 'ai_tool' ) || is_tax( [ 'tool_category', 'use_case' ] ) ) ) {
             $active = true;
         }
         if ( false !== strpos( $path, '/blog' ) && is_singular( 'post' ) ) {
@@ -77,7 +77,7 @@ function genai_flex_primary_menu_objects( $items, $args ) {
         $news->title            = 'AI News';
         $news->url              = $news_url;
         $news->target           = '';
-        $news->attr_title       = 'Latest AI news';
+        $news->attr_title       = '';
         $news->description      = '';
         $news->xfn              = '';
         $news->status           = 'publish';
@@ -90,7 +90,7 @@ function genai_flex_primary_menu_objects( $items, $args ) {
         // Place it right after the AI Tools link, or second if that is missing.
         $pos = 1;
         foreach ( $out as $i => $item ) {
-            if ( $tools_url && $item->url === $tools_url ) {
+            if ( $tools_path && untrailingslashit( (string) wp_parse_url( $item->url, PHP_URL_PATH ) ) === $tools_path ) {
                 $pos = $i + 1;
                 break;
             }
