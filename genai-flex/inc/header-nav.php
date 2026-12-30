@@ -52,7 +52,7 @@ function genai_flex_primary_menu_objects( $items, $args ) {
 
         // Highlight the section the visitor is in.
         $active = false;
-        if ( $tools_path && untrailingslashit( $path ) === $tools_path && ( is_singular( 'ai_tool' ) || is_tax( [ 'tool_category', 'use_case' ] ) ) ) {
+        if ( in_array( untrailingslashit( $path ), array_filter( [ '/ai-tools', $tools_path ] ), true ) && ( is_singular( 'ai_tool' ) || is_tax( [ 'tool_category', 'use_case' ] ) ) ) {
             $active = true;
         }
         if ( false !== strpos( $path, '/blog' ) && is_singular( 'post' ) ) {
