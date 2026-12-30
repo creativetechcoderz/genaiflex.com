@@ -90,7 +90,8 @@ function genai_flex_primary_menu_objects( $items, $args ) {
         // Place it right after the AI Tools link, or second if that is missing.
         $pos = 1;
         foreach ( $out as $i => $item ) {
-            if ( $tools_path && untrailingslashit( (string) wp_parse_url( $item->url, PHP_URL_PATH ) ) === $tools_path ) {
+            $item_path = untrailingslashit( (string) wp_parse_url( $item->url, PHP_URL_PATH ) );
+            if ( 'AI Tools' === $item->title || '/ai-tools' === $item_path || ( $tools_path && $item_path === $tools_path ) ) {
                 $pos = $i + 1;
                 break;
             }
