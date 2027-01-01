@@ -1,2 +1,2 @@
-A	content/news/2026-12-31-google-gemini-code-theft-testing-environment.json
-A	genai-flex/updates/2026-12-31-01-news-google-gemini-code-theft-testing-environment.json
+A	content/news/2027-01-01-grok-5-beta-launch.json
+A	genai-flex/updates/2027-01-01-01-news-grok-5-beta-launch.json
