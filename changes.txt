@@ -1,2 +1,2 @@
-A	content/news/2027-01-01-grok-5-beta-launch.json
-A	genai-flex/updates/2027-01-01-01-news-grok-5-beta-launch.json
+A	content/news/2027-01-02-new-york-raise-act-takes-effect.json
+A	genai-flex/updates/2027-01-02-01-news-new-york-raise-act-takes-effect.json
